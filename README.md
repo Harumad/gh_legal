@@ -45,7 +45,7 @@ the server. The app reads configuration from `.env`:
 | --- | --- |
 | `OPENAI_API_KEY` | API key for the chat-completions provider (never commit `.env`) |
 | `OPENAI_API_BACKUP_KEY` | Optional backup key used automatically if the primary key is rejected or rate-limited |
-| `OPENAI_BACKUP_MODEL` | Optional backup model used automatically if the primary model hits its daily limit (e.g. `openai/gpt-oss-120b`) |
+| `OPENAI_BACKUP_MODEL` | Optional backup model(s), comma-separated, used automatically if the primary model hits its daily limit (e.g. `openai/gpt-oss-120b,openai/gpt-oss-20b`) |
 | `OPENAI_BASE_URL` | OpenAI-compatible base URL |
 | `OPENAI_MODEL` | Model identifier |
 | `HOST` / `PORT` | Bind address (defaults `127.0.0.1:5000`) |

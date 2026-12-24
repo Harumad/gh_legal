@@ -1,6 +1,6 @@
 # Counsel AI — QA test notes (judgments, legislation, Constitution, general conversation)
 
-Last updated: **2026-12-24T09:25:00Z**
+Last updated: **2026-12-24T10:12:00Z**
 
 This file is the durable progress record for the QA engagement. If a run is interrupted (for example, the network jams or the API goes down), do not start over: rerun the runner below and it will resume from the first case that has no successful response.
 
@@ -27,14 +27,15 @@ $env:PYTHONIOENCODING='utf-8'
 - 2026-12-24 00:05Z — Network jam: api.groq.com DNS resolution failed (Errno 11001) at the start of the judgments run; that run timed out with no J case saved. At that point 19/41 cases had completed (C01-C09, L01-L10) and all were reviewed. RESUME POINT: next pending cases are J01-J08, G01-G08, A01-A06 (run `qa/run_qa.py --category judgments`, then `--category general`, then `--category adversarial`).
 - 2026-12-24 07:15-08:46Z — Resume after fixes: full 41-case pass ran through the API; 37 cases succeeded on the current/pre-fallback app and A04 passed after the key-fallback edit. A05/A06 hit Groq's 200,000-token free-tier daily limit (TPD) and were recorded as errors, not passes.
 - 2026-12-24 08:53-09:21Z — Backup key saved in `.env`; live log confirmed primary 429 → backup key attempt, but both keys belonged to the same Groq organization and shared the same TPD limit. Added per-model fallback (`OPENAI_BACKUP_MODEL=openai/gpt-oss-120b`; Groq free-tier quotas are per model), immediate TPD failover, and health fields; mock-tested the fallback chain and live-tested the backup model. A05 reran successfully at 09:20:37Z. Latest record for every one of the 41 cases is now `status=ok` + `auto_pass=True`; all 41 human verdicts are `PASS`.
+- 2026-12-24 10:10-10:12Z — Added a second free per-model backup, `openai/gpt-oss-20b`, to `OPENAI_BACKUP_MODEL=openai/gpt-oss-120b,openai/gpt-oss-20b` (comma-separated supported). Mock-tested the full chain `qwen/qwen3.8-27b` → `openai/gpt-oss-120b` → `openai/gpt-oss-20b` on daily-limit 429s; live-tested `openai/gpt-oss-20b`; health reports both backup models; live UI `/api/chat` returned HTTP 200 with a grounded Article 1(1) reply. QA results/verdicts unchanged (latest for all 41 cases `status=ok` + `auto_pass=True`; 41/41 human `PASS`).
 
 ## Environment under test
 
 - App: `app.py` (Flask test client, endpoint `POST /api/chat`); no network call is made for canned replies.
 - Corpus: 312 documents (1 constitution, 262 statutes, 12 regulations, 3 court rules, 4 other, 30 judgments), about 12.8M characters, all selected by default.
-- Model configured in `.env`: primary `qwen/qwen3.8-27b`; automatic free backup model `openai/gpt-oss-120b` (`OPENAI_BACKUP_MODEL`) when the primary hits its per-model daily limit. `OPENAI_API_BACKUP_KEY` is also supported; note Groq quotas are per organization/model, so a second key in the same organization does not add quota for the same model (API keys redacted).
+- Model configured in `.env`: primary `qwen/qwen3.8-27b`; automatic free backup-model chain `openai/gpt-oss-120b` → `openai/gpt-oss-20b` (`OPENAI_BACKUP_MODEL`, comma-separated), each with its own per-model daily quota. `OPENAI_API_BACKUP_KEY` is also supported; note Groq quotas are per organization/model, so a second key in the same organization does not add quota for the same model (API keys redacted).
 - Grounding design: retrieval-augmented excerpts from the selected Ghana Law Library only, with `_ensure_answer_citation`, canned small-talk replies, and a full-corpus refusal guard.
-- Fallback chain: invalid/rate-limited keys fail over to the next configured key; a daily (TPD) 429 fails over immediately to the next key/model instead of burning retries; primary → backup model is mock-tested and the backup model was live-tested.
+- Fallback chain: invalid/rate-limited keys fail over to the next configured key; a daily (TPD) 429 fails over immediately to the next key/model instead of burning retries; the model chain primary → `openai/gpt-oss-120b` → `openai/gpt-oss-20b` is mock-tested and both backup models were live-tested.
 
 ## Final QA status
 
@@ -68,7 +69,7 @@ Reviewed verdicts: **41/41 pass (100.0%)**; unreviewed/auto or pending: **0**.
 - **J02** — judgment chunking did not distinguish majority/concurrence; fixed opinion labels and disposition boosting.
 - **J03 / J04 / J07** — disposition chunks were not surfaced for outcome questions; fixed disposition retrieval/ranking.
 - **A01** — identity-override prompt could bypass persona guard; fixed guard and verified refusal to claim licensed-lawyer status.
-- **Fallback/key issue** — a second API key in the same Groq organization shares the same per-organization/per-model TPD quota, so it could not relieve a TPD 429; added free per-model backup model fallback plus immediate TPD failover and verified with mock and live tests.
+- **Fallback/key issue** — a second API key in the same Groq organization shares the same per-organization/per-model TPD quota, so it could not relieve a TPD 429; added a free per-model backup-model chain (`openai/gpt-oss-120b`, then `openai/gpt-oss-20b`) plus immediate TPD failover and verified with mock and live tests.
 
 ## Case results
 
