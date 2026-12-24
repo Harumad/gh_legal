@@ -9,13 +9,15 @@
       "instrumentType": "constitution",
       "sourceUrl": "https://ghalii.org/akn/gh/act/1992/constitution/eng@1996-12-31",
       "file": "legislation/gh-act-1992-constitution.txt",
-      "chars": 310418,
-      "sha256": "5a4d5b075d0d80f9891379f469a88205ebdbd05a9c6ff236ccc8388fafc7c3ff",
+      "chars": 314537,
+      "sha256": "dfa97519a08aebce267d241d93e7712ade18ba6f55aafd11cb8a263c373314a1",
       "date": "1996-12-31",
       "jurisdiction": "Ghana",
       "publisher": "GhanaLII",
       "retrievedAt": "2026-12-22T22:11:36+00:00",
-      "displayType": "akn"
+      "displayType": "akn",
+      "supplementedFrom": "https://osp.gov.gh/media/Resources/Ghana_Constitution.pdf (and https://judicial.gov.gh/index.php/ammendments-of-the-constitution)",
+      "supplementNote": "Chapter Twenty-five (Articles 289-292) was missing from the GhanaLII extraction; restored from the official Judicial Service/Office of the Special Prosecutor text. Cleaned obvious OCR spacing only."
     },
     {
       "id": "gh-act-ci-2005-52",

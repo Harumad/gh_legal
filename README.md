@@ -23,6 +23,8 @@ clearly identifies itself as an AI research tool rather than a licensed lawyer.
   Gemini, then OpenRouter (each optional; keys stay in `.env`).
 - Automated and human-reviewed QA suite in `qa/` covering Constitution, legislation,
   judgments, general conversation, and adversarial/grounding attacks.
+- Structural corpus integrity audit in `qa/corpus_audit.py` covering every manifest
+  document type (constitution, legislation, regulations, court rules, judgments).
 
 ## Requirements
 
@@ -96,6 +98,13 @@ The QA runner exercises the Flask test client directly:
 $env:PYTHONIOENCODING='utf-8'
 .venv\Scripts\python.exe qa\run_qa.py --summary
 .venv\Scripts\python.exe qa\run_qa.py --only J02 J03 --delay 25
+```
+
+Run the corpus integrity audit (all document types, including judgments and the
+constitution) with:
+
+```powershell
+.venv\Scripts\python.exe qa\corpus_audit.py
 ```
 
 Each case has automated phrase/citation checks plus a human-reviewed verdict in

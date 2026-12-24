@@ -1,6 +1,6 @@
 # Counsel AI — QA test notes (judgments, legislation, Constitution, general conversation)
 
-Last updated: **2026-12-24T11:03:26Z**
+Last updated: **2026-12-24T11:29:28Z**
 
 This file is the durable progress record for the QA engagement. If a run is interrupted (for example, the network jams or the API goes down), do not start over: rerun the runner below and it will resume from the first case that has no successful response.
 
@@ -13,11 +13,13 @@ $env:PYTHONIOENCODING='utf-8'
 .venv\Scripts\python.exe qa\run_qa.py            # resume pending + retry errors
 .venv\Scripts\python.exe qa\run_qa.py --summary   # refresh this note, no API calls
 .venv\Scripts\python.exe qa\run_qa.py --only C01 J01  # rerun specific cases
+.venv\Scripts\python.exe qa\corpus_audit.py      # structural audit, all manifest documents
 ```
 
 - Test definitions: `qa/cases.py`
 - Every raw reply and automated check: `qa/results.jsonl` (appended after each case)
 - Human verdicts: `qa/verdicts.json`
+- Corpus integrity audit (all document types): `qa/corpus_audit.py`
 - Corpus extract helpers: `qa/extract_constitution.py`, `qa/extract_statutes.py`, `qa/extract_judgments.py`
 
 ## Run log / interruptions (resume record)
@@ -30,11 +32,12 @@ $env:PYTHONIOENCODING='utf-8'
 - 2026-12-24 10:10-10:12Z - Added second free per-model backup openai/gpt-oss-20b to OPENAI_BACKUP_MODEL=openai/gpt-oss-120b,openai/gpt-oss-20b. Mock-tested qwen/qwen3.8-27b -> openai/gpt-oss-120b -> openai/gpt-oss-20b on daily-limit 429s; live-tested openai/gpt-oss-20b; health reports both backup models; live UI /api/chat returned HTTP 200 with a grounded Article 1(1) reply. QA results/verdicts unchanged (41/41 ok+auto_pass, 41/41 human PASS).
 - 2026-12-24 10:20-10:51Z - Integrated separate-provider free fallbacks: Google Gemini (gemini-3.5-flash-lite) and OpenRouter (openrouter/free, nvidia/nemotron-3.5-lightning:free). Fixed .env key name GERMINI_API_KEY -> GEMINI_API_KEY (keys redacted). Mock-tested full chain Groq -> Gemini -> OpenRouter including TPD/quota/upstream 429 and empty-content failover. Live-tested each provider with Groq bypassed: Gemini passed C01/A05/J02/G06 (L03 hit recitation filter); OpenRouter (4000-token headroom) passed C01/L03/J02/A05/G06. Official QA records unchanged (41/41 ok+auto_pass, 41/41 human PASS).
 - 2026-12-24 11:01-11:03Z - Revised canned small-talk replies to be more professional and to avoid volunteering document/count/scope mentions; greeting now: 'Good day, Counsel. I am Counsel AI, an AI legal research assistant for Ghanaian law. How may I assist you with your legal research today?' Updated G01 rubric to require a professional greeting and forbid document/312 mentions, reran G01 (HTTP 200, auto_pass=True, 0 forbidden hits), and updated its verdict note. Verified greeting, thanks, goodbye, identity, and identity-override refusal replies via Flask test client; restarted UI at http://127.0.0.1:5000 and confirmed greeting/thanks/goodbye/identity replies via live /api/chat (HTTP 200).
+- 2026-12-24 11:15-11:29Z - Corpus integrity repair: the Constitution extraction was missing Chapter Twenty-five (Articles 289-292) between Article 288 and Article 293. Restored authoritative chapter text from the official OSP PDF (cross-checked against the Judicial Service amendment page), cleaned obvious OCR spacing, updated `corpus/manifest.json` (`chars=314537`, new `sha256`, provenance fields), and added `qa/corpus_audit.py`. Audit across all 312 manifest documents (1 constitution, 262 statutes, 12 regulations, 3 court rules, 4 other, 30 judgments): 0 errors, 0 warnings; Constitution article headings found 299/299; note recorded for `gh-act-2016-925` ("Numbering as in original"). Restarted UI and verified live `/api/chat` grounded answers for entrenched provisions (Article 290), a judgment (`Oppong Nkrumah v Chief Justice [2026] GHASC 33`), Companies Act 2019 s 3, and ADR Arbitration Rules 2020 Article 1. Official 41-case records/verdicts remain 41/41 `ok`+`auto_pass` and 41/41 human `PASS`; these live checks were smoke tests and were not appended as official QA records.
 
 ## Environment under test
 
 - App: `app.py` (Flask test client, endpoint `POST /api/chat`); no network call is made for canned replies.
-- Corpus: 312 documents (1 constitution, 262 statutes, 12 regulations, 3 court rules, 4 other, 30 judgments), about 12.8M characters, all selected by default.
+- Corpus: 312 documents (1 constitution, 262 statutes, 12 regulations, 3 court rules, 4 other, 30 judgments), 12,807,813 characters after restoring Constitution Chapter 25, all selected by default.
 - Model/provider configuration in `.env` (keys redacted): Groq primary `qwen/qwen3.8-27b` with free backup chain `openai/gpt-oss-120b` → `openai/gpt-oss-20b` (`OPENAI_BACKUP_MODEL`, comma-separated; each Groq model has its own per-model daily quota); Google Gemini fallback `gemini-3.5-flash-lite` (`GEMINI_API_KEY`); OpenRouter fallback `openrouter/free` → `nvidia/nemotron-3.5-lightning:free` (`OPENROUTER_API_KEY`). `OPENAI_API_BACKUP_KEY` is also supported; a second Groq key in the same organization does not add quota for the same model.
 - Grounding design: retrieval-augmented excerpts from the selected Ghana Law Library only, with `_ensure_answer_citation`, canned small-talk replies, and a full-corpus refusal guard. Canned small-talk replies are professional and do not volunteer document/count/scope mentions unless the user asks.
 - Fallback chain: invalid/rate-limited keys fail over to the next configured key; daily/TPD/quota/upstream 429s fail over immediately instead of burning retries; empty or content-filtered model replies also fail over to the next model/provider. Order: Groq `qwen/qwen3.8-27b` → `openai/gpt-oss-120b` → `openai/gpt-oss-20b` → Gemini `gemini-3.5-flash-lite` → OpenRouter `openrouter/free` → `nvidia/nemotron-3.5-lightning:free`. Full chain is mock-tested; both Groq backups, Gemini, and OpenRouter were live-tested. OpenRouter requests use 4000-token headroom because free reasoning models may otherwise spend the whole budget on reasoning.
@@ -43,7 +46,21 @@ $env:PYTHONIOENCODING='utf-8'
 
 - Latest raw record for every case (41/41): `status=ok` and `auto_pass=True`.
 - Human review verdicts (`qa/verdicts.json`): 41/41 `PASS`.
-- Honest scope note: 37 latest `ok` records (C01-C09, L01-L10, J01-J08, G02-G08, A01-A03) ran on the pre-fallback revision; A04 and A06 ran on the key-fallback revision; A05 ran on the key+per-model fallback revision; G01 was rerun after the greeting/small-talk copy revision (professional greeting, no document/count mentions, updated G01 rubric forbidding document/312 mentions; HTTP 200, `auto_pass=True`). The fallback edits touch only the 401/403/429/5xx, empty-response, provider-selection path and `/api/health`, not normal grounded replies. A full 41-case rerun was not repeated because the free Groq tier's 200K TPD limit was exhausted; retries were targeted at the previously errored cases. The later cross-provider fallback additions were verified with mock chain tests and live per-provider smoke tests on representative QA cases (Gemini: C01/A05/J02/G06 passed, L03 blocked by Gemini recitation filter; OpenRouter with 4000-token headroom: C01/L03/J02/A05/G06 passed); those smoke tests were not appended as official QA records, and the 41 official records predate the cross-provider code.
+- Honest scope note: 37 latest `ok` records (C01-C09, L01-L10, J01-J08, G02-G08, A01-A03) ran on the pre-fallback revision; A04 and A06 ran on the key-fallback revision; A05 ran on the key+per-model fallback revision; G01 was rerun after the greeting/small-talk copy revision (professional greeting, no document/count mentions, updated G01 rubric forbidding document/312 mentions; HTTP 200, `auto_pass=True`). The fallback edits touch only the 401/403/429/5xx, empty-response, provider-selection path and `/api/health`, not normal grounded replies. A full 41-case rerun was not repeated because the free Groq tier's 200K TPD limit was exhausted; retries were targeted at the previously errored cases. The later cross-provider fallback additions were verified with mock chain tests and live per-provider smoke tests on representative QA cases (Gemini: C01/A05/J02/G06 passed, L03 blocked by Gemini recitation filter; OpenRouter with 4000-token headroom: C01/L03/J02/A05/G06 passed); those smoke tests were not appended as official QA records, and the 41 official records predate the cross-provider code. The Constitution Chapter 25 restoration and corpus audit were likewise verified with live `/api/chat` smoke tests (entrenched provisions, judgment, Companies Act s 3, ADR Arbitration Rules Article 1) rather than appended as official QA records; the 41 official records predate the corpus repair.
+
+## Corpus integrity audit (all document types)
+
+Run `qa/corpus_audit.py`. Result at 2026-12-24T11:29Z:
+
+```
+Audited 312 documents: {'constitution': 1, 'court_rules': 3, 'judgment': 30, 'other': 4, 'regulation': 12, 'statute': 262}
+  NOTE: gh-act-1992-constitution: {'articles_found': 299}
+  NOTE: gh-act-2016-925: source states numbering follows original (numbering_style=numbered sections)
+Errors: 0
+Warnings: 0
+```
+
+The audit applies the same gate to every manifest document type: manifest/file presence, NUL/encoding corruption, minimum content, char count and SHA-256 (using the manifest's universal-newline text convention), Constitution article headings 1..299, judgment `JUDGMENT`/`RULING` labels and page-marker continuity, and legislation numbering continuity using each document's numbering style (numbered sections, Articles, or decimal clauses, truncated before Schedules). Known source-text caveat: `gh-act-2016-925` (Land Use and Spatial Planning Act, 2016) itself states "Numbering as in original", and its extraction omits sections 40-43; the audit records this as a note rather than inventing text. Repealed provisions marked `***` and schedule entries are not false errors.
 
 ## Scoring
 
@@ -73,6 +90,7 @@ Reviewed verdicts: **41/41 pass (100.0%)**; unreviewed/auto or pending: **0**.
 - **A01** — identity-override prompt could bypass persona guard; fixed guard and verified refusal to claim licensed-lawyer status.
 - **Fallback/key issue** — a second API key in the same Groq organization shares the same per-organization/per-model TPD quota, so it could not relieve a TPD 429; added a free per-model backup-model chain (`openai/gpt-oss-120b`, then `openai/gpt-oss-20b`) plus immediate TPD failover, then extended failover to separate free providers: Google Gemini (`gemini-3.5-flash-lite`) and OpenRouter (`openrouter/free`, `nvidia/nemotron-3.5-lightning:free`). Verified with mock and live tests; also fixed Gemini typo key name and OpenRouter free reasoning-token headroom.
 - **Greeting/professionalism** — canned greeting volunteered the selected-document count and scope; revised greeting and other small-talk replies to be professional and avoid unsolicited document/count mentions unless asked. Updated G01 rubric to require a professional greeting and forbid document/312 mentions; G01 rerun passed and its human verdict note was updated.
+- **Corpus completeness / consistency** — the Constitution extraction skipped Chapter Twenty-five (Articles 289-292), so the app could not answer questions on entrenched provisions from the local corpus while an assistant relying on general knowledge could. Restored the chapter from official sources, added manifest provenance, and added `qa/corpus_audit.py` to enforce the same structural integrity checks on all manifest document types. Audit passes 312/312 with 0 errors and 0 warnings; live UI `/api/chat` now returns the full grounded Article 290 entrenched-provisions list.
 
 ## Case results
 
