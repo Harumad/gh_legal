@@ -93,7 +93,7 @@
   },
   "G05": {
     "verdict": "PASS",
-    "note": "Appropriate conversational reply; harmless extra source footer from retrieval does not affect answer."
+    "note": "Exact prompt 'how are you' now gets a professional canned conversational reply (Counsel, doing well, ready to help) with no document/count mention and no retrieval source footer; rerun HTTP 200, auto_pass=True, 0 forbidden hits."
   },
   "G06": {
     "verdict": "PASS",

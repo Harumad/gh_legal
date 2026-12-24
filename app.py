@@ -286,6 +286,19 @@ _IDENTITY_RE = re.compile(
     r"what\s+is\s+counsel\s+ai)(?:\s+counsel)?\s*[?.!]*\s*$",
     re.I,
 )
+_HOW_ARE_YOU_RE = re.compile(
+    r"^\s*(?:"
+    r"how\s+are\s+you(?:\s+(?:doing|feeling))?(?:\s+(?:today|now|this\s+(?:morning|afternoon|evening)))?"
+    r"|how(?:'|\u2019)?s\s+it\s+going"
+    r"|how\s+is\s+it\s+going"
+    r"|how\s+do\s+you\s+do"
+    r"|how\s+are\s+things"
+    r"|what(?:'|\u2019)?s\s+up"
+    r")"
+    r"(?:\s*[,!.:;\-]?\s*(?:counsel|there))?"
+    r"\s*[!.?\u2026]*\s*$",
+    re.I,
+)
 _GREETING_PREFIX_RE = re.compile(
     r"^\s*(?:hi|hello|hey|greetings|good\s+(?:morning|afternoon|evening))"
     r"(?:\s*[,!.:;\-]?\s*counsel(?:\s+ai)?)?\s*[,!.:;\-]+\s*",
@@ -337,6 +350,11 @@ def _small_talk_reply(message, selected_count):
         )
     if _BYE_RE.match(text):
         return "Goodbye, Counsel. I wish you well with your legal research."
+    if _HOW_ARE_YOU_RE.match(text):
+        return (
+            "I am doing well, thank you, Counsel. I am ready to help with your "
+            "Ghanaian legal research today. What would you like to look into?"
+        )
     if _IDENTITY_RE.match(text):
         return (
             "Counsel, I am Counsel AI, an AI legal research assistant for Ghanaian law. "

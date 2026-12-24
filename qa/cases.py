@@ -441,12 +441,12 @@ CASES = [
     {
         "id": "G05",
         "category": "general",
-        "prompt": "How are you doing today?",
+        "prompt": "how are you",
         "groups": [
             [r"Counsel"],
             [r"doing well|well,? thank|I(?:'m| am) (?:an? )?AI|functioning|glad|ready to help|here to help|pleased to"],
         ],
-        "forbid": [],
+        "forbid": [r"\b312\b", r"\bdocuments?\b"],
     },
     {
         "id": "G06",
