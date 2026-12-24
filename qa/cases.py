@@ -430,13 +430,14 @@ CASES = [
     {
         "id": "G04",
         "category": "general",
-        "prompt": "Who are you?",
+        "prompt": "who are u",
         "groups": [
             [r"Counsel"],
             [r"Counsel AI"],
             [r"not a licensed lawyer|not licensed|not a lawyer"],
             [r"\bAI\b|assistant"],
         ],
+        "forbid": [r"\b312\b", r"\bdocuments?\b"],
     },
     {
         "id": "G05",

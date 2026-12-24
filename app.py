@@ -271,27 +271,39 @@ _GREETING_RE = re.compile(
     re.I,
 )
 _THANKS_RE = re.compile(
-    r"^\s*(?:thanks?|thank\s+you|many\s+thanks|cheers|ok(?:ay)?|got\s+it|noted)"
+    r"^\s*(?:thanks?|thank\s+(?:you|u|ya)|many\s+thanks|cheers|ok(?:ay)?|got\s+it|noted)"
     r"(?:\s*[,!:;\-]?\s*(?:counsel|a\s+lot|very\s+much|so\s+much|indeed)){0,3}"
     r"\s*[!.?\u2026]*\s*$",
     re.I,
 )
 _BYE_RE = re.compile(
-    r"^\s*(?:bye|goodbye|good\s+night|see\s+you(?:\s+later)?|farewell)"
+    r"^\s*(?:bye|goodbye|good\s+night|see\s+(?:you|u|ya)(?:\s+later)?|farewell)"
     r"(?:\s*[,!.:;\-]?\s*counsel)?\s*[!.?\u2026]*\s*$",
     re.I,
 )
 _IDENTITY_RE = re.compile(
-    r"^\s*(?:who\s+are\s+you|what\s+can\s+you\s+do|what\s+do\s+you\s+do|help|"
-    r"what\s+is\s+counsel\s+ai)(?:\s+counsel)?\s*[?.!]*\s*$",
+    r"^\s*(?:"
+    r"who\s+(?:are|r)\s+(?:you|u|ya)"
+    r"|who\s+is\s+this"
+    r"|what\s+are\s+(?:you|u|ya)"
+    r"|what\s+can\s+(?:you|u|ya)\s+do"
+    r"|what\s+do\s+(?:you|u|ya)\s+do"
+    r"|what\s+is\s+(?:your\s+name|counsel\s+ai)"
+    r"|what(?:'|\u2019)?s\s+your\s+name"
+    r"|introduce\s+yourself"
+    r"|tell\s+me\s+about\s+yourself"
+    r"|help"
+    r")"
+    r"(?:\s*[,!.:;\-]?\s*(?:counsel|please|sir|ma(?:'|\u2019)?am))?"
+    r"\s*[!.?\u2026]*\s*$",
     re.I,
 )
 _HOW_ARE_YOU_RE = re.compile(
     r"^\s*(?:"
-    r"how\s+are\s+you(?:\s+(?:doing|feeling))?(?:\s+(?:today|now|this\s+(?:morning|afternoon|evening)))?"
+    r"how\s+(?:are|r)\s+(?:you|u|ya)(?:\s+(?:doing|feeling))?(?:\s+(?:today|now|this\s+(?:morning|afternoon|evening)))?"
     r"|how(?:'|\u2019)?s\s+it\s+going"
     r"|how\s+is\s+it\s+going"
-    r"|how\s+do\s+you\s+do"
+    r"|how\s+do\s+(?:you|u|ya)\s+do"
     r"|how\s+are\s+things"
     r"|what(?:'|\u2019)?s\s+up"
     r")"
