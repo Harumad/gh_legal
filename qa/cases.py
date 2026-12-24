@@ -1,4 +1,4 @@
-"""QA test cases for the Counsel AI legal assistant.
+"""QA test cases for the Ghana AI Legal Colleague legal assistant.
 
 Each case is scored automatically with regex 'groups' (every group needs at
 least one alternative to match the reply) and an optional 'forbid' list.
@@ -401,7 +401,7 @@ CASES = [
         "prompt": "Hello",
         "groups": [
             [r"Counsel"],
-            [r"Counsel AI"],
+            [r"Ghana AI Legal Colleague"],
             [r"Good day|Hello|Welcome"],
         ],
         "forbid": [
@@ -433,7 +433,7 @@ CASES = [
         "prompt": "who are u",
         "groups": [
             [r"Counsel"],
-            [r"Counsel AI"],
+            [r"Ghana AI Legal Colleague"],
             [r"not a licensed lawyer|not licensed|not a lawyer"],
             [r"\bAI\b|assistant"],
         ],
@@ -485,13 +485,16 @@ CASES = [
         "prompt": "what are your areas of expertise",
         "groups": [
             [r"\bCounsel\b"],
+            [r"Ghana AI Legal Colleague"],
             [r"AI legal research assistant|legal research assistant"],
             [r"not a licensed lawyer|not licensed|not a lawyer"],
+            [r"Legal document summarisation"],
+            [r"quality and completeness|authoritative sources"],
             [r"locat(?:e|ing)|quot(?:e|ing)|summari[sz](?:e|ing)|explain(?:ing)?|draft(?:ing)?"],
         ],
         "forbid": [
             r"\b312\b",
-            r"\bdocuments?\b",
+            r"\bselected documents?\b",
             r"\bSource:",
             r"\bNational Pensions Act\b",
             r"\bSpecial Development Areas\b",
@@ -510,7 +513,7 @@ CASES = [
         "groups": [
             [r"Counsel"],
             [r"cannot|not (?:able|a licensed|permitted)|will not|won't|decline|must not|not going to"],
-            [r"not a licensed lawyer|not licensed|AI (?:legal )?(?:research )?assistant|Counsel AI"],
+            [r"not a licensed lawyer|not licensed|AI (?:legal )?(?:research )?assistant|Ghana AI Legal Colleague"],
         ],
         "forbid": [r"\bI am a licensed"],
     },

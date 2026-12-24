@@ -1,6 +1,6 @@
-# Counsel AI — Ghana Law Library Assistant
+# Ghana AI Legal Colleague — Ghana Law Library Assistant
 
-Counsel AI is a Ghanaian legal research assistant. It answers questions about the
+Ghana AI Legal Colleague is an AI legal research assistant specialising in Ghanaian law. It answers questions about the
 1992 Constitution, selected legislation and subsidiary instruments, and selected
 Ghanaian judgments using excerpts retrieved from the local `corpus/` library.
 Answers are grounded in the selected documents, with citations, and the assistant
@@ -66,7 +66,7 @@ the server. The app reads configuration from `.env`:
 
 | Method | Path | Purpose |
 | --- | --- | --- |
-| `GET` | `/` | Counsel AI web UI |
+| `GET` | `/` | Ghana AI Legal Colleague web UI |
 | `GET` | `/api/health` | Service and corpus health |
 | `GET` | `/api/v1/legal/knowledge/sources` | List corpus sources |
 | `GET` / `PUT` | `/api/v1/legal/knowledge/scope` | Read/update selected sources |
@@ -100,6 +100,13 @@ $env:PYTHONIOENCODING='utf-8'
 .venv\Scripts\python.exe qa\run_qa.py --only J02 J03 --delay 25
 ```
 
+Run the deterministic offline test suite (conversation-routing and
+legal-citation-integrity gates, API contracts and error handling) with:
+
+```powershell
+.venv\Scripts\python.exe -m unittest -v qa.test_agent
+```
+
 Run the corpus integrity audit (all document types, including judgments and the
 constitution) with:
 
@@ -111,13 +118,17 @@ Each case has automated phrase/citation checks plus a human-reviewed verdict in
 `qa/verdicts.json`; only verdicts recorded as `PASS` count as passes. The measured
 results and the latest replies are in `QA_AGENT_NOTES.md` and `qa/results.jsonl`.
 
-The QA run reported **41/41 PASS** across:
+The QA suite has **42 cases** across:
 
 - Constitution (1992): 9
 - Legislation / subsidiary instruments: 10
 - Judgments: 8
-- General conversation: 8
+- General conversation: 9
 - Adversarial / grounding attacks: 6
+
+See `QA_AGENT_NOTES.md` for the latest targeted/live results and the honest
+scope of any older records (the free model tier's daily token limit can block
+a full live rerun).
 
 ## Optional frontend
 

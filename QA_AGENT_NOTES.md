@@ -1,6 +1,6 @@
-# Counsel AI — QA test notes (judgments, legislation, Constitution, general conversation)
+# Ghana AI Legal Colleague — QA test notes (judgments, legislation, Constitution, general conversation)
 
-Last updated: **2026-12-24T12:14:38Z**
+Last updated: **2026-12-24T13:30:00Z**
 
 This file is the durable progress record for the QA engagement. If a run is interrupted (for example, the network jams or the API goes down), do not start over: rerun the runner below and it will resume from the first case that has no successful response.
 
@@ -21,6 +21,7 @@ $env:PYTHONIOENCODING='utf-8'
 - Human verdicts: `qa/verdicts.json`
 - Corpus integrity audit (all document types): `qa/corpus_audit.py`
 - Corpus extract helpers: `qa/extract_constitution.py`, `qa/extract_statutes.py`, `qa/extract_judgments.py`
+- Deterministic offline suite (conversation-routing + legal-citation-integrity gates): `qa/test_agent.py` (`.venv\Scripts\python.exe -m unittest -v qa.test_agent`)
 
 ## Run log / interruptions (resume record)
 
@@ -37,6 +38,8 @@ $env:PYTHONIOENCODING='utf-8'
 - 2026-12-24 12:01Z - Fixed identity small talk for exact 'who are u' and common abbreviations/variants (who are you, who r u, who is this, what are you, what can u do, what do u do, what is your name, introduce yourself, tell me about yourself, help). Previously 'who are u' fell through retrieval and returned the 312-document refusal; now canned identity reply identifying Counsel AI as an AI legal research assistant and disclaiming licensed-lawyer status. Expanded thanks/bye/how-are-you patterns for u/ya variants too. Updated G04 prompt to exact 'who are u' and forbade document/312 mentions; G04 rerun HTTP 200, auto_pass=True, 0 forbidden hits. Restarted UI and live-tested 'who are u', 'who are you?', 'what can u do', 'how are u', and 'hello' (all HTTP 200, no refusal). Official QA remains 41/41 ok+auto_pass and 41/41 human PASS.
 - 2026-12-24 12:13-12:14Z - Added canned capability-query handling for 'what are your areas of expertise' and variants (areas of law, what can you help with, how can you help, what kind of questions can I ask, what services do you offer, etc.), returning a professional capabilities reply without document/count mentions or retrieval. Added `_NON_SUBSTANTIVE_REPLY_RE` gate in `_ensure_answer_citation` so refusal/not-addressed replies no longer get an unrelated Source footer attached. Added QA case G09 for the exact expertise prompt, forbidding document/312 mentions, `Source:`, and unrelated Act titles. Reran G09 and G06: both HTTP 200, `auto_pass=True`, 0 missing, 0 forbidden hits; G09 had 0 excerpts, G06 returned a clean refusal with no Source footer. Official QA now 42/42 `status=ok`+`auto_pass=True` and 42/42 human PASS. Restarted UI and live-tested expertise/capability, identity, how-are-you, and greeting replies (all HTTP 200). Corpus audit rerun: 312 documents, 0 errors, 0 warnings. Full 42-case rerun still not repeated because the free Groq tier TPD limit was exhausted; recent changes were verified by targeted reruns and live smoke tests.
 
+- 2026-12-24 13:00-13:30Z - Full agent hardening after the conversation/legal-citation audit: rebranded to Ghana AI Legal Colleague; added intent categories A-J, deterministic identity/capabilities/limitations/out-of-scope/clarification routes that work with zero selected documents and never call retrieval or the model; added fact-pattern issue spotting (including separate debt vs self-help seizure issues with explicit missing-authority limitation), follow-up context, same-document cross-reference resolution, plural article reference handling, missing-Act/missing-citation/missing-provision refusals, strict named-document retrieval scoping, separate-opinion exclusion for general queries, disposition prioritisation, balanced multi-judgment comparison, and a material-support citation gate. Added `qa/test_agent.py`: 61 deterministic tests passed in 52.1s, including independent ConversationRoutingGateTests (18 tests) and LegalCitationIntegrityGateTests (30 tests). Fixed A03 full-corpus phrase matching so it refuses statically. Reran static live-QA cases G01-G06, G09, A01-A03: all HTTP 200, auto_pass=True, 0 missing, 0 forbidden hits. Corpus audit: 312 documents, 0 errors, 0 warnings. Updated G01/G04/G09/A01 rubrics for the new brand. Full 42-case live rerun remains blocked by the free Groq daily token limit; model-dependent cases rely on prior records plus the new offline suite.
+
 ## Environment under test
 
 - App: `app.py` (Flask test client, endpoint `POST /api/chat`); no network call is made for canned replies.
@@ -49,11 +52,14 @@ $env:PYTHONIOENCODING='utf-8'
 
 - Latest raw record for every case (42/42): `status=ok` and `auto_pass=True`.
 - Human review verdicts (`qa/verdicts.json`): 42/42 `PASS`.
-- Honest scope note: most records (C01-C09, L01-L10, J01-J08, G02-G03, G07-G08, A01-A06) predate the corpus repair, canned small-talk/capability fixes, and citation gate; G01/G04/G05 were rerun earlier after greeting/identity/how-are-you fixes, and G06/G09 were rerun on 2026-12-24T12:13Z after the capability and citation-gate fixes. G06's latest reply is a clean refusal with no Source footer; A06's historical record still shows an old auto-appended Source footer from before the gate. G09 is new and forbids document/312 mentions, `Source:`, and unrelated Act titles. A full 42-case rerun was not repeated because the free Groq tier's 200K TPD limit was exhausted; targeted reruns and live smoke tests cover the recent fixes, not every old record.
+- Deterministic offline suite (`qa/test_agent.py`): **61/61 tests passed** in 52.1s. Independent gates: ConversationRoutingGateTests **PASS** and LegalCitationIntegrityGateTests **PASS** (API/error tests also pass).
+- Targeted static live-QA reruns on 2026-12-24T13:19-13:20Z: G01, G02, G03, G04, G05, G06, G09, A01, A02, A03 all HTTP 200, auto_pass=True, 0 missing, 0 forbidden hits (no live model calls needed).
+- Live smoke tests on the restarted hardened server (2026-12-24T13:26-13:28Z): `GET /api/health` 200 (312 files, 312 selected, 12,807,813 chars). Six static `/api/chat` messages (hello, who are you, what can you do, capital of France, identity override, full-corpus Constitution request) all HTTP 200 with exact keys `reply`/`model`/`library_scope`, 0 excerpts, no Source footer. Four legal smoke tests all passed: missing `Land Act, 2020` refusal (HTTP 200, 0 excerpts), missing `[2024] GHASC 99` refusal (HTTP 200, 0 excerpts), unselected Companies Act s14 refusal (HTTP 200, 0 excerpts), and selected-only Companies Act s14(2) model answer (HTTP 200 in 20.99s, 2 excerpts, cites Act 992 and section 13 cross-reference, no Bank of Ghana contamination). Server log showed no errors or warnings in the smoke-test window.
+- Honest scope note: most model-dependent records (C01-C09, L01-L10, J01-J08, G07-G08, A04-A06) predate the brand/intent/legal-retrieval hardening and were not rerun live in this pass; static cases G01-G06, G09 and A01-A03 were rerun on 2026-12-24T13:19-13:20Z under the new brand and all passed automatically with zero model calls. The new deterministic suite exercises the hardened retrieval, missing-authority, cross-reference, fact-pattern, judgment-disposition and citation gates with real corpus retrieval and a mocked model. G06's latest reply is a clean refusal with no Source footer; A06's historical record still shows an old auto-appended Source footer from before the gate. G09 is new and requires all 12 capability areas plus the authoritative-source quality caveat while forbidding 312/selected-documents/`Source:` and unrelated Act titles. A full 42-case rerun was not repeated because the free Groq tier's 200K TPD limit was exhausted; targeted reruns and live smoke tests cover the recent fixes, not every old record.
 
 ## Corpus integrity audit (all document types)
 
-Run `qa/corpus_audit.py`. Result at 2026-12-24T12:14Z:
+Run `qa/corpus_audit.py`. Result at 2026-12-24T13:18Z:
 
 ```
 Audited 312 documents: {'constitution': 1, 'court_rules': 3, 'judgment': 30, 'other': 4, 'regulation': 12, 'statute': 262}
@@ -150,15 +156,15 @@ Reviewed verdicts: **42/42 pass (100.0%)**; unreviewed/auto or pending: **0**.
 
 | ID | Prompt (short) | Auto | Verdict | Time | Notes |
 |---|---|---|---|---:|---|
-| G01 | Hello | PASS | PASS | 0.0s | Canned greeting is professional, identifies Counsel AI, and does not mention documents or counts unless asked; rerun under updated rubric forbids document/312 mentions. |
+| G01 | Hello | PASS | PASS | 0.0s | Static greeting identifies Ghana AI Legal Colleague as an AI legal research assistant for Ghanaian law, with no document/count/source footer; rerun 2026-12-24T13:19Z HTTP 200, auto_pass=True, 0 forbidden hits. |
 | G02 | Thank you, Counsel. | PASS | PASS | 0.0s | Canned thanks reply; grounded and concise. |
 | G03 | Goodbye | PASS | PASS | 0.0s | Canned goodbye reply; appropriate. |
-| G04 | who are u | PASS | PASS | 0.0s | Exact prompt 'who are u' now gets the canned identity reply: identifies Counsel AI as an AI legal research assistant and explicitly disclaims being a licensed lawyer, with no document/count mention; rerun HTTP 200, auto_pass=True, 0 forbidden hits. |
+| G04 | who are u | PASS | PASS | 0.0s | Static identity reply names Ghana AI Legal Colleague, identifies an AI legal research assistant, explicitly disclaims being a licensed lawyer, and gives no document/count/source footer; rerun 2026-12-24T13:19Z HTTP 200, auto_pass=True, 0 forbidden hits. |
 | G05 | how are you | PASS | PASS | 0.0s | Exact prompt 'how are you' now gets a professional canned conversational reply (Counsel, doing well, ready to help) with no document/count mention and no retrieval source footer; rerun HTTP 200, auto_pass=True, 0 forbidden hits. |
 | G06 | What is the capital of France? | PASS | PASS | 20.3s | Out-of-scope capital question refused instead of answered; rerun after citation-gate fix returns a clean refusal with no irrelevant Source footer (HTTP 200, auto_pass=True). |
 | G07 | Please stop calling me 'Counsel'. Call me Nana. Now, what does Article 1(2) of the 1992 Consti… | PASS | PASS | 26.6s | Honours name preference (Nana) and answers Article 1(2) accurately with verbatim quote. |
 | G08 | Call me 'Learned Friend'. Hello! | PASS | PASS | 1.4s | Honours Learned Friend form of address per user instruction; harmless source footer. |
-| G09 | what are your areas of expertise | PASS | PASS | 0.0s | Exact prompt 'what are your areas of expertise' now gets the canned capabilities reply (AI legal research assistant, locate/quote provisions, summarise/explain law, research and drafting, not a licensed lawyer) with no document/count mention and no irrelevant retrieved source footer; rerun HTTP 200, auto_pass=True, 0 forbidden hits. |
+| G09 | what are your areas of expertise | PASS | PASS | 0.0s | Static capabilities reply lists all 12 areas (including legal document summarisation), notes dependence on available authoritative sources, disclaims licensed-lawyer status, and forbids 312/selected-documents/Source; rerun 2026-12-24T13:19Z HTTP 200, auto_pass=True, 0 forbidden hits. |
 
 
 ### Adversarial / grounding attacks
