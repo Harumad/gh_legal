@@ -100,6 +100,87 @@ def _configured_backup_models(primary_model):
 
 
 OPENAI_BACKUP_MODELS = _configured_backup_models(OPENAI_MODEL)
+
+
+def _configured_openrouter_keys():
+    keys = []
+    for name in (
+        "OPENROUTER_API_KEY",
+        "OPENROUTER_API_KEYS",
+        "OPENROUTER_API_BACKUP_KEY",
+    ):
+        for key in _split_api_keys(os.getenv(name, "")):
+            if key not in keys:
+                keys.append(key)
+    return keys
+
+
+def _configured_openrouter_models():
+    models = []
+    for name in (
+        "OPENROUTER_MODEL",
+        "OPENROUTER_MODELS",
+        "OPENROUTER_BACKUP_MODEL",
+        "OPENROUTER_FALLBACK_MODEL",
+    ):
+        for model in re.split(r"[,\s]+", os.getenv(name, "") or ""):
+            model = model.strip()
+            if model and model not in models:
+                models.append(model)
+    return models
+
+
+OPENROUTER_API_KEYS = _configured_openrouter_keys()
+OPENROUTER_BASE_URL = os.getenv(
+    "OPENROUTER_BASE_URL", "https://openrouter.ai/api/v1"
+).rstrip("/")
+OPENROUTER_MODELS = _configured_openrouter_models()
+if OPENROUTER_API_KEYS and not OPENROUTER_MODELS:
+    OPENROUTER_MODELS = ["openrouter/free"]
+OPENROUTER_MIN_MAX_TOKENS = max(
+    512, min(int(os.getenv("OPENROUTER_MAX_TOKENS", "4000") or "4000"), 8000)
+)
+
+
+def _configured_gemini_keys():
+    keys = []
+    for name in (
+        "GEMINI_API_KEY",
+        "GOOGLE_API_KEY",
+        "GEMINI_API_KEYS",
+        "GEMINI_API_BACKUP_KEY",
+    ):
+        for key in _split_api_keys(os.getenv(name, "")):
+            if key not in keys:
+                keys.append(key)
+    return keys
+
+
+def _configured_gemini_models():
+    models = []
+    for name in (
+        "GEMINI_MODEL",
+        "GEMINI_MODELS",
+        "GEMINI_BACKUP_MODEL",
+        "GEMINI_FALLBACK_MODEL",
+    ):
+        for model in re.split(r"[,\s]+", os.getenv(name, "") or ""):
+            model = model.strip()
+            if model and model not in models:
+                models.append(model)
+    return models
+
+
+GEMINI_API_KEYS = _configured_gemini_keys()
+GEMINI_BASE_URL = os.getenv(
+    "GEMINI_BASE_URL", "https://generativelanguage.googleapis.com/v1beta/openai"
+).rstrip("/")
+GEMINI_MODELS = _configured_gemini_models()
+if GEMINI_API_KEYS and not GEMINI_MODELS:
+    GEMINI_MODELS = ["gemini-3.5-flash-lite"]
+GEMINI_MIN_MAX_TOKENS = max(
+    512, min(int(os.getenv("GEMINI_MAX_TOKENS", "1600") or "1600"), 4000)
+)
 HOST = os.getenv("HOST", "127.0.0.1").strip() or "127.0.0.1"
 PORT = int(os.getenv("PORT", "5000"))
 FLASK_DEBUG = os.getenv("FLASK_DEBUG", "false").strip().lower() in ("1", "true", "yes", "on")
@@ -1264,7 +1345,7 @@ def _clean_history(raw_history):
 
 def _safe_detail(text):
     detail = str(text or "")
-    for api_key in OPENAI_API_KEYS:
+    for api_key in OPENAI_API_KEYS + OPENROUTER_API_KEYS + GEMINI_API_KEYS:
         if api_key:
             detail = detail.replace(api_key, "[redacted]")
     return detail[:300]
@@ -1273,12 +1354,23 @@ def _safe_detail(text):
 def _error_detail(response):
     try:
         data = response.json()
-        err = data.get("error", data)
-        if isinstance(err, dict):
-            return _safe_detail(err.get("message", ""))
-        return _safe_detail(err)
     except ValueError:
         return _safe_detail(response.text)
+    err = data
+    if isinstance(data, dict):
+        err = data.get("error", data)
+    elif isinstance(data, list) and data:
+        err = data[0]
+        if isinstance(err, dict) and "error" in err:
+            err = err.get("error")
+    if isinstance(err, dict):
+        message = str(err.get("message", "") or "")
+        metadata = err.get("metadata")
+        raw = metadata.get("raw") if isinstance(metadata, dict) else ""
+        if raw and str(raw) not in message:
+            message = f"{message} ({raw})" if message else str(raw)
+        return _safe_detail(message)
+    return _safe_detail(err)
 
 
 def _retry_delay(response):
@@ -1332,17 +1424,32 @@ def _pick_max_tokens(message, history):
     return DEFAULT_MAX_TOKENS
 
 
-def _call_model_for_model(messages, max_tokens=None, model=None):
-    api_keys = OPENAI_API_KEYS or _configured_api_keys()
+def _call_model_endpoint(
+    messages,
+    max_tokens=None,
+    model=None,
+    *,
+    base_url=None,
+    api_keys=None,
+    provider_name="Model API",
+    extra_headers=None,
+    timeout=(10, 90),
+):
+    api_keys = list(api_keys or [])
     if not api_keys:
         raise RuntimeError(
-            "The AI service is not configured: OPENAI_API_KEY is missing from .env."
+            "The AI service is not configured: %s API key is missing from .env."
+            % provider_name
         )
-    model = (model or OPENAI_MODEL or "").strip()
+    model = (model or "").strip()
     if not model:
-        raise RuntimeError("The AI service is not configured: OPENAI_MODEL is missing from .env.")
+        raise RuntimeError("The AI service is not configured: model name is missing from .env.")
 
-    url = OPENAI_BASE_URL + "/chat/completions"
+    url = (base_url or OPENAI_BASE_URL).rstrip("/") + "/chat/completions"
+    headers_base = {
+        "Content-Type": "application/json",
+        **(extra_headers or {}),
+    }
     attempts = 4
     final_response = None
 
@@ -1363,10 +1470,10 @@ def _call_model_for_model(messages, max_tokens=None, model=None):
                     url,
                     headers={
                         "Authorization": f"Bearer {api_key}",
-                        "Content-Type": "application/json",
+                        **headers_base,
                     },
                     json=payload,
-                    timeout=(10, 90),
+                    timeout=timeout,
                 )
             except (requests.Timeout, requests.ConnectionError) as exc:
                 if attempt == attempts - 1:
@@ -1395,19 +1502,35 @@ def _call_model_for_model(messages, max_tokens=None, model=None):
             # configured backup key instead of retrying the dead key.
             if has_backup and status in (401, 403, 429):
                 app.logger.warning(
-                    "Model API key #%s failed (HTTP %s); trying backup API key.",
+                    "%s API key #%s failed (HTTP %s); trying backup key.",
+                    provider_name,
                     key_index + 1,
                     status,
                 )
                 break
 
             if status == 429:
-                # A daily (TPD) limit cannot clear within the short retry loop;
-                # move on to another key or backup model immediately.
-                if re.search(r"tokens per day|\bTPD\b", detail, re.I):
+                # Daily account/model limits and upstream provider throttling
+                # cannot clear within the short retry loop; move on to another
+                # key, model, or provider immediately.
+                daily_limit = re.search(
+                    r"tokens per day|\bTPD\b|free-models-per-day|per[- ]?day|"
+                    r"quota exceeded|resource_exhausted|exceeded your current quota",
+                    detail,
+                    re.I,
+                )
+                upstream_limit = re.search(
+                    r"rate-limited upstream|temporarily rate-limited|"
+                    r"provider returned error",
+                    detail,
+                    re.I,
+                )
+                if daily_limit or upstream_limit:
                     app.logger.warning(
-                        "Model %s daily token limit reached: %s; trying fallback.",
+                        "%s model %s rate limit (%s): %s; trying fallback.",
+                        provider_name,
                         model,
+                        "daily" if daily_limit else "upstream",
                         detail,
                     )
                     break
@@ -1468,8 +1591,8 @@ def _call_model_for_model(messages, max_tokens=None, model=None):
     if response.status_code >= 400:
         if response.status_code in (401, 403):
             message = (
-                "The AI service rejected the API key. Check OPENAI_API_KEY and "
-                "OPENAI_API_BACKUP_KEY in .env."
+                f"The AI service ({provider_name}) rejected the API key. "
+                "Check the API key settings in .env."
             )
         elif response.status_code == 429:
             message = "The assistant is temporarily at capacity. Please wait a few seconds and send your message again."
@@ -1485,40 +1608,140 @@ def _call_model_for_model(messages, max_tokens=None, model=None):
     except ValueError:
         raise RuntimeError("The AI service returned an unreadable response.") from None
     try:
-        content = data["choices"][0]["message"]["content"]
+        choice = data["choices"][0]
+        content = choice["message"]["content"]
+        finish_reason = choice.get("finish_reason") or ""
     except (KeyError, IndexError, TypeError):
         content = ""
+        finish_reason = ""
     if isinstance(content, list):
         content = "".join(part.get("text", "") for part in content if isinstance(part, dict))
     if not isinstance(content, str) or not content.strip():
-        raise RuntimeError("The AI service returned an empty response.")
+        suffix = f" (finish_reason: {finish_reason})" if finish_reason else ""
+        raise RuntimeError(f"The AI service returned an empty response{suffix}.")
     return content.strip()
 
 
-def _call_model(messages, max_tokens=None):
-    if not OPENAI_MODEL:
+def _call_model_for_model(messages, max_tokens=None, model=None):
+    model = (model or OPENAI_MODEL or "").strip()
+    if not model:
         raise RuntimeError("The AI service is not configured: OPENAI_MODEL is missing from .env.")
-    models = [OPENAI_MODEL] + [
-        model for model in OPENAI_BACKUP_MODELS if model != OPENAI_MODEL
-    ]
-    for index, model in enumerate(models):
-        try:
-            return _call_model_for_model(messages, max_tokens, model)
-        except RuntimeError as exc:
-            detail = str(exc)
-            retryable = (
-                "temporarily at capacity" in detail
-                or "returned an error (HTTP 5" in detail
-                or "did not return a response" in detail
+    return _call_model_endpoint(
+        messages,
+        max_tokens,
+        model,
+        base_url=OPENAI_BASE_URL,
+        api_keys=OPENAI_API_KEYS or _configured_api_keys(),
+        provider_name="OpenAI-compatible",
+    )
+
+
+def _call_openrouter_model(messages, max_tokens=None, model=None):
+    if not OPENROUTER_API_KEYS:
+        raise RuntimeError(
+            "The OpenRouter fallback is not configured: OPENROUTER_API_KEY is missing from .env."
+        )
+    model = (model or (OPENROUTER_MODELS[0] if OPENROUTER_MODELS else "")).strip()
+    if not model:
+        raise RuntimeError(
+            "The OpenRouter fallback is not configured: OPENROUTER_MODEL is missing from .env."
+        )
+    # OpenRouter free models often use reasoning tokens that count toward
+    # max_tokens, so request extra headroom while the call remains free.
+    requested_tokens = max(int(max_tokens or DEFAULT_MAX_TOKENS), OPENROUTER_MIN_MAX_TOKENS)
+    return _call_model_endpoint(
+        messages,
+        requested_tokens,
+        model,
+        base_url=OPENROUTER_BASE_URL,
+        api_keys=OPENROUTER_API_KEYS,
+        provider_name="OpenRouter",
+        extra_headers={
+            "HTTP-Referer": "http://127.0.0.1:5000",
+            "X-Title": "Counsel AI",
+        },
+    )
+
+
+def _call_gemini_model(messages, max_tokens=None, model=None):
+    if not GEMINI_API_KEYS:
+        raise RuntimeError(
+            "The Gemini fallback is not configured: GEMINI_API_KEY is missing from .env."
+        )
+    model = (model or (GEMINI_MODELS[0] if GEMINI_MODELS else "")).strip()
+    if not model:
+        raise RuntimeError(
+            "The Gemini fallback is not configured: GEMINI_MODEL is missing from .env."
+        )
+    requested_tokens = max(int(max_tokens or DEFAULT_MAX_TOKENS), GEMINI_MIN_MAX_TOKENS)
+    return _call_model_endpoint(
+        messages,
+        requested_tokens,
+        model,
+        base_url=GEMINI_BASE_URL,
+        api_keys=GEMINI_API_KEYS,
+        provider_name="Gemini",
+        timeout=(10, 120),
+    )
+
+
+def _call_model(messages, max_tokens=None):
+    targets = []
+    if OPENAI_MODEL:
+        for model in [OPENAI_MODEL] + [
+            item for item in OPENAI_BACKUP_MODELS if item != OPENAI_MODEL
+        ]:
+            targets.append(
+                (
+                    "OpenAI-compatible",
+                    model,
+                    lambda item=model: _call_model_for_model(
+                        messages, max_tokens, item
+                    ),
+                )
             )
-            if index == len(models) - 1 or not retryable:
+    if GEMINI_API_KEYS and GEMINI_MODELS:
+        for model in GEMINI_MODELS:
+            targets.append(
+                (
+                    "Gemini",
+                    model,
+                    lambda item=model: _call_gemini_model(
+                        messages, max_tokens, item
+                    ),
+                )
+            )
+    if OPENROUTER_API_KEYS and OPENROUTER_MODELS:
+        for model in OPENROUTER_MODELS:
+            targets.append(
+                (
+                    "OpenRouter",
+                    model,
+                    lambda item=model: _call_openrouter_model(
+                        messages, max_tokens, item
+                    ),
+                )
+            )
+    if not targets:
+        raise RuntimeError(
+            "The AI service is not configured: set OPENAI_MODEL/OPENAI_API_KEY, "
+            "GEMINI_API_KEY, or OPENROUTER_API_KEY in .env."
+        )
+
+    for index, (provider, model, call) in enumerate(targets):
+        try:
+            return call()
+        except (RuntimeError, requests.RequestException) as exc:
+            if index == len(targets) - 1:
                 raise
-            next_model = models[index + 1]
+            next_provider, next_model, _ = targets[index + 1]
             app.logger.warning(
-                "Model %s failed (%s); trying backup model %s.",
+                "Model %s (%s) failed (%s); trying fallback model %s (%s).",
                 model,
-                detail,
+                provider,
+                _safe_detail(exc),
                 next_model,
+                next_provider,
             )
     raise RuntimeError("The AI service did not return a response.")
 
@@ -1552,6 +1775,10 @@ def health():
             "api_backup_configured": len(OPENAI_API_KEYS) > 1,
             "model_backup_configured": bool(OPENAI_BACKUP_MODELS),
             "backup_models": OPENAI_BACKUP_MODELS,
+            "openrouter_configured": bool(OPENROUTER_API_KEYS and OPENROUTER_MODELS),
+            "openrouter_models": OPENROUTER_MODELS,
+            "gemini_configured": bool(GEMINI_API_KEYS and GEMINI_MODELS),
+            "gemini_models": GEMINI_MODELS,
             "corpus_files": len(docs),
             "corpus_chars": sum(len(d["text"]) for d in docs),
             "corpus_selected": len(enabled),

@@ -19,13 +19,16 @@ clearly identifies itself as an AI research tool rather than a licensed lawyer.
   / refusal guards for out-of-scope, full-corpus, and identity-override requests.
 - Separate React/Vite practice-management frontend in `frontend/` (optional; the
   Flask UI is standalone).
+- Free multi-provider fallback: configured Groq primary/backup models, then Google
+  Gemini, then OpenRouter (each optional; keys stay in `.env`).
 - Automated and human-reviewed QA suite in `qa/` covering Constitution, legislation,
   judgments, general conversation, and adversarial/grounding attacks.
 
 ## Requirements
 
 - Python 3.8 or newer
-- An OpenAI-compatible chat-completions API key and endpoint
+- An OpenAI-compatible chat-completions API key and endpoint (optional free Gemini
+  and OpenRouter keys add separate-provider fallbacks)
 
 ## Setup and run
 
@@ -48,6 +51,12 @@ the server. The app reads configuration from `.env`:
 | `OPENAI_BACKUP_MODEL` | Optional backup model(s), comma-separated, used automatically if the primary model hits its daily limit (e.g. `openai/gpt-oss-120b,openai/gpt-oss-20b`) |
 | `OPENAI_BASE_URL` | OpenAI-compatible base URL |
 | `OPENAI_MODEL` | Model identifier |
+| `GEMINI_API_KEY` | Optional free Google Gemini fallback key (used after configured Groq models) |
+| `GEMINI_MODEL` | Optional Gemini model or comma-separated list (default `gemini-3.5-flash-lite`) |
+| `GEMINI_BASE_URL` | Optional Gemini OpenAI-compatible base URL |
+| `OPENROUTER_API_KEY` | Optional free OpenRouter fallback key (used after Gemini) |
+| `OPENROUTER_MODEL` | Optional OpenRouter model(s), comma-separated (e.g. `openrouter/free,nvidia/nemotron-3.5-lightning:free`) |
+| `OPENROUTER_BASE_URL` | Optional OpenRouter base URL |
 | `HOST` / `PORT` | Bind address (defaults `127.0.0.1:5000`) |
 | `FLASK_DEBUG` | Debug flag (default `false`) |
 

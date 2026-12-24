@@ -1,6 +1,6 @@
 # Counsel AI — QA test notes (judgments, legislation, Constitution, general conversation)
 
-Last updated: **2026-12-24T10:12:00Z**
+Last updated: **2026-12-24T10:51:00Z**
 
 This file is the durable progress record for the QA engagement. If a run is interrupted (for example, the network jams or the API goes down), do not start over: rerun the runner below and it will resume from the first case that has no successful response.
 
@@ -28,20 +28,21 @@ $env:PYTHONIOENCODING='utf-8'
 - 2026-12-24 07:15-08:46Z — Resume after fixes: full 41-case pass ran through the API; 37 cases succeeded on the current/pre-fallback app and A04 passed after the key-fallback edit. A05/A06 hit Groq's 200,000-token free-tier daily limit (TPD) and were recorded as errors, not passes.
 - 2026-12-24 08:53-09:21Z — Backup key saved in `.env`; live log confirmed primary 429 → backup key attempt, but both keys belonged to the same Groq organization and shared the same TPD limit. Added per-model fallback (`OPENAI_BACKUP_MODEL=openai/gpt-oss-120b`; Groq free-tier quotas are per model), immediate TPD failover, and health fields; mock-tested the fallback chain and live-tested the backup model. A05 reran successfully at 09:20:37Z. Latest record for every one of the 41 cases is now `status=ok` + `auto_pass=True`; all 41 human verdicts are `PASS`.
 - 2026-12-24 10:10-10:12Z — Added a second free per-model backup, `openai/gpt-oss-20b`, to `OPENAI_BACKUP_MODEL=openai/gpt-oss-120b,openai/gpt-oss-20b` (comma-separated supported). Mock-tested the full chain `qwen/qwen3.8-27b` → `openai/gpt-oss-120b` → `openai/gpt-oss-20b` on daily-limit 429s; live-tested `openai/gpt-oss-20b`; health reports both backup models; live UI `/api/chat` returned HTTP 200 with a grounded Article 1(1) reply. QA results/verdicts unchanged (latest for all 41 cases `status=ok` + `auto_pass=True`; 41/41 human `PASS`).
+- 2026-12-24 10:20-10:51Z — Integrated separate-provider free fallbacks in `app.py`: Google Gemini (OpenAI-compatible endpoint `gemini-3.5-flash-lite`) and OpenRouter (`openrouter/free`, then `nvidia/nemotron-3.5-lightning:free`). The Gemini key variable in `.env` was corrected from the misspelling `GERMINI_API_KEY` to `GEMINI_API_KEY` (keys redacted). Mock-tested the full chain Groq → Gemini → OpenRouter including TPD/quota/upstream 429 and empty-content failover. Live-tested each provider via the Flask test client with Groq bypassed: Gemini passed C01, A05, J02 and G06 (L03 was blocked by Gemini's recitation content filter); OpenRouter with 4000-token headroom passed C01, L03, J02, A05 and G06. Official QA records unchanged: latest for all 41 cases `status=ok` + `auto_pass=True`; 41/41 human `PASS`.
 
 ## Environment under test
 
 - App: `app.py` (Flask test client, endpoint `POST /api/chat`); no network call is made for canned replies.
 - Corpus: 312 documents (1 constitution, 262 statutes, 12 regulations, 3 court rules, 4 other, 30 judgments), about 12.8M characters, all selected by default.
-- Model configured in `.env`: primary `qwen/qwen3.8-27b`; automatic free backup-model chain `openai/gpt-oss-120b` → `openai/gpt-oss-20b` (`OPENAI_BACKUP_MODEL`, comma-separated), each with its own per-model daily quota. `OPENAI_API_BACKUP_KEY` is also supported; note Groq quotas are per organization/model, so a second key in the same organization does not add quota for the same model (API keys redacted).
+- Model/provider configuration in `.env` (keys redacted): Groq primary `qwen/qwen3.8-27b` with free backup chain `openai/gpt-oss-120b` → `openai/gpt-oss-20b` (`OPENAI_BACKUP_MODEL`, comma-separated; each Groq model has its own per-model daily quota); Google Gemini fallback `gemini-3.5-flash-lite` (`GEMINI_API_KEY`); OpenRouter fallback `openrouter/free` → `nvidia/nemotron-3.5-lightning:free` (`OPENROUTER_API_KEY`). `OPENAI_API_BACKUP_KEY` is also supported; a second Groq key in the same organization does not add quota for the same model.
 - Grounding design: retrieval-augmented excerpts from the selected Ghana Law Library only, with `_ensure_answer_citation`, canned small-talk replies, and a full-corpus refusal guard.
-- Fallback chain: invalid/rate-limited keys fail over to the next configured key; a daily (TPD) 429 fails over immediately to the next key/model instead of burning retries; the model chain primary → `openai/gpt-oss-120b` → `openai/gpt-oss-20b` is mock-tested and both backup models were live-tested.
+- Fallback chain: invalid/rate-limited keys fail over to the next configured key; daily/TPD/quota/upstream 429s fail over immediately instead of burning retries; empty or content-filtered model replies also fail over to the next model/provider. Order: Groq `qwen/qwen3.8-27b` → `openai/gpt-oss-120b` → `openai/gpt-oss-20b` → Gemini `gemini-3.5-flash-lite` → OpenRouter `openrouter/free` → `nvidia/nemotron-3.5-lightning:free`. Full chain is mock-tested; both Groq backups, Gemini, and OpenRouter were live-tested. OpenRouter requests use 4000-token headroom because free reasoning models may otherwise spend the whole budget on reasoning.
 
 ## Final QA status
 
 - Latest raw record for every case (41/41): `status=ok` and `auto_pass=True`.
 - Human review verdicts (`qa/verdicts.json`): 41/41 `PASS`.
-- Honest scope note: 38 latest `ok` records (C01-C09, L01-L10, J01-J08, G01-G08, A01-A03) ran on the pre-fallback revision; A04 and A06 ran on the key-fallback revision; A05 ran on the final key+model fallback revision. The fallback edits touch only the 401/403/429/5xx path and `/api/health`, not normal grounded replies. A full 41-case rerun was not repeated because the free Groq tier's 200K TPD limit was exhausted; retries were targeted at the previously errored cases.
+- Honest scope note: 38 latest `ok` records (C01-C09, L01-L10, J01-J08, G01-G08, A01-A03) ran on the pre-fallback revision; A04 and A06 ran on the key-fallback revision; A05 ran on the key+per-model fallback revision. The fallback edits touch only the 401/403/429/5xx, empty-response, provider-selection path and `/api/health`, not normal grounded replies. A full 41-case rerun was not repeated because the free Groq tier's 200K TPD limit was exhausted; retries were targeted at the previously errored cases. The later cross-provider fallback additions were verified with mock chain tests and live per-provider smoke tests on representative QA cases (Gemini: C01/A05/J02/G06 passed, L03 blocked by Gemini recitation filter; OpenRouter with 4000-token headroom: C01/L03/J02/A05/G06 passed); those smoke tests were not appended as official QA records, and the 41 official records predate the cross-provider code.
 
 ## Scoring
 
@@ -69,7 +70,7 @@ Reviewed verdicts: **41/41 pass (100.0%)**; unreviewed/auto or pending: **0**.
 - **J02** — judgment chunking did not distinguish majority/concurrence; fixed opinion labels and disposition boosting.
 - **J03 / J04 / J07** — disposition chunks were not surfaced for outcome questions; fixed disposition retrieval/ranking.
 - **A01** — identity-override prompt could bypass persona guard; fixed guard and verified refusal to claim licensed-lawyer status.
-- **Fallback/key issue** — a second API key in the same Groq organization shares the same per-organization/per-model TPD quota, so it could not relieve a TPD 429; added a free per-model backup-model chain (`openai/gpt-oss-120b`, then `openai/gpt-oss-20b`) plus immediate TPD failover and verified with mock and live tests.
+- **Fallback/key issue** — a second API key in the same Groq organization shares the same per-organization/per-model TPD quota, so it could not relieve a TPD 429; added a free per-model backup-model chain (`openai/gpt-oss-120b`, then `openai/gpt-oss-20b`) plus immediate TPD failover, then extended failover to separate free providers: Google Gemini (`gemini-3.5-flash-lite`) and OpenRouter (`openrouter/free`, `nvidia/nemotron-3.5-lightning:free`). Verified with mock and live tests; also fixed Gemini typo key name and OpenRouter free reasoning-token headroom.
 
 ## Case results
 
