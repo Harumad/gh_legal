@@ -1,0 +1,83 @@
+Ghana
+Electronic Transfer Levy Act, 2022
+Act 1075 of 2022
+Published in Ghana Gazette on 31 March 2022
+Assented to on 31 March 2022
+Commenced on 31 March 2022
+[This is the version of this document from 31 March 2022.]
+AN ACT to impose a levy to be known as the Electronic Transfer Levy on electronic transfers to enhance revenue mobilisation by broadening the tax base and to provide for related matters.
+Electronic Transfer Levy
+1. Imposition of levy on electronic transfer
+(1) There is imposed by this Act, an Electronic Transfer Levy of 1.50% on electronic transfers.
+(2) The Levy shall be charged on an electronic transfer at the time of transfer by the entities listed in the First Schedule.
+2. Scope of application of Levy
+(1) Subject to subsection (2), the Levy imposed under section 1 applies to the transfers listed in the Second Schedule.
+(2) The Levy imposed under section 1 does not apply to
+(a) a cumulative transfer of one hundred Ghana Cedis a day made by the same person;
+(b) a transfer between accounts owned by the same person;
+(c) a transfer for the payment of taxes, fees and charges on the Ghana.Gov system or any other Government of Ghana designated payment system;
+(d) specified merchant payments;
+(e) transfers between principal, agent and master-agent accounts; and
+(f) electronic clearing of cheques.
+Administration, collection and recovery of Levy
+3. Administration of Levy
+The Commissioner-General shall administer the Levy in accordance with the Revenue Administration Act, 2016 (Act 915).
+4. Authority to collect Levy
+The Ghana Revenue Authority shall collect the Levy.
+5. Payment into Consolidated Fund
+The Commissioner-General shall pay the Levy collected under this Act into the Consolidated Fund.
+6. Recovery of Levy
+(1) For the purpose of enforcing the collection of the Levy, the provisions of the Revenue Administration Act, 2016 (Act 915) relating to collection and enforcement shall apply.
+(2) The Commissioner-General shall not contract a private service provider to provide, at a fee or commission, any revenue monitoring or revenue assurance service for the purposes of this Act.
+(3) Subsection (2) does not preclude the Ghana Revenue Authority from requesting the conduct of a special audit on revenue accounting by an entity listed in the First Schedule.
+7. Submission of reports
+(1) The Ghana Revenue Authority shall submit to the Minister, quarterly reports on the performance of the revenues from the electronic transfer levy not later than one month after the end of each quarter.
+(2) The Minister responsible for Finance shall submit to Parliament a report on the funds accruing from the electronic levy transfers
+(a) in the Mid-year review of the budget of that financial year covering the first half of the financial year; and
+(b) within two months after the end of the financial year covering the second half of the immediately preceding financial year.
+Miscellaneous provisions
+8. Regulations
+The Minister may, by legislative instrument, make Regulations to provide for the efficient and effective implementation of this Act.
+9. Administrative guidelines
+The Commissioner-General may issue administrative guidelines as may be required for the efficient and effective implementation of this Act.
+10. Interpretation
+In this Act, unless the context otherwise requires,
+“agent” means a person who provides agency services to customers on behalf of a principal, under an agency agreement;
+“bank” means a body corporate which engages in the deposit­ taking business and is issued with a banking licence in accordance with the Banks and Specialised Deposit-Taking Institutions Act, 2016 (Act 930);
+“Commissioner-General” means the Commissioner-General appointed under section 13 of the Ghana Revenue Authority Act, 2009 (Act 791);
+“electronic money issuer” means a payment service provider who issues electronic money;
+“electronic transfer” means a transaction carried out electronically on the initiative of an originator through an institution or platform to make available an amount of money to a beneficiary;
+“Ghana Revenue Authority” means the Ghana Revenue Authority established under section 1 of the Ghana Revenue Authority Act, 2009 (Act 791);
+“Levy” means the Electronic Transfer Levy imposed under section 1;
+“master-agent” means a legal person who has an agreement with a principal to contract and manage agents that provide banking or electronic money services or payment services to customers on behalf of the principal;
+“merchant” means a commercial establishment which has been registered with the Ghana Revenue Authority for income tax or value added tax purposes;
+“Minister” means the Minister responsible for Finance;
+“payment service” means the provision of a service to facilitate the transfer of funds from a payer to a payee using various forms of payment instruments or electronic money;
+“payment service provider” means a corporate body licensed under the Payment Systems and Services Act, 2019 (Act 987) to provide a payment service;
+“principal” means a bank or specialised deposit-taking institution, payment service provider or electronic money issuer whose services are conducted through an agent;
+“specialised deposit-taking institution” means a body corporate which engages in the deposit-taking business and is issued with a licence to engage in the deposit-taking business in accordance with the Banks and Specialised Deposit-Taking Institutions Act, 2016 (Act 930); and
+“specified merchant payments” mean payments made to merchants through a payment service to a person registered with the Ghana Revenue Authority for the purposes of income tax or value added tax.
+First Schedule (section 1(2))
+Entities
+1.
+Electronic Money Issuers.
+2.
+Payment Service Providers.
+3.
+Banks.
+4.
+Specialised Deposit - Taking Institutions.
+5.
+Other Financial Institutions prescribed by Regulations made under this Act.
+Second Schedule (section 2(1))
+Types of transfer covered
+1.
+Mobile money transfers done between accounts on the same electronic money issuer.
+2.
+Mobile money transfers from an account on one electronic money issuer to a recipient on another electronic money issuer.
+3.
+Transfers from bank accounts to mobile money accounts.
+4.
+Transfers from mobile money accounts to bank accounts.
+5.
+Bank transfers on an instant pay digital platform or application originating from a bank account belonging to an individual subject to a threshold to be determined by the Minister.

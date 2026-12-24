@@ -1,0 +1,386 @@
+Ghana
+Weights and Measures Act, 1964
+Act 255 of 1964
+Published
+Assented to on 19 October 1964
+Commenced on 31 December 1964
+[This is the version of this document from 31 December 1964.]
+[The commencement date of this work could not be ascertained. We used the date 31 December of the year in which it was published.]
+AN ACT to amend the law relating to weights, weighing machines and measures.
+BE IT ENACTED by the President and the National Assembly in this present Parliament assembled as follows:—
+Part I – Units and standards of measurement
+1. Yard or metre to be primary unit of length
+(1) The primary unit of measurement of length shall be the yard or the metre.
+(2) The yard shall be 0.9144 metre exactly.
+2. Pound or kilogramme to be primary unit of mass or weight
+(1) The primary unit of measurement of mass or weight shall be the pound or the kilogramme.
+(2) The pound shall be 0.45359237 kilogramme exactly.
+3. Other units
+All other units of measurement of length, mass or weight, area, volume and capacity to be used in Ghana shall be derived from one or other of the primary units.
+4. Definition of units in First Schedule
+(1) The First Schedule shall have effect for defining for the purposes of all measurements falling to be made in Ghana the units of measurement set out in that Schedule.
+(2) Subject to the provisions of subsection (2) of section 1, subsection (2) of section 2 and section 3 of this Act, the President may by legislative instrument amend the First Schedule to this Act by adding or removing any unit.
+5. References in enactments to weight or measure
+Any reference in any enactment to the weight or measure of any article or thing shall be deemed to be a reference to the weight or measure of the article or thing as determined in accordance with the First Schedule to this Act and, where the reference is in relation to any article or thing referred to in subsection (2) or (3) of section 26 of this Act it shall, unless the contrary intention appears, be deemed to be a reference to the weight or measure of the article or thing as determined by reference to the units of measurement authorised in relation thereto by the respective one of those subsections.
+6. Primary standards
+(1) The Minister shall cause to be maintained standards of the yard, metre, pound and kilogramme which shall be the primary standards by reference to which in Ghana, all other standards of those units and any other unit of measurement derived from those units shall, subject to the provisions of this Act, be maintained.
+(2) The Minister shall also cause to be maintained such weighing machines and other articles as appear to him necessary for the purposes of giving effect to this section.
+(3) A primary standard shall be in such form and of such material and shall be kept in such place and under the control of such person as the President may by legislative instrument provide and the form, material and place of keeping to be provided under this subsection shall be such as to be as far as practicable, proof against mechanical and atmospheric agencies and all other sources of error.
+(4) The Minister shall at such times and in such manner as the President may by legislative instrument direct cause the value of each of the primary standards to be determined or redetermined and shall cause any of the said standards to be replaced at such times as the President may so direct.
+7. Secondary standards
+(1) The Minister shall cause to be maintained secondary standards in accordance with the provisions of this section.
+(2) The secondary standards shall consist of standards of all the weights and measures set out in the Second Schedule to this Act.
+(3) The secondary standards shall be in such form and of such material and shall be kept in such place and under the control of such person as the President may by legislative instrument, provide and a secondary standard of a measure of length or capacity shall—
+(a) be provided either as a separate standard or by means of divisions marked on a standard of a larger measure and
+(b) either be marked in whole or in part with subdivisions representing any smaller unit of measurement or multiples or fractions of such a unit or have no such markings,
+as the President may direct in any such instrument.
+(4) The Minister shall at such intervals not exceeding four years as the President may by legislative instrument prescribe, while any secondary standard remains in use, cause the value of each such standard to be redetermined by reference to such one or more of the primary standards as may be appropriate and shall cause any of the secondary standards to be replaced at such times as the President may by legislative instrument direct.
+(5) The President may by legislative instrument amend the Second Schedule to this Act by adding or removing any weight or measure.
+(6) The weights and measures maintained under this section shall as far as appears to the President to be practicable, correspond to the weights and measures prescribed under subsection (4) of section 26 of this Act for use for trade.
+8. Duplicate standards
+(1) The Minister may provide such copies of the secondary standards as appear to him necessary for carrying into effect the purposes of this Act and shall cause them to be authenticated as duplicate standards in such manner as may be prescribed and may cancel any such duplicate standard by notice in the Gazette.
+(2) Each duplicate standard, while it continues in use shall, at such intervals and in such place and in such manner as may be prescribed, be compared with the secondary standard representing the unit which the duplicate standard purports to represent and shall if found to be inaccurate as a result of such comparison, be corrected and adjusted unless the Minister cancels it under subsection (1) of this section.
+(3) In any proceedings any standard purporting to be authenticated as a duplicate standard under this section shall, until the contrary is proved, be deemed to be such a standard and to be true and accurate.
+Part II – Inspectors of Weights and Measures
+9. Chief Inspector of Weights and Measures
+The Commissioner of Police shall be the Chief Inspector of Chief Weights and Measures.
+10. Deputy Chief Inspectors and inspectors
+(1) The Minister may, by notice published in the Gazette, appoint for each district specified in the notice—
+(a) a person to be a Deputy Chief Inspector of Weights and Measures,
+(b) persons to be inspectors of weights and measures.
+(2) Every police officer not below the rank of Assistant Superintendent shall have throughout Ghana all the powers of a Deputy Chief Inspector.
+(3) In this section “district” means a district for the purposes of Part II of the Courts Act, 1960 (CA. 9).
+11. General duties of inspectors
+The Chief Inspector shall have the general supervision of all other inspectors, and every inspector shall make such returns and furnish such information as the Chief Inspector may require and, generally, shall conform to the directions of the Chief Inspector.
+12. Examination of weights and measures by Deputy Chief Inspectors
+(1) The Chief Inspector shall cause such duplicate standards and weighing-machines as he may think requisite to be procured and delivered to the Deputy Chief Inspectors, and every Deputy Chief Inspector shall, at such times and places as the Chief Inspector shall appoint (of which appointments public notice shall be given), attend with his duplicate standards and weighing-machines, and examine all weights, weighing-machines, and measures brought to him.
+(2) If any weight, measure, or weighing-machine is of such description as not to be capable of being readily and conveniently brought to a Deputy Chief Inspector for the purpose of examination, he may, upon the written request of the person in possession of, and responsible for, that weight, measure, or weighing-machine, and upon payment by the person making the request of the prescribed fee, attend at the premises where the weight, measure, or weighing-machine is, and there examine it.
+13. Marking and stamping of weights, weighing machines, and measures
+(1) An inspector shall examine every weight and measure which is brought to him for the purpose of verification, and shall compare it with the corresponding duplicate standard.
+(2) If he finds it to be just, and not already stamped or marked, he shall stamp or mark it in the prescribed manner.
+(3) An inspector shall also stamp and mark in the prescribed manner any weighing-machine brought or submitted to him for examination which he finds to be just and accurate and not already stamped and marked.
+14. Delivery of certificate of justness
+(1) Whenever an inspector stamps, marks, or verifies any weight, weighing-machine, or measure, he shall enter in a book kept by him particulars of the stamping, marking, or verification and shall on demand deliver to the person bringing or submitting to him that weight, weighing-machine or measure a certificate of justness in respect thereof, in the form set out in the Third Schedule to this Act.
+(2) Any such certificate shall remain in force for such period as may be prescribed, and no longer.
+(3) Every inspector who neglects or refuses to deliver a certificate of justness as required under this section shall be guilty of an offence and shall, on summary conviction, be liable to a fine not exceeding ten pounds.
+15. Effect of a certificate of justness
+A weight, weighing-machine, or measure marked or stamped under this Act by any inspector may, so long as the certificate of justness in respect thereof remains in force, be used in any part of Ghana, unless it be unjust.
+16. Inspectors to enter premises and seize weights and measures suspected to be false, etc.
+(1) Every inspector may subject (except in the case of a police officer in uniform) to the production if so requested, of his credentials at all reasonable times enter any shop, store, warehouse, stall, yard, or other place, in which he has reasonable cause to believe that goods are bought, sold, exposed, or kept for sale, or weighed or measured for conveyance or carriage, and may require the production of, and may examine, any weight, weighing-machine and measure that may be there.
+(2) If, on the examination, the inspector has reasonable cause to believe that any such weight, weighing-machine, or measure is made or used contrary to any of the provisions of this Act, or of any statutory instrument made thereunder, he may seize, carry away, and detain it for the purpose of comparison thereof with a duplicate standard.
+(3) Any person who neglects or refuses to produce for examination under this section any weight, weighing-machine or measure in his possession or custody or on his premises or refuses to permit an inspector to examine it under this section or wilfully obstructs the entry of the inspector under this section or otherwise wilfully obstructs or hinders an inspector acting under this section shall be guilty of an offence and shall, on summary conviction, be liable to a fine not exceeding twenty-five pounds.
+17. Inspector not to adjust weight, etc.
+No inspector shall repair, alter, or adjust any weight, weighing-machine, or measure examined by him and any inspector who contravenes this section shall be guilty of an offence and shall, on summary conviction, be liable to a fine not exceeding ten pounds.
+Part III – Marking of weights, weighing-machines, and measures
+18. Weights, etc. used for trade to be stamped or marked
+No weight, weighing-machine, or measure shall be used for trade, unless it be stamped or marked by an inspector under this Act.
+19. Marks required on weights
+Except where its purported value is less than such value as may be prescribed, every weight shall have its purported value expressed in legible figures and letters on the top or side thereof.
+20. Marks required on counterpoises
+Except where the value of the weight of which it purports to be the equivalent is less than such value as may be prescribed, every counterpoise used with any weighing-machine shall have conspicuously and legibly stamped or marked thereon the letter C and the first-mentioned value.
+21. Restriction of use of lead and pewter
+(1) Subject to subsection (2) of this section, no weight or counterpoise made of lead or pewter or any mixture thereof shall be used for trade unless that weight or counterpoise is wholly and substantially cased with brass, copper, or iron, and legibly stamped or marked “cased”.
+(2) This section shall not prevent the insertion of such a plug of lead or pewter into any weight or counterpoise as may be required for the purpose of adjusting that weight or counterpoise or affixing thereon any stamp or mark required by this Act.
+22. Iron weights to have plug for stamp
+An inspector may refuse to stamp any iron weight or any weight cased with iron, unless it has a plug of softer metal upon which to impress or affix the stamp.
+23. Marks required on measures
+Every measure, of capacity or length, shall have its purported value expressed in legible figures and letters thereon, and, in the case of a measure of capacity, on the outside thereof.
+24. Mode of filling measures of capacity
+(1) A measure of capacity constructed as follows, that is to say, having a portion made of metal or other suitable material, and sufficient to bear the stamps or marks required by this Act, extending from the lower end, and the upper portion made wholly or partially of glass or other transparent material, so that the level of the surface of the contents may be clearly seen, and with the level line distinctly marked upon the transparent portion, may be used for measuring liquids and shall be filled to the level of the line so marked.
+(2) All measures used for measuring liquids not constructed as described in subsection (1) of this section shall be filled to the level of the brim.
+(3) All measures of capacity used for any other purpose than measuring liquids shall, either be stricken with a round stick or roller, straight and of the same diameter from end to end, or if the article sold cannot, from its size and shape, conveniently be stricken, shall be filled in all parts as nearly to the level of the brim as the size and shape of the article will admit.
+25. Inspectors not to mark weights, etc., not complying with Part III
+No inspector shall stamp, mark or certify to the justness of any weight, weighing-machine or measure which fails to comply with any requirement prescribed in relation thereto by sections 19, 20, 21, 23, or 24 of this Act.
+Part IV – Offences relating to weighing and measuring for trade, etc.
+26. Units of measurement, weights and measures lawful for use for trade
+(1) No person shall use for trade any unit of measurement of length, area, volume, capacity, mass or weight which is not included in the First Schedule to this Act.
+(2) No person shall use the carat (metric) for trade except for the purposes of transactions in precious stones or pearls; and no person shall use the ounce troy for trade except for the purposes of transactions in or in articles made from gold, silver, platinum, diamonds or other precious metals or stones including transactions in gold or silver thread, lace or fringe.
+(3) No person shall use the ounce apothecaries, drachm, scruple, fluid drachm or minim for trade otherwise than for the purposes of transactions in drugs.
+(4) Regulations may provide that the weights and measures representing denominations of the units of measurement of weight, length, area, volume and capacity specified in the First Schedule to this Act shall, for the purposes of use for trade, be limited to weights and measures representing such denominations as may be prescribed.
+(5) Any person who contravenes subsections (1), (2) or (3) of this section or who in contravention of any regulations made under subsection (4) of this section uses for trade or has in his possession for use for trade any weight or measure, shall be guilty of an offence and shall be liable on summary conviction to a fine not exceeding ten pounds.
+(6) Regulations may prescribe what may be treated for the purposes of use for trade as the equivalent of, or of any multiple or fraction of any unit of measurement, included in the First Schedule to this Act in terms of any other such unit.
+(7) Subsection (1) of this section shall not apply to the prescribing of or the dispensing of a prescription for drugs, and nothing in any regulations under subsection (6) of this section shall apply to any transactions in drugs; but the Minister and the Minister responsible for Health acting jointly and with the consent of the President may by legislative instrument which shall have effect notwithstanding any tiling in any other enactment—
+(a) prescribe what may be treated for the purposes of dealings with drugs as the equivalent of, or of any multiple or fraction of, any unit of measurement included in the First Schedule to this Act in terms of any other such unit;
+(b) require that any person carrying out any such dealing with drugs as is specified in the instrument for the purposes of which the quantity of the drugs is expressed in terms of any such unit as is first referred to in paragraph (a) of this subsection which is so specified shall carry out that dealing in terms of such equivalent quantity prescribed under paragraph (a) of this subsection as is so specified.
+(8) In this section “denominations” means the units specified in the First Schedule or any multiples or fractions thereof.
+27. Refusal of seller to weigh or measure
+(1) Every person selling goods, whether on his own behalf or on behalf of another, by weight or measure, in any warehouse, store, or shop, or market, or public place, shall, upon being so required by the person to whom the goods are delivered and in the presence of the last-mentioned person—
+(a) if the goods are sold by weight, weigh the goods; or
+(b) if the goods are sold by measure, measure the goods.
+(2) Any person required under this section to weigh or measure any goods who refuses or neglects so to do in the manner required by this section shall be guilty of an offence and shall, on summary conviction, be liable to a fine not exceeding ten pounds.
+28. Uses of illegal weights, etc.
+(1) Any person who uses for trade, or who has in his possession for use for trade, any weight, weighing machine or measure—
+(a) which is false or unjust or,
+(b) which, being required by this Act to be stamped or marked by an inspector is not so stamped or marked or,
+(c) which, being of a class in respect of which a certificate of justness is required to be in force by this Act, there is no such certificate in force in respect thereof,
+shall be guilty of an offence and shall, on summary conviction be liable to a fine not exceeding twenty-five pounds or in the case of a subsequent offence to a fine not exceeding fifty pounds.
+29. Fraud in use of weight, etc.
+Where any fraud is wilfully committed in the use for trade of any weight, weighing-machine or measure, the person committing the fraud, and every person party to the fraud, shall be guilty of an offence and shall on summary conviction, be liable to a fine not exceeding twenty-five pounds, or, in the case of a subsequent offence, to a fine not exceeding fifty pounds or to imprisonment not exceeding six months or to both such fine and imprisonment.
+30. Inspector stamping without verification etc.
+Any inspector who stamps or marks or certifies to the justness of any weight or measure without duly verifying the same by comparison with the proper duplicate standard in his possession or is guilty of breach of any duty imposed on him by this Act shall be guilty of an offence and shall on summary conviction, be liable to a fine not exceeding ten pounds.
+31. Dealing in unjust weights, etc.
+Every person who knowingly makes or sells, or knowingly causes to be made or sold, any unjust weight, weighing-machine, or measure shall be guilty of an offence and shall, on summary conviction, be liable in respect of the first offence to a fine not exceeding fifty pounds, or, in respect of a subsequent offence, to a fine not exceeding one hundred pounds, or to imprisonment not exceeding one year or to both such fine and imprisonment.
+32. Forging marks, etc.
+Every person who forges or counterfeits, or causes or procures to be forged or counterfeited, or knowingly assists in forging or counterfeiting any stamp or mark used for stamping or marking any weight, weighing-machine, or measure under this Act shall be guilty of an offence and shall, on summary conviction, be liable to a fine not exceeding one hundred pounds, or to imprisonment for any period not exceeding one year or to both.
+33. Dealing in counterfeit weights, etc.
+Every person who knowingly sells, utters, disposes of or exposes for sale any weight, weighing-machine, or measure with any forged or counterfeit stamp or mark thereon, resembling, or intended to resemble, any stamp or mark used under this Act, shall be guilty of an offence and shall, on summary conviction, be liable to a fine not exceeding twenty-five pounds or to imprisonment for any period not exceeding six months or to both.
+34. Alteration of marked weight or measure
+Every person who, with intent to defraud—
+(a) alters any weight, weighing-machine, or measure stamped or marked according to this Act; or
+(b) uses for trade any weight, weighing-machine, or measure so altered,
+shall be guilty of an offence and shall, on summary conviction be liable in respect of a first offence, to a fine not exceeding twenty-five pounds, or, in respect of a subsequent offence, to a fine not exceeding one hundred pounds, or to imprisonment for any period not exceeding one year or to both such fine and imprisonment.
+35. Forfeiture on conviction
+Where an inspector has reasonable cause to believe that an offence under this Act has been committed in respect of any weight, weighing-machine, or measure, he may seize the weight, weighing-machine, or measure, and, upon conviction of any person of an offence in relation thereto, that weight, weighing-machine, or measure shall be liable, at the discretion of the Court, to be forfeited to the Republic.
+Part V – Miscellaneous
+36. Offences by bodies of persons
+Where an offence under this Act or any statutory instrument made thereunder, which has been committed by a body of persons is proved to have been committed with the consent or connivance of or to be attributable to any neglect on the part of any person who was at the time of the commission of the offence, or who at that time was purporting to act as—
+(a) in the case of a body corporate not being a partnership, a director, manager, secretary or other similar officer of the body corporate, or
+(b) in the case of a partnership, a partner,
+that person as well as the body of persons shall be guilty of that offence and shall be liable to be proceeded against and punished accordingly.
+37. Saving as to vessels not represented as authorised measures, etc.
+Nothing in this Act shall—
+(a) prevent the sale or subject a person to a penalty under this Act for the sale of anything in any vessel where the vessel is not represented as containing any amount of a measure authorised under this Act, or
+(b) subject a person to a penalty under this Act for the possession of any vessel where it is shown that that vessel is not intended for use as a measure.
+38. Regulations
+(1) The Minister may, by legislative instrument, make such regulations as may be necessary for carrying into effect the purposes of this Act.
+(2) Without prejudice to subsection (1) of this section, regulations may be made under that subsection—
+(a) prescribing or making provision for anything which under this Act may be prescribed or provided for by regulations, and
+(b) prescribing the fees to be charged for stamping, marking or verifying weights, weighing machines and measures.
+39. Interpretation
+(1) In this Act, except where the context otherwise requires—
+“credentials” means such evidence as to the fact of a person’s being an inspector as may be prescribed;
+“duplicate standard” means a duplicate standard maintained under section 8 of this Act;
+“inspector” includes the Chief Inspector, a Deputy Chief Inspector and an Inspector of Weights and Measures;
+“international definition” in relation to any unit of measurement, means the definition of that unit recognised by the General Conferences of Weights and Measures from time to time convened by the International Bureau of Weights and Measures;
+“measure” includes any instrument for the measurement of length, area, volume, capacity temperature, pressure or gravity;
+“Minister” means the Minister responsible for Trade;
+“prescribed” means prescribed by regulations made under section 38 of this Act;
+“primary standard” means a standard maintained under section 6 of this Act;
+“primary unit” means a primary unit referred to in section 1 or 2 of this Act;
+“secondary standard” means a standard maintained under section 7 of this Act;
+“trade” means any contract, bargain, sale or dealing made or had in Ghana for any work, goods, wares or merchandise or thing which has been or is to be done, sold, delivered, carried or agreed for by weight or measure and the collection of tolls or duties charged or collected according to weight or measure.
+“weighing machine” includes balance scale, beam, steel yard, counterpoise and every other machine for determining weight not prohibited by this Act.
+(2) Where any weight, weighing-machine or measure is found in the possession of any person carrying on trade, or in or upon the premises of any person which (whether a building or in the open air, and whether open or enclosed) are used for trade, that person shall be deemed for the purposes of this Act, unless the contrary is proved, to have that weight, weighing-machine or measure in his possession for use for trade.
+40. Repeal and saving
+(1) The Weights and Measures Ordinance (Cap. 188) as subsequently amended is hereby repealed.
+(2) Any statutory instrument made under the said Ordinance and in force immediately before the commencement of this Act shall continue in force as if made under the corresponding provision of this Act.
+41. Transitional provisions
+(1) The standards of the yard and the pound maintained in pursuance of section 11 of the Weights and Measures Ordinance (Cap. 188) shall be the primary standards of those units of measurement for the purposes of this Act and shall continue to be maintained as heretofore until other provision is made under section 6 of this Act.
+(2) The standards of units of measurement other than the yard and the pound, maintained in pursuance of section 11 of the Weights and Measures Ordinance (Cap. 188) shall be the secondary standards of those units for the purposes of this Act and shall continue to be maintained as heretofore until other provision is made under section 7 of this Act.
+(3) Any duplicate standard maintained under section 13 of the Weights and Measures Ordinance (Cap. 188) and in use immediately before the commencement of this Act shall be duplicate standards for the purposes of this Act and shall, until other provision is made under section 8 of this Act, continue to be maintained as heretofore.
+(4) Any certificate, stamp or mark issued or effected under the Weights and Measures Ordinance (Cap. 188) shall, so far as it had effect immediately before the commencement of this Act, continue to have effect as if it were issued or effected under the corresponding provision of this Act.
+(5) Any person who immediately before the commencement of this Act was an inspector appointed by or under Part 4 of the Weights and Measures Ordinance (Cap. 188) shall continue in office as if he were an inspector appointed by or under section 10 of this Act so however, that any such person who at the said commencement was a Deputy Inspector shall so continue in office as a Deputy Chief Inspector.
+(6) This section shall have effect without prejudice to the general effect of the provisions of the Interpretation Act, 1960 (C.A. 4) with respect to repeals.
+42 Commencement
+This Act shall come into force on such date as the President may by legislative instrument appoint.
+First Schedule
+Part I – Definitions of units of measurement
+Measurement of length
+1
+Imperial System
+Mile
+1760 yards
+Furlong
+220 yards.
+Chain
+22 yards.
+Rod, Pole (or Perch)
+51/2 yards
+YARD
+0.9144 metre.
+Foot
+1/3 yard.
+Inch
+1/36 yard.
+2
+Metric system
+Kilometre
+1000 metres
+METRE
+shall have the meaning from time to time assigned to it by the President by legislative instrument, being the meaning appearing to the President to reproduce in English the international definition of the metre in force at the date of the making of the instrument.
+Decimetre
+1/10 metre.
+Centimetre
+1/100 metre.
+Millimetre
+1/1000 metre.
+Part II – Measurement of area
+1
+Imperial System
+Square mile
+640 acres
+Acre
+4840 square yards.
+Rood
+1210 square yards.
+Square Pole (or Perch)
+30 1/4 square yards.
+SQUARE YARD
+a superficial area equal to that of a square each side of which measures one yard.
+Square foot
+1/9 square yard.
+Square inch
+1/144 square foot.
+2
+Metric System
+Hectare
+100 ares.
+Dekare
+10 ares.
+Are
+100 square metres.
+SQUARE METRE
+a superficial area equal to that of a square each side of which measures one metre.
+Square decimetre
+1/100 square metre.
+Square centimetre
+1/100 square decimetre.
+Square millimetre
+1/100 square centimetre.
+Part III – Measurement of volume
+1
+Imperial System
+CUBIC YARD
+a volume equal to that of a cube each edge of which measures one yard.
+Cubic foot
+1/27 cubic yard.
+Cubic inch
+1/1728 cubic foot.
+2
+Metric System
+CUBIC METRE
+a volume equal to that of a cube each edge of which measures one metre.
+Cubic decimetre
+1/1000 cubic metre.
+Cubic centimetre
+1/1000 cubic metre.
+Part IV – Measurement of capacity
+1
+Imperial System
+GALLON
+the space occupied by 10 pounds weight of distilled water of density 0.998 859 gramme per millilitre weighed in air of density 0.001 217 gramme per millilitre against weights of density 8.136 grammes per millilitre.
+Quart
+1/4 gallon.
+Pint
+1/2 quart.
+Gill
+1/4 pint.
+Fluid ounce
+1/20 pint.
+2
+Chaldron
+288 gallons
+Quarter
+64 gallons.
+Bushel
+8 gallons.
+Peck
+2 gallons.
+3
+Fluid drachm
+1/8 fluid ounce
+Minim
+1/60 fluid drachm.
+4
+Metric System
+Hectolitre
+100 litres
+LITRE
+shall have the meaning from time to time assigned to it by the President by legislative instrument, being the meaning appearing to the President to reproduce in English the international definition of the litre in force at the date of the making of the instrument.
+Decilitre
+1/10 litre.
+Centilitre
+1/100 litre.
+Millilitre
+1/1000 litre.
+Part V – Measurement of mass or weight
+1
+Imperial System
+Ton
+2240 pounds
+Hundredweight
+112 pounds.
+Cental
+100 pounds.
+Quarter
+28 pounds.
+Stone
+14 pounds.
+POUND
+0.453 592 37 kilogramme.
+Ounce
+1/16 pound.
+Dram
+1/16 ounce.
+Grain
+1/7000 pound.
+2
+Ounce troy
+480 grains.
+3
+Ounce apothecaries
+480 grains
+Drachm
+1/8 ounce apothecaries.
+Scruple
+1/3 drachm.
+4
+Metric System
+Metric ton
+1000 kilogrammes
+Quintal
+100 kilogrammes.
+KILOGRAMME
+shall have the meaning from time to time assigned to it by the President by legislative instrument, being the meaning appearing to the President to reproduce in English the international definition of the kilogramme in force at the date of the making of the instrument.
+Hectogramme
+1/10 kilogramme.
+Gramme
+1/1000 kilogramme.
+Carat (metric)
+1/5 gramme.
+Milligramme
+1/1000 gramme.
+Second Schedule
+Part I – Secondary standards
+Measures of length
+Imperial System
+1 yard
+Metric System
+1 metre
+Part II – Measures of capacity
+Imperial System
+1 bushel
+1/2 bushel
+1 peck
+1 gallon
+1/2 gallon
+1 quart
+1 pint
+1/2 pint
+1/2 pint (or a gill)
+Metric System
+1 litre
+Part III – Weights
+Imperial System
+Avoirdupois weight
+112 pounds (or 1 hundredweight)
+56 pounds (or 1/2 hundredweight)
+50 pounds
+28 pounds (or 1 quarter)
+20 pounds
+14 pounds (or 1 stone)
+10 pounds
+7 pounds
+5 pounds
+4 pounds
+2 pounds
+1 pound
+1/2 pound
+1/4 pound
+1 ounce
+1/2 ounce
+1/4 ounce
+Metric System
+1 kilogramme.
+Third Schedule
+Certificate of justness

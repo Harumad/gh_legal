@@ -1,0 +1,1656 @@
+pg. 1 FOTO – X v. DVLA - JUDGMENT IN THE SUPERIOR COURT OF JUDICATURE
+IN THE SUPREME COURT
+ACCRA – A.D. 2026
+
+CORAM: LOVELACE -JOHNSON (MS.) JSC (PRESIDING)
+PROF. MENSA -BONSU (MRS.) JSC
+ASIEDU JSC
+DARKO ASARE JSC
+ACKAAH -BOAFO JSC
+
+CIVIL APPEAL
+NO. J4/21/2026
+29TH JULY, 2026
+FOTO – X LTD. ………… PLAINTIFF/RESPONDENT/APPELLANT
+
+VRS
+
+DRIVER AND VEHICLE LICENSING ……….. DEFENDANT/APPELLANT/
+AUTHORITY ( DVLA ) RESPONDENT
+
+JUDGMENT
+MAJORITY OPINION
+ACKAAH -BOAFO JSC:
+
+i. Overview:
+
+pg. 2 FOTO – X v. DVLA - JUDGMENT [1] The Driver and Vehicle Licensing Authority (DVLA) is an important agency in
+Ghana, providing essential services to the public. Any citizen who wishes to drive a
+vehicle, motorcycle, or any other motorised conveyance must be licensed by the
+DVLA. Once licen sed, a vehicle must also be registered and/or authorised by the
+DVLA before it can lawfully be used on Ghanaian roads. From the record before us,
+the Appellant, Foto -X, entered into an agreement with the DVLA to design, install,
+maintain, and service a system for the personalisation and production of temporary
+and permanent driver’s licences, following an advertisement for competitive tender.
+
+[2] The parties' initial contract was executed in 2006. According to Foto -X, before
+that contract expired, they entered into a second contract dated 2nd August 2012. This
+second contract was, in essence, an extension of the 2006 agreement. The dispute in
+this case concerns payment for work performed by Foto -X under the first contract,
+whether the 2012 contract was validly executed, and the proper interpretation of
+certain terms of the agreement.
+
+[3] At its core, this dispute is a commercial one concerning the allocation of certain
+costs and the entitlement to specific revenues arising from a longstanding
+arrangement for the production of drivers' licences. It has, however, assumed a
+statutory dimensio n by reason of the classification of the materials used in the
+production of those licences. It has also acquired a procedural aspect arising from the
+manner in which the Court of Appeal determined one facet of the case. Consequently,
+this appeal raises is sues relating to the construction of the relevant statutory
+provisions, the interpretation of the parties' written agreements, questions of pleading
+and the right to a fair hearing, as well as the principles governing the formation of
+contracts. I shall co nsider each of these issues in turn.
+
+[4] The High Court, presided over by Dadzie J (as she then was), ruled in favour
+of Foto -X. However, the first appellate court (Coram: Oppong, Kyei -Baffour and
+
+pg. 3 FOTO – X v. DVLA - JUDGMENT Archer JJA) reversed that decision. The proceedings before the High Court arose from
+the consolidation of two suits, which were tried together: Suit No.
+CM/BDC/0369/2016, relating to the 2006 contract, and Suit No. CM/TBDC/0047/16,
+concerning an arrangemen t alleged to have been concluded in 2012. Both suits arise
+out of a commercial relationship between the Plaintiff/Respondent/Appellant (Foto -
+X), an information technology enterprise, and the Defendant/Appellant/Respondent
+(DVLA), the statutory authority re sponsible for the licensing of drivers and vehicles
+in Ghana, as stated above. Aggrieved by the decision of the Court of Appeal, Foto -X
+is now before this Court, the final court of the land, seeking a final determination of
+the matter.
+
+[5] For convenience, I shall, throughout this judgment, refer to the
+Plaintiff/Respondent/Appellant, Foto -X, as the Appellant, and to the
+Defendant/Appellant/Respondent, the Driver and Vehicle Licensing Authority
+(DVLA), as the Respondent.
+
+ii. Material Background Facts:
+[6] The 2006 contract came into operation in April 2007. Under its terms, Foto -X
+undertook to design, supply, install, and operate an integrated system for the
+processing and production of driver's licences. The record indicates that Foto -X
+invested approximat ely US$2.77 million in the project, and the system was
+commissioned in time to serve twenty -six licence centres across the country. The
+commercial basis of the arrangement was a revenue -sharing model under which Foto -
+X was entitled to eighty per cent of th e net revenue generated from licence processing
+fees, while the DVLA retained the remaining twenty per cent and assumed
+responsibility for collecting those fees.
+
+[7] The terms of the 2006 engagement were embodied in a consulting contract
+tendered in evidence as Exhibit C, to which several annexes were attached. Two of
+
+pg. 4 FOTO – X v. DVLA - JUDGMENT those annexes are of particular significance in this appeal. Annex D, described as the
+Financial Proposal , set out the financial assumptions underpinning the arrangement.
+Annex E comprised the Minutes of Contract Negotiation relating to meetings held on
+7 and 21 June 2006. The relationship between these two documents lies at the heart of
+one of the grounds of appeal.
+
+[8] Three issues arising from the 2006 contract fall for determination by this Court.
+The first is whether the PVC cards used in the production of drivers' licences constitute
+value books within the meaning of the applicable financial regulations, such that th eir
+cost is to be borne by the State and reimbursed to the Appellant , or whether they are
+merely consumable items for which Appellant must bear the cost. The second issue is
+whether the revenue -sharing arrangement was based on four cost components or only
+three. The third is whether the Court of Appeal was entitled to found part of its
+decision on an estoppel which, according to the Appellant , had not been pleaded.
+
+[9] The issues arising from the alleged 2012 agreement rest on a different factual
+foundation. The Appellant contends that, in 2012, the parties entered into a fresh ten -
+year contract on the same eighty -twenty revenue -sharing basis, involving an
+estimated investment of approximately US$9.98 million. It maintains that it duly
+performed its obligations under that agreement, that the DVLA acknowledged the
+existence of the contractual relationship in its dealings with third parties, and that the
+DVLA subsequently repudiated and frustrated the contract. The DVLA, on the other
+hand, contends that no concluded contract was ever formed in 2012 because the
+parties failed to reach agreement on essential terms.
+
+[10] As indicated above, the two suits were tried together by the High Court,
+Commercial Division, Accra. The learned trial judge found substantially in favour of
+the Appellant, Foto -X. The court held that the PVC cards constituted value books and
+ordered thei r reimbursement in the sum of US$490,674.01. The court also accepted
+
+pg. 5 FOTO – X v. DVLA - JUDGMENT that the 2006 contract comprised four revenue components. Furthermore, it found that
+a concluded contract had come into existence between Foto -X and the DVLA in 2012.
+
+[11] On appeal, the Court of Appeal took a different view on nearly every material
+issue. It held that the PVC cards were merely consumables, the cost of which was to
+be borne by Foto -X. It reduced the number of revenue components from four to three
+and further held that no concluded contract had come into existence in 2012. In the
+course of its reasoning, the court relied, in part, on the doctrine of estoppel. The overall
+effect of its judgment was to reverse the decision of the trial court and enter judgment
+substantially in favour of the DVLA, while maintaining two monetary awards in
+favour of Foto -X and setting aside the award of costs. Specifically, the first appellate
+court maintained “ the order for recovery of an amount of Fifty -Three Thousand Seven
+Hundred and Eighty -Eight Ghana cedis and Eighty -Eight pesewas ( GH¢53,788.88) together
+with interest ” and “ the award for the recovery of an amount of Six Thousand Six Hundred
+and Twenty -Five Pounds and Ninety -Eight Pence (£6,625.98) together with the applicable
+commercial interest ”. It is against that reversal that Foto -X now appeals.
+
+iii. The Instant Appeal :
+[12] The Appellant, Foto -X, being dissatisfied with the judgment of the Court of
+Appeal, has filed the instant appeal. The Appellant appeals against the decision and
+prays this Court to set aside the judgment of the first appellate court on the following
+ground s:
+Grounds of Appeal :
+i. The learned Court of Appeal erred in law and in fact when it held that
+PVC Cards are not value books and set aside the findings of the High
+Court .
+ii. The Court of Appeal erred and occasioned a miscarriage of justice when
+it raised a legal issue of estoppel by conduct and representation when
+the Defendant/Appellant raised no such grounds in their Notice of
+
+pg. 6 FOTO – X v. DVLA - JUDGMENT Appeal .
+iii. The learned appellate court misapplied the principles governing
+contractual interpretation , particularly in failing to give effect to the
+intention of the parties by holding that there were three main
+components instead of four components in the 2006 contract .
+iv. The Court of Appeal erred in law and in fact in holding that there was
+no contractual or binding contract between the parties in 2012, despite
+clear evidence of mutual assent, performance by the Plaintiff, and
+written confirmation by the Defendant acknowle dging the existence of
+the contract.
+v. The judgment is against the weight of evidence.
+See pages 97-98 of the ROA, Volume 1 5.
+
+[13] My Lords, by the above five grounds of appeal, the Appellant challenges the
+decision of the first appellate court on both interpretative and procedural grounds,
+together with the omnibus ground. I do not propose to address the grounds in the
+order in which they appear in the Notice of Appeal. Rather, it is more convenient to
+follow the internal logic of the dispute by first addressing the two questions of
+construc tion arising under the 2006 contract, followed by the procedural complaint,
+then the issue relating to the 2012 contract, and finally the omnibus ground.
+
+[14] Reduced to their essentials, the grounds are these. The first is that the Court of
+Appeal erred in holding that the PVC cards are ordinary consumables rather than
+value books within the meaning of the Financial Regulations. The second is that the
+Court of Appeal wrongly based part of its decision on an estoppel that the DVLA, the
+Respondent had never pleaded. The third is that the Court of Appeal erred in holding
+that the 2006 contract comprised three revenue components instead of four. The fourth
+is that t he Court of Appeal erred in holding that no concluded contract came into
+
+pg. 7 FOTO – X v. DVLA - JUDGMENT existence in 2012. The fifth is the omnibus ground, namely, that the judgment is
+against the weight of the evidence.
+
+iv. Issues for determination:
+[15] My Lords, although the Appellant has predicated this appeal on five grounds,
+it is my considered view that the appeal can be conveniently determined on a single
+issue, namely: whether the Court of Appeal erred in law and misapplied the facts when it set
+aside the judgment of the trial court in the consolidated actions and reversed many of the orders
+made therein .
+
+v. Submissions of Counsel :
+[16] The Appellant, Foto -X, advanced arguments in support of the grounds of
+appeal, which may be summarised as follows. First, it contended that the Court of
+Appeal erred in law in holding that PVC cards did not constitute value books. Second,
+it argued that th e Court of Appeal occasioned a miscarriage of justice by raising and
+determining the issue of estoppel sua sponte without first affording the parties an
+opportunity to address the court on the issue. Third, it maintained that the Court of
+Appeal misapplied the principles governing contractual interpretation by holding
+that the parties had agreed on three, rather than four, revenue components under the
+contract. Fourth, it challenged the finding of the Court of Appeal that no binding
+contract had been concluded between the parties in 2012. Lastly, it relied on the
+omnibus ground that the judgment of the Court of Appeal was against the weight of
+the evide nce.
+
+[17] On the first ground of appeal, Foto -X, the Appellant submits that the PVC cards
+used in the production of driver's licences constitute "value books" under Regulation
+209 of the Financial Administration Regulations, 2004 (L.I. 1802). It contended that the
+cards are official government instruments used in the dischar ge of a public function,
+are linked to financial and institutional records, and are the property of the Republic
+
+pg. 8 FOTO – X v. DVLA - JUDGMENT of Ghana. Relying on Regulations 210 and 211, the Appellant further submitted that
+the Controller and Accountant -General's Department (CAGD) has statutory oversight
+over the production and acquisition of value books. Consequently, the Plaintiff was
+entitled to reimbursement for PVC cards purchased in the performan ce of the contract,
+provided the requisite approval had been obtained from the Controller and
+Accountant -General.
+
+[18] The Appellant also relied on the conduct of the parties and the institutional
+treatment accorded to the PVC cards as further evidence that they were regarded as
+value books. It pointed to the Defendant's letter of 18 May 2010 introducing the
+Plaintiff to the Controller and Accountant -General for reimbursement of the cost of
+PVC cards, as well as the more than twenty -two reimbursements subsequently made.
+The Appellant further r elied on the Auditor -General's report (Exhibit E), which
+classified the PVC cards as value books and recommended that their cost be processed
+through the CAGD. The Appellant emphasized that the report was accepted by all the
+parties, including the Controller and Accountant -General, who is expressly
+empowered under Regulation 209(2)(f) of L.I. 1802 . Consequently , the Appellant
+maintained that the trial court correctly found that PVC cards were value books and
+that the Court of Appeal erred in disturbing that finding.
+
+[19] The Appellant's second ground of appeal challenged the Court of Appeal's
+decision to raise and rely on estoppel by conduct and representation on its own
+motion, even though the Defendant had not pleaded that issue in its Notice of Appeal.
+Foto -X argued that this constituted a miscarriage of justice and violated Rule 8(7) of
+the Court of Appeal Rules, 1997 (C.I. 19), which mandatorily prohibits an appellant
+from arguing grounds not contained in the notice of appeal without leave of the court.
+Relying on section 42 of the Interpretation Act, 2009 (Act 792), the Appellant
+contended that the mandatory nature of the rule rendered it impermissible for the
+Court o f Appeal to entertain arguments on an unpleaded ground. Citing Kwabena
+
+pg. 9 FOTO – X v. DVLA - JUDGMENT Agyei v. The Republic , Crim. Appeal No. H2/04/2019 delivered 29 April, 2019, the
+Appellant further submitted that although an appellate court may examine the
+evidence under an omnibus ground, the appellant bears the burden of demonstrating
+that the judgment is against the weight of the evidence. In the present case, the
+Defendant neither pleade d nor adduced evidence in support of estoppel by conduct,
+having abandoned its specific grounds of appeal and relied solely on the omnibus
+ground.
+
+[20] The Appellant further contended that the Court of Appeal erred in relying on
+section 26 of the Evidence Decree, 1975 (NRCD 323), to hold that estoppel, being a
+form of presumption, need not be pleaded. Foto -X argued that this reasoning was
+flawed and that, if accepted, the Plaintiff would equally have been entitled to rely on
+estoppel by conduct in light of the Defendant's consistent reimbursement of PVC card
+costs. Relying on Social Security Bank v. Agyarkwa [1991] 2 GLR 192 and Moorgate
+Mercantile Co. Ltd. v. Twitchings , [1977] AC 890 the Appellant maintained that estoppel
+by conduct applies only where it is just to invoke it and that fairness requires the party
+against whom estoppel is raised to be afforded an opportunity to address the
+surrounding circumstances — an opportunity the Appellant was denied because the
+issue was never pleaded.
+
+[21] On the third ground of appeal, the Appellant contended that the Court of
+Appeal erred in its interpretation of the 2006 Contract by holding that the revenue -
+sharing arrangement comprised three, rather than four, components. The Appellant
+maintained that th e net revenue from the driver’s licence project was to be
+apportioned among four components, namely, New Licence, Photograph, Form, and
+Eye Test, whereas the Defendant recognised only three, excluding Form.
+[22] The Appellant relied on the distinction between Annex D, which identified
+three components in the Financial Assumptions, and Annex E, comprising the
+minutes of the negotiation meetings, which expressly identified four cost items,
+
+pg. 10 FOTO – X v. DVLA - JUDGMENT including Form valued at GH¢ 2,000.00. The Appellant argued that Annex E, being the
+later instrument relating to the same contractual arrangement, should prevail over the
+earlier provision in accordance with the principle leges posteriores priores contrarias
+abrogant . It was further submitted that, in construing a contract, the court may correct
+an obvious mistake in the written expression of the parties’ intention. According to
+Foto -X, the two sets of negotiation minutes dated 7 and 21 June 2006, which expressly
+identified and assigned values to the four components, demonstrated the parties’
+deliberate intention to include Form as a revenue component. The Appellant relied,
+inter alia, on East v Pantiles (Plant Hire) Ltd [1982] EGLR 111, Wilson v Wilson (1854) 5
+HLC 40 at 66, Homburg Houtimport B.V. v Agrosin Ltd [2003] 2 WLR 711, and North
+Circular Properties Ltd v Internal Systems Organisation Ltd (Ch.D., unreported, 24
+October 1984), in support of the proposition that a court may, by construction, correct
+a clear mistake appearing on the face of a contractual instrument.
+
+[23] On the fourth ground, Foto -X argued that the Court of Appeal erred in holding
+that no concluded or binding contract existed between the parties in 2012. The
+Appellant relied principally on Exhibit S, the contract executed on 2nd August 2012
+after the Publi c Procurement Authority (PPA) approved sole sourcing at a cost of
+US$3,600,000.00. The Appellant contended that Exhibit S contained all essential
+elements of a valid and enforceable contract, including the subject matter, estimated
+investment value of US$9 ,976,209.50, ten -year duration, and the parties’ respective
+obligations. The Appellant further relied on Exhibit T, the Statement of Understanding
+executed on the same day, which it argued merely acknowledged that the signed
+contract was concluded but open to an addendum dealing with outstanding matters.
+According to Foto -X, the language of Exhibit T contemplated future operational
+refinements rather than an absence of consensus on the essential terms of the
+agreement.
+
+pg. 11 FOTO – X v. DVLA - JUDGMENT [24] The Appellant also relied on the subsequent conduct of the parties as evidence
+of the existence of a concluded contract. The Appellant referred to the Defendant’s
+correspondence with the PPA and UT Bank (GH) Ltd, including Exhibit N, which
+expressly acknowledged the exi stence of the August 2012 contract, as well as Exhibit
+U dated 13th February 2013 , which referred to issues outstanding since the parties
+signed the contract. It also relied on the series of sub -addenda and the procurement
+and inspection of customised equipment, including the Factory Acceptance Test in
+Exhibit EE, as demonstrating that the parties acted upon the agreement. Foto -X
+therefore submitted that the Defendant’s conduct constituted compelling evidence of
+a binding contract. In the alternative, the Appellant argued that, even if no concluded
+written contract was found to exist, t he parties’ conduct established a binding
+agreement by conduct, which the Court, in the interests of justice and equity, ought
+not to disregard.
+
+[25] On the fifth and omnibus ground of appeal, Foto -X contended that the
+judgment of the Court of Appeal was against the weight of the evidence. The
+Appellant argued that the Court of Appeal failed to properly consider the Auditors’
+Reports and the reasoning u nderpinning them, particularly the interpretation of the
+term “value book” as a possible term of art in accountancy. It further submitted that
+Exhibit CE13 was admitted into evidence without objection or cross -examination of
+the court -appointed expert, and that the Court of Appeal failed to consider the parties’
+conduct and performance under the 2012 contract. In particular, the Defendant had
+participated in the inspection and approval of the customised machines, was aware
+that the Plaintiff had incurred ex penses in manufacturing and shipping the equipment
+to Ghana, and had requested the installation of new equipment to address the backlog
+of licences. The Appellant also relied on the principle that a party’s failure to challenge
+material evidence presented by an opposing witness may amount to an admission of
+the truth of that evidence.
+
+pg. 12 FOTO – X v. DVLA - JUDGMENT [26] Based on all of the foregoing, the Appellant prays this Court to allow the
+appeal, set aside the judgment of the Court of Appeal, and restore the judgment of the
+trial High Court. In the alternative, the Appellant contended that, should the Court
+find that no binding 2012 contract existed, then, in the interests of justice and equity,
+the Defendant should be ordered to reimburse the Plaintiff for all expenditure
+incurred under the contract from which the Defendant had benefited, including the
+cost of the customised equipment, which was usable only for the production of
+Ghanaian driver’s licences.
+
+Respondent’s Counsel Submission :
+[27] The Respondent, the DVLA, for its part, filed its Statement of Case dated 22nd
+December 2025 pursuant to Rule 15(4) of C.I. 16. Its principal submission was that,
+unlike the trial court, which had conflated the 2006 and 2012 matters, the Court of
+Appeal co rrectly distinguished between them and that its conclusions were supported
+by the evidence on record.
+
+[28] The DVLA advanced three preliminary arguments. First, it contended that the
+Appellant’s grounds of appeal were defective under Rule 6(2)(f), (4) and (5) of C.I. 16,
+as they were narrative and argumentative and failed to particularise the alleged errors
+of law and fact. Second, it submitted that the appeal raised only three substantive
+issues, namely, whether PVC cards were consumables or value books; whether Forms
+constituted part of the revenue streams subject to the 80/20 sharing ratio; and whether
+a cont ract was concluded in 2012. Third, it argued that the appeal was wholly without
+merit and ought to be dismissed.
+
+[29] In support of its position that the defective grounds of appeal ought to be struck
+out, the Respondent relied on Dahabieh v. SA Tarqui & Brothers [2001 -2002] 1 GLR 171
+and Zabrama v. Segbedzi [1991] 2 GLR 221.
+
+pg. 13 FOTO – X v. DVLA - JUDGMENT [30] On the value -book issue, the Respondent argued, based on Regulations 209(1)
+and (2) of L.I. 1802, that PVC cards do not qualify as value books. It submitted that the
+examples listed in the Regulations, such as receipt documents, cheque books,
+requisitions and bill books, possess intrinsic financial value and, when improperly
+used, may facilitate access to public funds or goods. In contrast, blank PVC cards are
+merely valueless plastic substrates until personalised and, even after being printed
+with driving licence information, do not represent money or function as receipts,
+vouchers, cheques, or payment authorities. Relying on the ejusdem generis principle,
+the Respond ent contended that the general expression “any other form” in Regulation
+209(2)(f) must be limited to items similar in nature to the specifically listed
+instruments, which PVC cards are not.
+
+[31] The Respondent contends that the Appellant’s evidence disclosed an
+irreconcilable inconsistency regarding responsibility for PVC cards and other
+consumables. According to the Respondent, while the Plaintiff’s Managing Director
+admitted that the Plaintiff ( now Appellant) was the sole investor responsible for
+providing the necessary hardware, software, equipment, funding, logistics, and
+consumables, he also asserted that consumables, described as “value books,” did not
+form part of the Appellant’s investment and ought to have been paid for by the
+Controller and Accountant -General’s Department (CAGD). The Respondent argued
+that the Appellant could not simultaneously maintain both positions or claim
+reimbursement for costs that it was contractually bound to bear .
+
+[32] The Respondent further submitted that the court -appointed auditor’s
+classification of PVC cards as “value books” was based on an erroneous
+characterisation of the agreement as a Public -Private Partnership. It argued that the
+2006 contract neither classifie d PVC cards as value books nor imposed any obligation
+on the DVLA or the CAGD to reimburse the cost thereof. Accordingly, imposing such
+
+pg. 14 FOTO – X v. DVLA - JUDGMENT an obligation solely on the basis of the auditor’s characterisation would amount to
+impermissibly rewriting the parties’ agreement.
+
+[33] On the issue of the number of revenue components, the Respondent submitted
+that the Court of Appeal correctly held that the 2006 Contract provided for three
+revenue streams — licence, photograph, and eye test — and not four. The Respondent
+relied principally on the terms of the Contract, particularly Annex D, which expressly
+sets out the financial assumptions underlying the commercial arrangement and
+identifies only those three revenue components as subject to th e 80% -20% revenue -
+sharing ratio.
+[34] According to the Respondent, Annex E, on the other hand, merely records
+discussions on cost items and serves a different purpose from Annex D. The
+Respondent contends that the fact that four cost items were mentioned in Annex E did
+not transform statutory forms procured from the CAGD, for which DVLA accounted
+to the CAGD, into a contractual revenue stream for Foto X.
+
+[35] According to Counsel, the evidence, including the testimony of the Plaintiff’s
+Managing Director under cross -examination, confirmed that the agreed revenue
+components were licence, photograph, and eye test, and that the subsequent
+introduction of the “cove r note”, formerly referred to as the “Form”, represented a
+change to the original arrangement.
+
+[36] The Respondent further submits that the trial court erred in applying the “later
+in time” rule to treat Annex E as superseding Annex D, since that principle applies to
+conflicting statutory provisions of equal authority and cannot be mechanically applied
+to annexes forming part of the same private contract, executed on the same day.
+
+[37] The Respondent submitted that neither the contra proferentem nor the
+“obvious mistake” doctrines advanced by the Appellant assisted Foto -X’s case. It
+
+pg. 15 FOTO – X v. DVLA - JUDGMENT argued that the contra proferentem rule applies only where contractual language is
+genuinely ambiguous and capable of bearing two reasonable meanings. Annex D,
+however, clearly identifies three revenue components, and any alleged ambiguity
+arises only from wrongly treating Annex E as a competing revenue provision. In any
+event, since the financial proposal in Annex D originated from Foto -X, the rule, if
+applicable, would operate against Foto -X as the maker of the instrument.
+
+[38] The Respondent further contended that the “obvious mistake” doctrine
+requires both a clear error on the face of the instrument and certainty as to the
+correction required. Neither condition was satisfied, as there was no apparent error in
+Exhibit C or Ann ex D, nor any clear evidence that the parties had agreed to include
+Forms as a revenue stream. Accordingly, the Court of Appeal correctly upheld the
+primacy of Annex D and the contractual terms and declined to treat statutory forms
+as a fourth revenue stream based on the negotiation minutes.
+
+[39] On the issue of estoppel, the Respondent submitted that estoppel under section
+26 of the Evidence Act, 1975 (NRCD 323), is a statutory presumption distinct from
+common law estoppel and must be specifically pleaded. According to Counsel, once
+the facts givi ng rise to the statutory estoppel are established, the relevant matter is
+conclusively presumed against the party who made the representation, and the Court
+need only determine whether the statutory requirements have been satisfied on the
+evidence. Relying on In Re Suhyen Stool; Wiredu & Anor v Agyei [2005 -2006] SCGLR
+424, the Respondent argued that a party who, by its representations, induces another
+to act in a particular manner may be precluded from resiling from those
+representations where it would be unjust to do so.
+
+[40] In the present case, the Respondent submitted that the representation arose
+from the Appellant’s own Financial Assumptions in Annex D, wherein the Appellant
+represented that it would bear the costs of all technical services and, in return, receive
+
+pg. 16 FOTO – X v. DVLA - JUDGMENT 80% of the net revenues. Accordingly, the Respondent contended that the Court of
+Appeal committed no procedural error in applying section 26 to the facts established
+on the record, since appellate courts are entitled to apply the correct law to facts
+estab lished by the evidence, even where the issue was not expressly raised in the
+grounds of appeal, pursuant to Rule 6(7)(b) of C.I. 16 and the analogous Rule 8(8) of
+C.I. 19.
+
+[41] On the fourth ground of appeal, concerning the 2012 contract, the Respondent
+submits that the Court of Appeal rightly held that no concluded or binding contract
+came into existence. The Respondent relies on Exhibit T, the Statement of
+Understanding execut ed contemporaneously with Exhibit S on 2nd August 2012,
+which expressly stated that the signed contract “is not a finality” and contemplated a
+subsequent addendum to address outstanding issues. According to the DVLA, this
+demonstrated the absence of consensus ad idem and negated any intention to create
+legal relations.
+[42] The Respondent further submits that the outstanding matters, identified
+during the cross -examination of the Plaintiff’s Managing Director, included
+significant discrepancies in the contract price; the provision of detailed financial
+proposals and technical specifications; the duration of the contract; ownership and
+custody of equipment and materials; and various implementation and reporting
+requirements. Relying on May & Butcher Ltd v The King [1934] 2 KB 17, NTHC v Yaa
+Antwi [2009] SCGLR 117, and Asare v Antwi [1975] 1 GLR 16, the Respondent maintains
+that an agreement to agree on essential matters in the future is unenforceable, that
+acceptance must be absolute and unqualified, and that specific performance cannot be
+granted in respect of an inchoate agreement .
+
+[43] The Respondent further submits that the substantial disparity between the
+PPA -approved ceiling of US$3,600,000.00 and the sum of US$9,976,209.50 stated in
+Exhibit S raises serious issues as to the contract’s compliance with the statutory
+
+pg. 17 FOTO – X v. DVLA - JUDGMENT procurement framework. Relying on Attorney -General v Faroe Atlantic Co Ltd [2005 -
+2006] SCGLR 271 and Republic v High Court (Waterville) [2013] 1 SCGLR 319, the
+Respondent argues that the courts will not enforce public contracts that circumvent
+mandatory procurement requirements.
+
+[44] On the fifth and omnibus ground, the Respondent submitted that the judgment
+of the Court of Appeal was balanced, evidence -based, and correct. Relying on Tuakwa
+v. Bosom [2001 -2002] SCGLR 61 and other authorities, the DVLA argued that an
+appellate court, when faced with a challenge that a decision is against the weight of
+the evidence, must review the entire record and draw its own conclusions, while
+respecting the trial judge’s advantage in observing the witnesses. It was submitted
+that the Court of Appeal properly applied this approach by distinguishing between
+the 2006 and 2012 transactions, re -examining the contractual documents, and
+assessing the audit reports against the primary evidence and admissions on record.
+
+[45] Counsel submitted that the first appellate court correctly identified instances
+where the High Court had relied excessively on the audit findings, including the
+award of GH¢9,067,120.82 without accounting for payments already made to Foto -X,
+which had rec eived its contractual 80% share and, in some instances, had been
+overpaid. The Court of Appeal also identified overpayments amounting to
+GH¢319,525.00, which ought to have been refunded to the DVLA.
+
+[46] Regarding renovation costs, the Respondent submitted that the evidence
+established that the renovation of the first 20 sites formed part of the Appellant’s
+contractual obligations and that the relevant costs had already been paid, with some
+of the invoices originating from its sister company, Med -X Ltd. The Respondent
+therefore maintained that the judgment of the Court of Appeal was neither one -sided
+nor punitive, as it rejected unjustified claims, ordered the recovery of overpayments,
+recognised legitimate expenditure incurred by Foto -X, and declined to enforce the
+
+pg. 18 FOTO – X v. DVLA - JUDGMENT incomplete and procurement -non-compliant 2012 contract. Based on all of the above,
+Counsel accordingly prays this Honourable Court to dismiss the appeal.
+
+vi. The Law and Analysis:
+[47] My Lords, by contending that the judgment is against the weight of the
+evidence, the Appellant has invited this Court to undertake a fresh evaluation of the
+entire body of evidence on record. In essence, we are urged, as the final appellate
+court, to place ourselves in the position of the trial court and the first appellate court
+and determine whether we would have arrived at the same conclusions as the Court
+of Appeal. Put differently, an appeal on the ground that a judgment is against the
+weight of the ev idence calls upon this Court to re -examine the record to ascertain
+whether the findings and conclusions reached by the trial court and the Court of
+Appeal are supported by the evidence adduced, or whether those conclusions are, in
+fact, perverse. This Cour t is, therefore, entitled, and indeed obliged, to examine the
+record for itself and arrive at the conclusion that is properly supported by the law and
+the evidence.
+
+[48] It is also important to note that where the trial court and the first appellate court
+have arrived at concurrent findings of fact, a settled principle of restraint applies. In
+such circumstances, this Court will decline to disturb such concurrent findings unless
+they are shown to be unsupported by the evidence or to have been vitiated by a
+manifest error of law or fact that has occasioned a miscarriage of justice. That principle
+was stated by this Court in Achoro v Akanfela [1996 -97] SCGLR 209 and reflects the
+sound principle that findings of fact upon which the two courts below have agreed
+ought not to be lightly overturned.
+
+[49] In the present case, however, the principle of restraint has no application. The
+trial court and the Court of Appeal did not arrive at concurrent findings. Rather, they
+reached opposing conclusions on nearly every material issue in the case. Where the
+
+pg. 19 FOTO – X v. DVLA - JUDGMENT courts below have diverged in this manner, there are no concurrent findings for this
+Court to protect. The Court is, therefore, at large to undertake its own evaluation of
+the record and determine which of the two competing judgments is supported by the
+evidence.
+
+[50] A further matter concerns the applicable standard of review. The two principal
+issues arising from the 2006 contract — namely, the classification of the PVC cards and
+the construction of the revenue components — are questions of law. The interpretation
+of a statutory expression and a written contract are matters for the Court. In
+determining such questions, this Court owes no deference to the conclusions of the
+court below and is entitled to substitute its own vie w.
+
+[51] The estoppel ground raises a different question. It concerns procedural
+regularity and the right to a fair hearing and falls to be determined by the settled rules
+governing pleadings and the issues which a court may properly adjudicate upon. The
+remaining ground , that the judgment is against the weight of the evidence — requires
+a review of the entire evidence in the manner prescribed for a rehearing court in
+Tuakwa v. Bosom (supra) .
+
+[52] It is within this framework that I proceed to consider the grounds of appeal,
+beginning with the classification of the PVC cards. My Lords, before dealing with the
+main issues, I wish first to address the Respondent’s contention that the Appellant’s
+grounds of appeal are defective under rules 6(2)(f), (4) and (5) of C.I. 16, on the basis
+that they are narrative and argumentative and fail to particularise the alleged errors
+of law and fact.
+
+[53] In my view, in considering the adequacy of grounds of appeal which challenge
+the admission, rejection, or evaluation of evidence, it is necessary to have regard to
+three key considerations, namely:
+
+pg. 20 FOTO – X v. DVLA - JUDGMENT i. the evidence admitted or rejected by the trial court;
+ii. the basis or purpose for which the evidence was admitted or rejected; and
+iii. the manner in which the evidence was evaluated by the court below in
+arriving at its judgment or ruling.
+
+[54] These considerations must, however, be viewed within the broader framework
+of the applicable rules of court governing the preparation and formulation of grounds
+of appeal. In the present case, those requirements are prescribed by C.I. 16. The
+grounds must therefore be formulated in a manner that sufficiently identifies the
+alleged errors of law or fact complained of and enables the opposing party and the
+appellate court to understand the case being advanced on appeal.
+See also S. A. Brobbey’s book “ Essentials of the Ghana Law of Evidence ” 1, pages 529 -530.
+
+[55] I agree with the Respondent that, as a general principle of appellate practice, a
+ground of appeal must not be vague, ambiguous, or couched in broad and general
+terms. A ground which fails to disclose with reasonable clarity the error complained
+of would b e incompetent. For instance, a purported ground stating, “I appeal against
+the judgment because it does not make sense to me,” would plainly be insufficient, as
+it neither identifies the error complained of nor provides any basis upon which the
+appellate court can properly consider the complaint.
+
+[56] In Ofosu Addo v. Graphic Corporation [2011] SCGLR 355, where a ground of
+appeal was framed as “The Court erred in granting an application which was
+manifestly incompetent,” this Court held that the formulation was vague and overly
+general and, consequently, offended rule 6(5) of the Supreme Court Rules, C.I. 16.
+
+[57] In the instant case, however, I am unable to accept the Respondent’s contention
+
+1 Published by Wrenco (Publications) Ltd, Accra, 2014 .
+
+pg. 21 FOTO – X v. DVLA - JUDGMENT that the Appellant’s grounds of appeal are so vague or insufficiently particularised as
+to render them incompetent. Although the grounds may, in parts, be couched in
+narrative or argumentative terms, the substance of the complaints and the errors
+alleged a gainst the decision of the court below can, in my view, be readily discerned
+from a fair reading of the grounds as a whole. The alleged errors of law and fact are
+sufficiently identifiable, and neither the Respondent nor this Court is left in any real
+doub t as to the matters being challenged on appeal. Indeed, the Respondent, in my
+view, understood the grounds sufficiently well to file a copious statement of case for
+our consideration.
+
+[58] In the circumstances, I am satisfied that the grounds of appeal, read as a whole,
+substantially comply with the requirements of rule 6 of C.I. 16. I would, accordingly,
+reject the Respondent’s objection to the competence of the Appellant’s grounds of
+appe al.
+
+[59] To reiterate, the positions of the parties on Ground One of the appeal are as
+follows. First, according to the Appellant, the PVC cards procured for the production
+of the licences constitute “value books” within the meaning of Regulation 209 of the
+Financi al Administration Regulations, 2004 (L.I. 1802). The Appellant therefore
+contends that the cost of procuring such value books is a financial responsibility of the
+State and is, accordingly, reimbursable through the CAGD.
+
+[60] The Respondent, on the other hand, disputes this position and maintains that
+the PVC cards are merely ordinary consumable items. It argues that, pursuant to the
+Financial Assumptions contained in Annex D to the consulting contract, the Appellant
+expressly undertook to bear the cost of all consumables in consideration of its
+entitlement to eighty per cent of the revenue generated under the arrangement.
+
+pg. 22 FOTO – X v. DVLA - JUDGMENT [61] The trial court considered the competing positions of the parties and accepted
+the Appellant’s contention that the PVC cards constituted value books. Accordingly,
+it ordered the State to reimburse the Appellant in the sum of US$490,674.01. The first
+appellate court, however, reached a contrary conclusion. It accepted the Respondent’s
+position that the PVC cards were no more than ordinary consumables and, on that
+basis, rejected the Appellant’s claim for reimbursement.
+
+[62] In my view, the proper starting point is the statutory scheme, as the issue is
+fundamentally one of statutory classification rather than commercial description. L.I.
+1802, made under the Financial Administration Act, 2003 (Act 654), was in force when
+the 2 006 contract was executed. The Regulations establish a regime for the safe
+custody and accounting of documents that carry or represent value in the hands of the
+State. Value books are central to this regime because they facilitate the collection,
+receiptin g, or representation of public revenue and are therefore subject to security
+printing and strict control.
+
+[63] Regulation 209 generally identifies the documents that constitute value books,
+while Regulation 209(2)(f) empowers the CAGD to declare any other form to be a
+value book. Regulations 210 and 211 place the security printing and supply of value
+books under th e responsibility of that office. The statutory scheme thus vests the
+CAGD with both the authority to determine what constitutes a value book and the
+responsibility for supplying such books to State institutions. Accordingly, the
+classification of an item a s a value book is, to a significant extent, a matter entrusted
+by law to the judgment of the CAGD.
+
+[64] Once the statutory scheme is understood in this manner, it follows that where
+an enactment places the cost of an item on the State, parties to a private contract
+cannot, by agreement, displace that statutory allocation. A private contractual
+arrangement operates subject to the law and must yield to it. Accordingly, a term of
+
+pg. 23 FOTO – X v. DVLA - JUDGMENT the consulting contract requiring Foto -X, the Appellant to bear the cost of consumables
+could not deprive it of reimbursement to which it is entitled under the law, provided
+that the item in question properly qualifies as a value book.
+
+[65] In my view, therefore, the Court of Appeal's characterisation of the cards as
+mere consumables rests on a false opposition between two descriptions that in truth
+sit comfortably together . An item may be a consumable in the ordinary commercial
+sense, in that it is used up during production, while simultaneously qualifying as a
+value book in the statutory sense. The former concerns the physical use of the item in
+the production process, whe reas the latter concerns its legal character and the
+responsibility for its supply. The absence of any contractual provision on
+reimbursement, in my opinion does not affect the statutory entitlement, which derives
+from the law and operates independently of the contract.
+
+[66] I note that the Respondent relies heavily on the ejusdem generis principle of
+statutory interpretation. It argues that Regulation 209(2) of L.I. 1802 identifies specific
+examples of value books, including official receipt documents, cheque books, local
+purchase order forms, requisitions, bill books forming part of a st andardised system,
+and travel warrants. According to the Respondent, these items share common
+characteristics: they contain pre -printed official information, possess intrinsic
+financial value, and, when completed, provide access to money or goods. It there fore
+contends that the general words in Regulation 209(2)(f), empowering the Controller
+and Accountant -General to declare “any other form” to be a value book, must be
+restricted to items sharing those characteristics. On that basis, blank PVC cards, which
+have no value until personalised or encoded, cannot properly be classified as value
+books.
+
+[67] The difficulty with this submission in my view , however, lies in the structure
+of Regulation 209. The provision is not one in which general words merely follow a
+
+pg. 24 FOTO – X v. DVLA - JUDGMENT list of specific examples, which is the usual context in which the ejusdem generis
+principle applies. Rather, it is structured in two limbs. Sub -regulation (1) provides the
+general definition of a “value book” as any official form, book, or electronic device
+used in public financial business, the improper use of which might occasion loss of
+public or trust moneys or loss to members of the public. Sub -regulation (2)(a) –(e)
+provides examples, while paragraph (f) confers a separate power on the Controller
+and Accountant -General to declare “any other form” to be a value book.
+
+[68] The ejusdem generis principle operates where general words are intended as a
+residual or supplementary category and are therefore confined to things of the same
+kind as the specific items preceding them. It does not necessarily apply where the
+provision confers a distinct de claratory power on a named officeholder. In such
+circumstances, the provision does not merely extend an existing list but authorises the
+officeholder to bring other items within the regulatory framework by administrative
+classification. Paragraph (f), prop erly construed, is such a power -conferring provision,
+and its exercise is therefore governed principally by the breadth of the definition in
+sub-regulation (1), rather than by the specific examples in paragraphs (a) –(e).
+
+[69] The question, therefore, is whether the Controller and Accountant -General’s
+classification of PVC cards as value books falls within sub -regulation (1). In my view,
+it does. Once personalised, the PVC cards serve as driver’s licences bearing the
+inscription “property of the Republic of Ghana.” They are produced under the
+authority of the DVLA, a statutory body, and their issuance forms part of a licensing
+system through which revenue is generated for the State. Their duplication, forgery,
+or unauthorised iss uance may occasion loss to the public and undermine the integrity
+of the public financial system. The cards therefore fall within the broad definition of a
+value book in sub -regulation (1), and the Controller and Accountant -General was
+entitled, under para graph (f), to classify them as such.
+
+pg. 25 FOTO – X v. DVLA - JUDGMENT [70] My Lords, t his conclusion is further supported by the conduct of the relevant
+institutional actors in this case . Following an audit, the Auditor -General concluded
+that the PVC cards constituted value books whose costs should be routed through the
+Controller and Accountant -General. The Respondent accepted and acted upon that
+position by authoring the letter of introduction, Exhibit F, and facilitating more than
+twenty reimbursement payments. This conduct is consistent with, and lends support
+to, the conclusion that the PVC cards had been brought within the value -book regime
+pursuant to the power conferred by paragraph (f).
+
+[71] I am, accordingly, satisfied that the ejusdem generis principle does not preclude
+the classification of PVC cards as value books. Paragraph (f) is not merely a residual
+provision to be confined by the specific examples in paragraphs (a) –(e); rather, it
+confers a distinct declaratory power on the Controller a nd Accountant -General. That
+power is to be exercised within the broad parameters of the definition in sub -
+regulation (1), and, in the circumstances of this case, the classification of the PVC cards
+as value books falls within those parameters.
+
+[72] The evidence, in my view, points firmly in one direction. The office vested with
+the statutory power of classification treated the PVC cards as value books. The Audit
+Service Report, tendered as Exhibit E (at pages 227 to 238 of the ROA, Volume 7) and
+repr oduced as Exhibit CE13 as expert evidence, classified the cards as value books and
+recommended that the cost thereof be routed through the CAGD. The report was
+admitted without objection at trial, and its contents were not challenged in cross -
+examination. Similarly, on 18 May 2010, the Respondent through its Chief Executive
+Officer wrote to the CAGD introducing the Appellant for reimbursement, as
+evidenced by Exhibit F (at page 240 of the ROA, Volume 7) following which more than
+twenty payments were made in respect of the cards.
+
+pg. 26 FOTO – X v. DVLA - JUDGMENT [73] The Court of Appeal, however, disregarded this uncontroverted evidence
+without providing the reasons required by law for doing so. Instead, it relied on
+section 26 of the Evidence Act to hold in favour of the Respondent. Although a court
+is not bound to a ccept expert evidence, it must give cogent reasons for rejecting it. This
+principle was affirmed by this Court, per Dotse JSC, in Tetteh and Another v Hayford
+(Substituted by Larbi and Decker) [2012] 1 SCGLR 417 at 423, and reaffirmed in Mfum
+Farms and Feedmill Ltd v Gyamfua (Civil Appeal No. J4/25/2017, 24 October 2018). The
+auditors' classification constituted evidence of this nature and could not properly be
+displaced by the Court's own inference without due consideration of the auditors'
+reasoning and the statutory role of the CAGD.
+
+[74] The failure to challenge evidence may amount to an admission of the truth of
+the assertion made. This principle has its foundation in the old landmark House of
+Lords decision in Browne v. Dunn (1893) 6 R. 67 (H.L.), concerning the rules of cross -
+examination and trial fairness. The same principle was applied in TUI UK Ltd v.
+Griffiths (2023) UKSC 48, the main issue in which concerned uncontroverted expert
+evidence. This Court, in Dzaisu v. Ghana Breweries Ltd [2008] SCGLR 60, however,
+qualified the position by holding that a failure to cross -examine on every single point
+does not automatically bind the court to accept the evidence if it conflicts with the
+overall weight of the case.
+
+[75] In the present case, the evidence tendered as Exhibit E, in my respectful
+opinion, does not conflict with the overall weight of the case. Consequently, since the
+classification of the cards as value books was not challenged at trial, I am of the view
+that the trial court was entitled to rely on that evidence. The Court of Appeal,
+therefore, ought not to have preferred a contrary view without addressing the
+unchallenged evidence on the record.
+
+pg. 27 FOTO – X v. DVLA - JUDGMENT [76] I have also considered the Respondent’s reliance on the admission by the
+Appellant’s Managing Director that Foto -X was the sole investor and would provide
+the project's infrastructure at no cost to the DVLA. While that admission is significant
+in explainin g why Foto -X bore the costs of the equipment, software, installation, and
+training, it does not resolve the narrower statutory issue. An investor may undertake
+to provide a project's infrastructure at its own expense and yet remain entitled, under
+the law, to recover the cost of a specific item classified as a value book and for which
+the State is statutorily responsible. The general undertaking and the specific statutory
+entitlement operate on distinct planes and are not inconsistent, in my view.
+
+[77] My Lords, I further note that the first appellate court relied on section 26 of the
+Evidence Act, which embodies the principle of estoppel by statement or conduct. The
+principle, in essence, precludes a person from denying the truth of a statement or the
+effect of conduct where that person has intentionally caused another to believe in and
+rely upon such statement or conduct. I understand the decision of the Court of Appeal
+to be that, under the original agreement, the Appellant, as Plaintiff, undertook to bear
+all the costs of the project and to recoup those costs through the sharing of the profits
+on an 80% and 20% basis. See page 77 of the Record of Appeal, Volume 15.
+
+[78] To my mind, if reliance on section 26 of the Evidence Act was applicable at all,
+the principle ought to have been applied equally to the conduct of the Respondent,
+the DVLA. The Respondent referred the matter to the Ghana Audit Service, which
+investigated the disagreement and subsequently issued a report, Exhibit E. As stated
+earlier, the report was tendered in evidence at the trial without objection. Following
+the report, the Respondent, through its Chief Executive Officer, authored Exhibit “F”
+and forward ed it to the CAGD for payment to the Appellant, which the CAGD did.
+
+[79] In my view, these actions on the part of the Respondent constituted conduct
+upon which the Appellant was entitled to rely and, therefore, fell within the scope of
+
+pg. 28 FOTO – X v. DVLA - JUDGMENT the principle of estoppel by conduct. Accordingly, if the doctrine of estoppel was to
+be invoked in the circumstances of this case, it ought to have been applied against the
+Respondent as well, rather than solely against the Appellant.
+
+[80] Further , the conclusion reached is reinforced by the proper approach to
+statutory interpretation. Section 10(4) of the Interpretation Act, 2009 (Act 792),
+requires an enactment to be construed in a manner that promotes the rule of law and
+the values of good gover nance, while avoiding technicalities of form and language
+that may defeat its purpose. This approach was affirmed by this Court in Banful and
+Another v Attorney -General and Another [2017 -2018] 1 SCGLR 82.
+
+[81] The purpose of the value -book regime is to protect public revenue and ensure
+an orderly system for the supply and accounting of instruments of value. It would
+therefore be inconsistent with that purpose to interpret the regime as excluding the
+very cards t hrough which licences, and the revenue accruing from them, are
+produced.
+
+[82] Accordingly, I would hold that the PVC cards constitute value books and that
+their cost is borne by the State through the CAGD. The Court of Appeal therefore erred
+on this issue, and the ground of appeal succeeds, subject to the determination of the
+appropriate quantum . This qualification is necessary because the record shows that
+reimbursement for the cards was made up to 2012 and that some payments already
+made related to value books. The Appellant, Foto -X, is therefore entitled to
+reimbursement only for value -book co sts that remain outstanding and are duly
+proved. The sum of US$490,674.01 awarded by the trial court must accordingly be
+reconciled with payments already received, so that the Appellant recovers only the
+balance genuinely due and not an amount calculated o n the basis that no prior
+payments had been made [Emphasis Mine].
+
+pg. 29 FOTO – X v. DVLA - JUDGMENT [83] My Lords, I next turn to Ground Three of appeal and consider whether the
+revenue share under the 2006 contract was based on four cost components, namely,
+New Licence, Photograph, Form, and Eye Test, or on three, excluding Form. This is
+the second question of construction arising under the contract. The tria l court accepted
+the Appellant’s position that there were four components, whereas the Court of
+Appeal held that there were three.
+
+[84] The Respondent’s most forceful submission on this ground rests on a
+conceptual distinction between cost items and revenue streams. DVLA contends that
+Annex D (the Financial Assumptions) identifies three revenue components subject to
+the 80% and 20% sharing ratio, namely, the licence, photograph, and eye test, while
+Annex E (the minutes of the negotiations) records four cost items discussed at the
+meetings. Cost and revenue, the Respondent submits, are distinct concepts in the
+context of the contract. The fa ct that four cost items were recorded in the minutes of
+the negotiations does not, in its submission, convert statutory forms procured from
+the CAGD and accounted for to the CAGD into a fourth revenue stream for Foto -X.
+The submission has the virtue of ana lytical clarity and, in my view, deserves careful
+consideration.
+
+[85] The distinction between cost and revenue is, as a matter of general accounting
+principle, perfectly sound. A cost item represents an expense incurred in producing a
+good or delivering a service, whereas a revenue stream represents income generated
+from the sale of that good or service. There are commercial arrangements in which the
+two do not necessarily correspond. A business may incur several categories of cost
+while generating revenue from only one source, and the cost structure of an enterprise
+need not , of necessity, mirror its revenue structure. If Annex D and Annex E were
+intended to operate in that manner, the Respondent’s submission would be well taken.
+
+pg. 30 FOTO – X v. DVLA - JUDGMENT [86] My Lords, the difficulty, however, is that, in the context of this particular
+contract, the cost items and the revenue streams cannot, in my view, be treated as
+wholly independent variables. The revenue generated from the driver’s licence project
+arose fro m fees paid by members of the public in respect of the various components
+of the licensing process. An applicant for a driver’s licence pays a composite fee
+comprising amounts attributable to the different elements of the service, namely, the
+licence itsel f, the photograph, the eye test, and the form. The contractual architecture,
+as reflected in both Annex D and Annex E, appears to have been designed to identify
+the constituent elements of that composite fee and, thereby, to determine the total
+revenue poo l to which the 80% and 20% sharing ratios would apply.
+
+[87] In that specific context, the agreed charge for each component and the revenue
+generated from the composite fee cannot be regarded as wholly unrelated concepts.
+The charges attributable to the respective components form part of the total amount
+paid by the applicant, and that total amount represents the revenue generated from
+the transaction. The Respondent’s submission, however, treats cost and revenue as
+wholly severable categories. The structure of the contract suggests otherwise. For the
+purpose of dete rmining the revenue pool, the two concepts appear to be functionally
+connected, at least to the extent that the amounts charged in respect of the respective
+components form part of the total sum payable by the applicant.
+
+[88] This functional relationship is further supported by the content of Annex E
+itself. The minutes of the two meetings held on 7th June 2006 and 21st June 2006 do
+more than merely list cost items in the abstract. They record the agreed current cost of
+acquisition of a driver’s licence, broken down into four specified components, with an
+agreed price attached to each: New Licence at GH¢6,000.00, Photograph at
+GH¢40,000.00, Forms at GH¢2,000.00, and Eye Test at GH¢50,000.00. See page 144,
+ROA, Volume 1 . These component charges, when aggregated, produce the total
+amount payable by each applicant. That total amount, in turn, constitutes the revenue
+
+pg. 31 FOTO – X v. DVLA - JUDGMENT generated from the transaction and is the amount from which the question of revenue
+sharing arises.
+
+[89] The significance of this arrangement lies not merely in the fact that four cost
+items were identified, but in the fact that the parties took the trouble to identify and
+agree upon the price attributable to each component at two separate and specifically
+convened negotiation meetings, and to record those agreed prices in minutes which
+the contract expressly incorporates. This, in my view, is significant. It suggests that
+the respective components were intended to form part of the financial structure of the
+transaction from which the revenue pool was to be determined.
+
+[90] The Respondent nevertheless invites this Court to accept that, although four
+components were identified and agreed upon for the purpose of determining the cost
+of the service, only three were intended to form part of the revenue -sharing
+arrangement. In my opinion, that proposition finds no apparent support in the
+language of the contract. If the parties intended the Forms component to be treated
+solely as a cost item and excluded from the revenue -sharing arrangement, one would
+reasonably expect the contract to have made that intention clear.
+
+[91] My Lords, the contract of the parties contains no express provision excluding
+Forms from the revenue pool. Nor does it prescribe any mechanism by which revenue
+attributable to Forms is to be treated differently from revenue generated by the other
+three com ponents. This omission assumes particular significance in the circumstances
+of this case. Where the parties have expressly identified and priced four constituent
+components of the transaction, but have provided for revenue sharing in respect of
+only three of them without expressly excluding the fourth, the Court must be slow to
+introduce such an exclusion by implication, particularly where the contractual
+documents contain no separate mechanism for accounting for the excluded
+component.
+
+pg. 32 FOTO – X v. DVLA - JUDGMENT
+[92] In the absence of any such provision, the partition which the Respondent urges
+upon the Court appears, in my view, to exist principally in submission rather than in
+the text of the contract. The distinction between cost and revenue, although
+conceptually v alid, cannot by itself establish that the Forms component was excluded
+from the revenue -sharing arrangement. The question must ultimately be determined
+by the intention of the parties as expressed in the contractual documents. On the
+material s before the Court, the better view appears to be that the four identified
+components formed part of the financial structure of the transaction and, absent an
+express or clearly ascertainable exclusion, the revenue attributable to each ought to be
+considere d in determining the revenue pool to which the agreed 80% and 20% sharing
+ratios apply.
+
+[93] To my mind, t he issue arises from an apparent inconsistency between two
+documents annexed to the consulting contract. Annex D, the Financial Proposal , lists
+three components and excludes Form. Annex E, the Minutes of Contract Negotiation
+dated 7 and 21 June 2006, lists four components and assigns Form a price of GH¢2,000.
+The contract expressly provides that the Consultant shall adhere to the Minutes o f
+Contract Negotiation in Annex E. The question, therefore, is which of the two
+documents prevails in the event of an inconsistency.
+
+[94] In my opinion, contrary to the position of the Respondent and the first appellate
+court, the contract itself provides the answer. By expressly incorporating Annex E and
+requiring adherence to its terms, the parties made those terms part of the contract.
+Annex E records the four cost components agreed upon during the successive
+negotiation meet ings and reflects the parties’ considered position following those
+negotiations. Accordingly, where Annex D is inconsistent with Annex E, the
+incorporated Annex E must prevail, with the result that the revenue share was
+properly based on all four cost components, including Form.
+
+pg. 33 FOTO – X v. DVLA - JUDGMENT
+[95] Furthermore, t he construction of the instrument as a whole supports this
+interpretation. The Court must determine the meaning that the contract would convey
+to a reasonable person having the background knowledge that was reasonably
+available to the parties. This approac h is consistent with the landmark English contract
+law case of Investors Compensation Scheme Ltd v West Bromwich Building Society [1998] 1
+WLR 896, in which Lord Hoffmann laid down five principles governing the modern
+interpretation of contracts. His Lordship emphasised that contracts should not be
+interpreted solely on a literal basis. Rather, the Court must ascertain the meaning t hat
+a reasonable person, having knowledge of the relevant background or “matrix of fact”
+available to the parties, would have understood the words to convey.
+
+[96] The five principles may be summarised as follows:
+1. The meaning of a contract is what a reasonable person, having all the relevant
+background knowledge reasonably available to the parties, would have
+understood it to mean.
+2. The relevant background includes the “matrix of fact” that was reasonably
+available to the parties and which may affect the meaning of the language used.
+3. Prior negotiations and declarations of subjective intention are generally
+excluded from consideration, partly to avoid increasing the scope of litigation.
+4. The meaning of contractual words should be determined contextually rather
+than by relying solely on their literal or dictionary meaning.
+5. It should be presumed that the parties intended to use language in a sensible
+manner and did not readily make linguistic mistakes.
+
+[97] In this case, it is my view that the background includes the central role of forms
+in an enterprise whose business involves the production and issuance of licences.
+Forms are used throughout the process, from capturing applicants’ biodata to the
+issuance o f temporary and final licences. Excluding such a fundamental component
+
+pg. 34 FOTO – X v. DVLA - JUDGMENT from the enterprise’s revenue model would be inconsistent with the commercial
+purpose of the arrangement. The Court should, therefore, prefer the interpretation
+that accords with business common sense.
+
+[98] Accordingly, the omission of the word “Form” from Annex D is properly
+regarded as an obvious error that the Court may correct in construing the instrument.
+The authorities relied upon by the Appellant, including Wilson v Wilson (1854) 5 H.L.
+Cas. 40 at 66, per Lord St. Leonards, establish that a court may correct an evident
+mistake on the face of an instrument where its sense admits of no other reasonable
+interpretation. The modern formulation of the principle is found in Chartbrook Ltd v
+Persimmon Homes Ltd [2009] UKHL 38, where the House of Lords held that, where it
+is clear that the language has gone wrong, that a mistake was made in regards to what
+the intended meaning was, the Court may construe the instrument as if the mistake
+had been corrected.
+
+[99] It is important to note that the correction in question is an exercise in
+construction and is distinct from rectification, which is an equitable remedy aimed at
+reforming a document to reflect the parties’ prior common intention. In the present
+case, recti fication is unnecessary because the contract, read as a whole and with due
+effect given to its incorporation clause, clearly establishes Form as a fourth
+component. The apparent omission in Annex D must, therefore, yield to the express
+incorporation of Ann ex E and the commercial improbability of any contrary
+interpretation.
+
+[100] My Lords, I note that the trial court and the Appellant relied on the maxim leges
+posteriores priores contrarias abrogant , which suggests that a later instrument prevails
+over an earlier one. In my respectful view, however, the maxim has no application in
+the present case. It is principally a canon of statutory interpretation concerning
+
+pg. 35 FOTO – X v. DVLA - JUDGMENT successive statutes and does not apply to the construction of different parts of a single
+private contract. I, therefore, agree with the Court of Appeal on this point.
+
+[101] The proper basis for the conclusion in my opinion is the express incorporation
+of Annex E, considered in light of the commercial context outlined above. I
+accordingly hold that the 2006 contract comprises four revenue components,
+including Form, and that the Court of Appeal erred in reducing them to three . Ground
+Three, therefore, succeeds.
+
+[102] I now turn to Ground Two of the appeal, which raises a procedural complaint.
+The Appellant, Foto -X, contends that the Court of Appeal partly founded its decision
+on estoppel by conduct and representation, although the Respondent, DVLA, had
+neither pleaded nor raised any such estoppel in its notice of appeal. The complaint,
+therefore, is that the Court of Appeal determined the matter on a ground on which the
+Appellant had no opportunity to address the Court.
+
+[103] In my view, the complaint is well founded in principle, although, for reasons I
+shall shortly give, it does not, by itself, affect the ultimate outcome of the appeal. It is
+a settled principle of procedure that estoppel must be specifically pleaded by the party
+seeking to rely on it, thereby giving the opposing party notice of the case to be met
+and an opportunity to adduce evidence and make submissions in response.
+
+[104] This rule reflects the broader principle that pleadings define the issues for
+determination and bind both the parties and the court. Accordingly, a court ought not
+to determine a case on a ground that was neither pleaded nor addressed by the parties,
+as do ing so may occasion prejudice and offend the fundamental principle of fair
+hearing embodied in the maxim audi alteram partem . Where a court departs from the
+issues raised in the pleadings in a manner that causes prejudice, the resulting
+irregularity is one that an appellate court is entitled to correct.
+
+pg. 36 FOTO – X v. DVLA - JUDGMENT
+[105] The complaint is particularly compelling where the departure from the issues
+arises on a first appeal. The jurisdiction of the Court of Appeal is ordinarily confined
+to the grounds of appeal before it. Where the court proposes to determine an appeal
+on a point not raised by either party, fairness requires that it bring s the point to the
+attention of the parties and afford them an opportunity to make submissions on it.
+
+[106] The jurisprudence of this Court establishes that, where a party fails to make
+submissions on a ground of appeal, that party is deemed to have abandoned the
+ground. See Awere Kyere v. Foster (2003–2004) SCGLR 1050 and Charles Blankson -
+Hemans & Anor. v. Peter Enti , Civil Appeal No. J4/14/2026, delivered on 8 July 2026
+(unreported). If a failure to make submissions on a stated ground of appeal is deemed
+to amount to an abandonment of that ground, how, then, can a court raise a ground
+of appeal on its own motion and determine an appeal on that basis? In my view, there
+is no legal basis for such an approach.
+
+[107] Accordingly, as the Court of Appeal relied on an unpleaded estoppel to defeat
+the Appellant’s claim, it determined the matter on a basis outside the issues raised by
+the parties, thereby rendering the Appellant’s complaint well founded.
+
+[108] The practical effect of this finding on the outcome of the appeal is, however,
+limited for two reasons. First, the value -book claim, to which the estoppel appears to
+have been directed, succeeds on its merits for the reasons already given under Ground
+One. The Appellant, therefore, need not overcome the estoppel in order to succeed on
+that claim.
+
+[109] Second, estoppel and part performance, where applicable, ordinarily operate
+to support the enforcement of an arrangement between the parties rather than to
+defeat it. This position is also acknowledged in the Respondent’s Reply. To the extent
+
+pg. 37 FOTO – X v. DVLA - JUDGMENT that either doctrine applies to the dealings between the parties, it supports, rather than
+undermines, the Appellant’s position. I would, therefore, uphold this ground as a
+correct statement of procedural principle, while holding that it has no independent
+effect on the ultimate outcome of the appeal.
+
+[110] My Lords, I next turn to Ground Four of appeal. In relation to the alleged 2012
+contract, the Appellant, Foto -X's case is considerably weaker. The Appellant contends
+that the parties concluded a binding ten -year contract based on the existing 80% and
+20% revenue -sharing arrangement, with an estimated investment value of
+approximately US$9.98 million. It relies on evidence of mutual assent, its performance
+under the arrangement, and documentary acknowledgements, including Exhibit S
+and Exhibit NN, a letter from the Respondent, DVLA to UT Bank confirming the
+existence of the alleged contract. The Appellant further argues that the Respondent
+breached the agree ment in September 2014 by attempting to reduce its duration to six
+years, excluding eye testing and learner's licences from its scope, thereby frustrating
+its performance, and subsequently engaging a third party. The Respondent, however,
+maintains that no binding contract was ever concluded because the parties never
+reached agreement on the essential terms. In support of this contention, it relies on
+Attorney -General v. Faroe Atlantic Co. Ltd [2005–2006] SCGLR 271.
+
+[111] In my considered view, Ground Four is without merit, and the Court of Appeal
+was correct in holding that no enforceable contract came into existence in 2012. The
+law is well settled that a contract is formed only where the parties have reached
+agreement on all its essential terms. Where material terms remain unresolved or are
+left for future agreement, no binding contract arises; at most, the parties remain
+engaged in negotiations. An agreement to agree on an essential term lacks the
+certainty required for contractual enforceability. This principle was authoritatively
+affirmed in May and Butcher Ltd v. The King [1934] 2 KB 17, where the House of Lords
+
+pg. 38 FOTO – X v. DVLA - JUDGMENT held that no concluded contract existed because the price and other essential terms
+had been left for future agreement.
+
+[112] The general rule is that no binding contract arises where the parties leave an
+essential term to be agreed upon in the future. However, that rule does not apply
+where the parties have provided a workable mechanism for resolving the outstanding
+issue or whe re the unresolved matter is merely subsidiary and does not prevent the
+agreement from operating. This principle is illustrated by Foley v. Classique Coaches Ltd
+[1934] 2 KB 1, where the court upheld a binding contract because the agreement
+contained a mechanism for fixing the price and had been performed for several years.
+The distinction to my mind, therefore, is whether the unresolved term is fundamental
+and le ft for future agreement or merely ancillary and capable of determination
+through an agreed mechanism.
+
+[113] My Lords, applying these principles to the present case, the evidence does not
+support the existence of a concluded contract in 2012. The record shows that several
+essential terms of the proposed ten -year revenue -sharing arrangement remained
+unresolved. As reflected in Exhibit T, these included the definition of consumables,
+materials, and supplies; whether eye testing and learner's licences formed part of the
+services; ownership of the equipment; the duration of the contract; the specifications
+of the equi pment and software; the unit cost of producing each licence; and the
+custody and security of the cards. Exhibit 129 likewise identified several outstanding
+matters requiring further agreement.
+
+[114] These were not peripheral issues but fundamental terms going to the heart of
+the proposed arrangement. The duration of the contract, the scope of the services, and
+the basis for calculating the revenue share were all essential elements of the bargain.
+A proposed agreement that leaves such critical matters for future negotiation lacks the
+certainty required by law to constitute a binding and enforceable contract.
+
+pg. 39 FOTO – X v. DVLA - JUDGMENT
+[115] In my opinion, the issue is further resolved by the evidence of the Appellant's
+own Managing Director. Under cross -examination, he admitted that the unresolved
+issues were discussed at the meeting during which the purported 2012 contract was
+signed. That a dmission, coming from the Appellant’s principal witness, strongly
+demonstrates that the parties themselves understood that they had not yet reached a
+final and binding agreement.
+
+[116] Also, the documents relied upon by the Appellant do not alter that conclusion.
+Correspondence from the Respondent, DVLA to a bank, or other documents
+acknowledging that the parties had contractual dealings, cannot establish agreement
+on essential terms tha t remained unresolved. At most, such documents demonstrate
+that negotiations were ongoing and that the parties contemplated concluding a formal
+contract in due course. They do not establish the consensus ad idem necessary to
+create an enforceable agreement . As affirmed in Faroe Atlantic (supra) , the court's
+concern is whether the parties reached a concluded and enforceable agreement, not
+whether documents merely describe or assume the existence of a contract in the
+absence of agreement on its essential terms.
+
+[117] Accordingly, I would hold that no concluded contract came into existence in
+2012 and would affirm the decision of the Court of Appeal on this issue. Ground Four
+therefore fails.
+
+[118] The fifth ground of appeal is the omnibus ground complaint that the judgment
+is against the weight of the evidence. There is a wealth of judicial authority on the
+scope and application of this omnibus ground of appeal. Among the notable decisions
+elucidati ng this principle are Republic v. Conduah; Ex Parte Aaba (substituted by)
+Asmah [2013 –2014] 2 SCGLR 1032 and Owusu Domena v. Amoah [2015–2016] SCGLR
+790. In determining such a ground, the court is required, as stated in Tuakwa v. Bosom
+
+pg. 40 FOTO – X v. DVLA - JUDGMENT [2001–2002] SCGLR 61, to undertake a comprehensive review of the entire record and
+determine whether the evidence, properly evaluated, supports the findings and
+conclusions of the trial court.
+
+[119] The omnibus ground does not exist in isolation but is dependent on the
+evaluation of the evidence and the conclusions reached in respect of the specific
+grounds of appeal. For the reasons already stated, the evidence, properly evaluated,
+favours the Appellant, Foto -X on the issues relating to the value book and the four -
+component agreement. This is because the court below either rejected uncontroverted
+evidence without adequate justification or failed to give effect to an express
+incorporation clause. However, i n relation to the alleged 2012 contract, the evidence
+supports the contrary conclusion, as Foto -X’s own admissions establish that the
+essential terms of the agreement remained unsettled. Accordingly, the omnibus
+ground succeeds in relation to the first two issues but fails in relation to the other
+grounds of appeal , consistent with the conclusions already reached.
+
+vii. Conclusion & Disposition :
+[120] My Lords, having considered the issues arising from the five grounds of
+appeal, my conclusions are as follows. The classification of the PVC cards as value
+books and the interpretation of the 2006 contract as comprising four revenue
+components are resolved in favour of the Appellant, Foto -X. The challenge concerning
+the reliance on an unpleaded estoppel is well founded in principle, although it has no
+independent effec t on the outcome of the appeal. However, the contention that a
+concluded contract was formed in 2012 is rejected. The omnibus ground succeeds only
+to the extent reflected in these findings.
+
+[121] Accordingly, the appeal is allowed in part, and the following orders are made:
+1. Ground One: The appeal is allowed. The finding of the trial court that the PVC
+cards constitute value books is restored. The amount payable shall be
+
+pg. 41 FOTO – X v. DVLA - JUDGMENT reassessed, taking into account the sum genuinely outstanding after crediting
+payments already made up to 2012.
+2. Ground Three: The appeal is allowed. The 2006 contract is held to contain four
+revenue components, including Form, and the trial court’s finding on this issue
+is restored.
+3. Ground Two: The complaint that the Court of Appeal relied on an unpleaded
+estoppel is upheld as a matter of principle, but it does not affect the final
+determination of the appeal.
+4. Ground Four: The appeal is dismissed. The finding that no enforceable contract
+was concluded in 2012 is affirmed.
+5. Ground Five: The omnibus ground succeeds only in the respects identified in
+this judgment and is otherwise unsuccessful.
+
+[122] The award of costs of GH¢100,000, which was set aside by the Court of Appeal,
+should be reconsidered in light of the divided outcome of this appeal. The monetary
+awards upheld by the Court of Appeal, namely GH¢53,788.88 and £6,625.98, together
+with the app licable interest, remain undisturbed, subject only to any adjustment
+arising from the reassessment of the value -book claim.
+
+[123] In the result, and for the reasons stated above, the appeal is allowed in part.
+This decision gives effect to the proper interpretation of the 2006 contract, the statutory
+responsibility for the cost of value books, and the established principle that a bin ding
+contract arises only where the parties have reached agreement on all essential terms.
+
+[124] The Deputy Director of Finance of the Judicial Service is hereby appointed to
+reconcile the accounts of the parties, taking into account the conclusion of this
+judgment that some payments were made up to 2012 as reimbursement for PVC cards
+as value books p rior to the commencement of the litigation. The parties and their
+counsel shall assist the Deputy Director of Finance in reconciling the accounts by
+
+pg. 42 FOTO – X v. DVLA - JUDGMENT taking into account the payments made by the Respondent and the sum of
+US$490,674.01 awarded by the trial court, in order to determine the outstanding
+amount genuinely due and payable to the Appellant.
+
+(SGD.) K. T. ACKAAH -BOAFO
+(JUSTICE OF THE SUPREME COURT)
+
+(SGD.) PROF. H.J.A.N MENSA -BONSU (MRS.)
+(JUSTICE OF THE SUPREME COURT)
+
+CONCURRING OPINION
+DARKO ASARE JSC:
+
+I have had the advantage of reading in draft the illuminating opinion of my illustrious
+brother Ackaah -Boafo JSC and am in complete agreement with his reasoning and
+conclusion. I add these brief remarks only because the Parties by their written briefs
+raise an important question relative to the issue concerning the proper interpretation
+of Regulation 209 of the Financial Administration Regulations, 2004 (L.I. 1802), a
+provision of considerable importance to the administration of public finances.
+
+pg. 43 FOTO – X v. DVLA - JUDGMENT The pivotal question is whether the blank PVC cards supplied by the Appellant
+qualify as “value books” within the meaning of Regulation 209 of L.I. 1802. In my
+respectful opinion, that question must be answered by reference to the statutory
+definition enac ted in Regulation 209(1), and not by comparing the PVC cards with the
+illustrative items enumerated in Regulation 209(2)(a) -(e).
+
+Regulation 209(1) furnishes a complete legislative definition of a value book. It
+identifies the essential attributes of the concept by requiring that the item be an official
+form, book or electronic device used in public financial business, the improper u se of
+which may occasion loss of public funds or loss to members of the public. Regulation
+209(2), by contrast, does not redefine those attributes. It merely identifies particular
+examples falling within the definition and empowers the Controller and Accou ntant -
+General, under paragraph (f), to classify other items which likewise satisfy the
+statutory criteria.
+
+A close examination of the structure of Regulation 209 of L.I. 1802 in its holistic and
+comprehensive sense therefore reveals that Regulation 209 is not drafted as a single
+provision consisting merely of a list of items followed by general words, so as to
+appropriately invite an application of the ejusdem generis rule of statutory
+interpretation. On the contrary, Regulation 209 of L.I. 1802, is deliberately divided into
+two distinct sub -regulations serving different functions.
+
+It is divided into first, a definition segment defining precisely what constitutes a
+“value book” and secondly a classificatory segment which simply classifies the
+examples of items that may be included in what qualifies as value books. This second
+segment is therefore essentially restricted to the identification of general examples that
+fit into the initial definition contained in Regulation 209(1)
+
+pg. 44 FOTO – X v. DVLA - JUDGMENT
+I hold the respectful view that where an enactment has itself prescribed a statutory
+definition, that definition is exhaustive of the essential characteristics of the subject
+matter, and any illustrative examples which follow, cannot curtail, qualify, or
+supersede the legislative definition, nor can the ejusdem generis rule be invoked to
+defeat the clear intention of the enactment.
+
+It follows therefore that the Respondent’s reliance on the ejusdem generis rule to
+exclude PVC cards from the definition of value books under Regulation 209 of L.I.
+1802, is misconceived. It bears emphasis that the ejusdem generis rule is no more than
+an aid to construction where legislative intention is uncertain. The principle is that
+where particular words are followed by general words, the latter take their meaning
+from the particular words, and is presumed to be restricted to the same genus as those
+words: see Thames and Mersey Marine Insurance Co. v. Hamilton; Fraser & Co. (1887)
+12 App.Cas. 484 , H.L..
+
+Thus, the ejusdem generis rule cannot apply where as in this instant case, the general
+words take their meaning from a preceding definite statutory definition in the same
+statute. Indeed, ejusdem generis cannot be invoked to undermine a statutory definition
+which the Legislature has itself expressed in clear and comprehensive language, as
+has happened in this instant case.
+
+From the foregoing analysis therefore, it is plain that the definition of value books in
+Regulation 209(1) governs the examples in 209(2); the examples do not govern the
+definition.
+
+pg. 45 FOTO – X v. DVLA - JUDGMENT If the Respondent’s approach were correct, and the definition of value books was
+confined only to documents possessing exactly the same physical characteristics as
+receipts, cheque books and travel warrants, the express reference in sub -regulation (1)
+to “electronic devices” within the context of the definition of value books, would be
+rendered meaningless and otiose. That would violate the elementary rule that every
+part of a statute must be given effect.
+
+In my view therefore, the Respondent errs in treating the definition of value books as
+though it were confined by the ejusdem generis rule to documents identical in nature
+to those listed in paragraphs (a) -(e). Such an approach overlooks the broader statutory
+definition enacted in Regulation 209(1) and unduly narrows the language used in the
+enactment as a whole, thereby infringing the time tested principle requiring
+enactments to be construed as a whole. See Takyi v. Ghassoub (Ghana) Ltd. [1987 -88]
+2 GLR 452 SC (Holding 3)
+
+In light of the analysis above, the relevant inquiry is not whether blank PVC cards
+resemble the examples enumerated in Regulation 209(2)(a) -(e), but whether they
+satisfy the statutory criteria in Regulation 209(1).
+
+I have applied the above test to the facts on record, and I unhesitatingly concur with
+the views eruditely expressed in the lead judgment that the blank PVC cards are
+official instruments employed in the issuance of licences within the public financial
+system, and their misuse is plainly capable of occasioning loss to public revenue and
+to members of the public. They therefore possess every attribute prescribed by
+Regulation 209(1). Once those statutory characteristics are es tablished, they
+necessarily qualify as value books, and the Controller and Accountant -General’s
+subsequent classification under Regulation 209(2)( f) was not an exercise in enlarging
+
+pg. 46 FOTO – X v. DVLA - JUDGMENT the statute, but merely an administrative recognition of a status already conferred by
+law.
+
+Finally, I am not persuaded by the submission that because the parties in their private
+dealings referred to the cards as consumables, that characterization should prevail.
+The principle is that the meaning to be given to a statutory provision is not to be
+determined by the way private parties choose to describe it in a contract. Accordingly,
+the private labeling of the cards cannot alter their statutory character.
+
+CONCLUSION
+
+For these reasons, in addition to those more fully stated in the lead judgment, I concur
+that the blank PVC cards fall within the statutory definition of “value books” under
+Regulation 209 of L.I. 1802. It follows that the Respondent’s contrary contention must
+fail.
+
+(SGD.) Y. DARKO ASARE
+(JUSTICE OF THE SUPREME COURT)
+
+DISSENTING OPINION
+
+ASIEDU JSC:
+
+[1]. My lords, I have read the lucid opinion by our respected brother Ackaah -Boafo
+JSC. and I agree with the conclusion reached by him in respect of almost all the issues
+
+pg. 47 FOTO – X v. DVLA - JUDGMENT discussed in his opinion on this appeal which is from the judgment of the Court of
+Appeal dated the 22nd May 2025, except his conclusion on the first ground of appeal
+in respect of which this opinion is about.
+[2]. My lords, the first ground of appeal states that “the learned Court of Appeal erred in
+law and in fact when it held that PVC Cards are not value books and set aside the findings of
+the High Court”.
+[3]. The learned Justices of the Court of Appeal found and concluded in their judgment
+at pages 76 to 77 volume 15 of the record of appeal (ROA), precisely paragraphs 47 to
+50, on the issue concerning the PVC Cards as follows:
+“47. As set out supra before the discussion on estoppel by conduct under
+section 26 of the Evidence Act, 1975, NRCD 323, in construing an agreement by
+reading the agreement not piecemeal but as a whole with intent to discern the
+subjective intention of the parties; a court must be cognizant of the fact that it
+is not its duty to draw up contracts for parties that entered into agreement at
+arm’s length. A holistic reading of the entire Exh “B” with its various
+annexures reveals one glaring fact. That the Defendant was not supposed to
+fund or pay or reimburse the Plaintiff for any monies spent. A reading of the
+entire agreement gives a tenor that Defendant was not in any position to make
+any financial contribution to the setting up, provision of equipment, software
+installation, including supply of PVC cards for the printing of Driver’s
+Licenses.
+48. I also do not share in the finding and conclusion of the trial Judge that “PVC
+Cards are automatically defined as value books,” As to how PVC cards upon
+which is printed the licence of a driver, an official receipt document, a cheque
+book, a local purchase order, or a requisition and bill books or a travel warrant
+is difficult to comprehend. The PVC card is not a form or devise used or
+employed in public financial business. I fully agree with the submission of the
+counsel for Defend ant on this that the interpretation of the law as to what
+constitutes a value book and whether PVC cards were value books, with deep
+
+pg. 48 FOTO – X v. DVLA - JUDGMENT respect to the learned trial Judge, was wrong. The PVC card do not contain any
+financial value in itself for it to be classified by the court below as a value book.
+49. It is my finding on this that PVC cards are consumables but they are not
+value books. The interpretation of the Audit Report in Exh “E” misconstrued
+the import of PVC cards. It is my finding that a reading of the contract between
+the parties as a whole and examining their subjective authorial intent, the
+parties never contemplated that the Defendant was to bear any cost. And that
+all costs for the project was to be paid by the Plaintiff, and the only way for the
+Plaintiff to recoup his investment was the sharing of the profit on an 80% by
+20% basis. A holistic reading of the agreement by the parties cannot give the
+impression or the conclusion that the trial Judge came to, that Defendant was
+to be responsible for payment or reimburse the Plaintiff for consumables.
+50. The Audit Report that misled the court below to come to the conclusion it
+came to, the rule as explained is that an expert opinion or report was not
+binding on a court as stated supra. I will set aside the order of the trial court
+for Defendant to pay an amount of Four Hundred and Ninety Thousand, Six
+Hundred and Seventy -Four US. Dollars ($490,674.01) as the cost of
+consumables owed. I equally set aside any interest adjudged by the trial court
+to be payable on the amount”.
+
+[4]. It is important to point out that the parties had agreed, in this respect, as stated in
+the contract which they concluded, exhibit C herein. Ian Kluvitse who gave evidence
+for the Plaintiff/Appellant per his witness statement which can be found at page 61
+volume 1 of the record of appeal testified at paragraph 4 through to paragraph 8 that:
+“4. After the Plaintiff won the bid, a contract was drawn up by the Defendant
+and signed by the parties. We have attached the contract as exhibit C. The scope
+of the contract was for the Plaintiff [sic] the design, installation, maintenance
+and servicing o f the system for personalizing and producing temporary and
+
+pg. 49 FOTO – X v. DVLA - JUDGMENT full drivers’ licenses, material supply personalization and production of
+temporary and full driver’s licenses.
+5. The contract was signed on 11th of July 2006 and it required the Plaintiff to
+assist the Defendant in changing the booklet licence to the card -based license.
+The Plaintiff was required to provide hardware, software and other equipment
+to produce this f orm of licence at no cost to the Defendant. The Plaintiff was
+the sole investor .
+6. What this meant was that all the funding and logistics were to be provided
+by the Plaintiff . The contract further stated that the Plaintiff was to invest an
+amount not exceeding Two Million Seven Thousand Seven Hundred and
+Twenty United States Dollars (US$2,772,000) (See 3rd page of exhibit C).
+7. In consideration for the Plaintiff’s investment, the Plaintiff was to retain 80%
+of the revenue generated from the sale of licenses to Drivers whiles the
+Defendant retained 20% of the net revenue generated by the Defendant from
+22 issuing centers.
+8. The contract specifically stated that the Plaintiff was to pay 20% of the net
+revenue generated from the sale of the licenses to the Defendant but in the
+execution of the contract, the Defendant insisted that the payments from the
+consumers should be ma de directly to its account and then it will in turn pay
+the 80% to the Plaintiff. The issue was contested by the Plaintiff but in the end,
+it compromised and allowed the Defendant to collect the licence revenue
+directly”.
+The Plaintiff attached annexure D, the Financial Proposal dated 30th April 2006 which
+was part of the matters considered towards the formation of the contract. At page 131
+volume 1 of the record, the first financial assumption made by the Plaintiff was that:
+“The financials have been projected and analysed under the basic assumption
+that DVLA will NOT invest its own resources into the project. The financing
+plan will be a mix of Bank Guarantee, Bank Loan and Equity from FOTO -X”.
+
+pg. 50 FOTO – X v. DVLA - JUDGMENT [5]. Under cross examination the following answers were given by the witness for the
+Plaintiff to questions that were put to him:
+“Q. Does the 2006 contract have a provision for reimbursement for
+consumables? Yes or No?
+A. No specifically . The contract also stipulates on page 21 clause 7(b) schedule
+of payment (i) Exhibit C that 80% of the revenue generated by DVLA in respect
+of processing of Drivers Licence at all the Twenty -Two (22) centres shall be paid
+to Foto X’s bankers. My lady, net revenue presupposes that all production
+expenses will be deducted from the gross revenue before the revenue is shared.
+[See page 245 vol.11].
+Q. I am suggesting to you that the Plaintiff was awarded the 2006 Contract
+because in the financial proposal submitted by the Plaintiff, the Defendant was
+not to incur any cost in the production of the licences?
+A. My lady, this is correct . The Defendant has never been asked to bear any
+cost in the production of licences . [See page 247 vol.11].
+Q. In the 2006 contract consumables were not described as value books . Is that
+not so?
+A. That is so . [See Page 251 vol.11]
+[6]. My lords, paragraphs 4 to 8 of the Plaintiff’s witness statement which I have
+quoted above together with the answers given by the same witness during cross
+examination, represent a clear admission by the Plaintiff of the fact that the
+Defendant/Respondent herein, under the 2006 contract, was not required or expected
+to bear any expenditure towards the implementation of the contract entered by the
+parties herein. On the contrary, the Plaintiff/Appellant agreed to carry all the financial
+outlay that came with the contract executed in 2006.
+[7]. My lords, this admission made by the Plaintiffs herein dovetails into the case of
+the Defendant on the issue of the consumables or the PVC Cards which is stated in
+paragraphs 8 to 15 of the witness statement filed on behalf of the Defendant by Wienaa
+Musa h who gave evidence for the Defendant. The said paragraphs state that:
+
+pg. 51 FOTO – X v. DVLA - JUDGMENT “8. In the course of executing the 2006 contract, Defendant identified the
+following issues. One of the issues is the need to define such terms as
+consumables, materials and supplies. This issue came up because even though
+the Plaintiff was very clear in its proposals prior to the contract that it was going
+to finance the contract and that Defendant was not going to finance anything
+or incur any cost, the Plaintiff in the third year of the contract submitted a bill
+to the Defendant for the payment of cons umables used in the production of the
+driver’s license.
+9. This came as a surprise to the Defendant as the said request was being made
+three years into the contract. Defendant received a letter from the Plaintiff
+dated 27th July 2009 requesting the Defendant to pay the sum of
+GH¢1,198,829.00 representing the v alue of ‘materials supplied’ namely PVC
+cards and related accessories from 25th July 2006 to 1st August 2009. This
+brought a misunderstanding between the parties as the Defendant objected to
+the demand to pay for consumables. This issue and the related i ssue of
+accounts led to the conduct of an audit by the Audit Service. I have attached
+the letter dated 27th July 2009 requesting the payment of GH¢1,198,829.00 and
+the breakdown marked Exhibit 2 and 2A”.
+
+It is clear from the evidence of the Defendant quoted above that the agreement
+between the parties was that the Plaintiff was to bear all the cost associated with the
+execution of the contract and for that obligation the Plaintiff was entitled to be paid
+eighty percent (80%) of the net contract proceeds whiles the Defendant was to have
+twenty percent (20%). These are facts which the Plaintiff has admitted and which, in
+my view, support the position of the Defendant. In such circumstances where a party
+makes admission which supports the case of his opponent whiles his own case
+remains unsupported, the rule is for the Court to accept and lean favourably towards
+the case of the party whose evidence or case has been admitted. Indeed, this Court in
+
+pg. 52 FOTO – X v. DVLA - JUDGMENT ASANTE vs. BOGYABI AND OTHERS [1966] GLR 232 stated in plain language at
+page 240 that:
+“Where admissions relevant to matters in issue between parties to a case are
+made by one side, supporting the other, as appears to be so in the instant case
+on appeal, then it seems to me right to say that that side in whose favour the
+admissions are made, is entitled to succeed and not the other, unless there is
+good reason apparent on the record for holding the contrary view”.
+My lords, in view of the admission made by the Plaintiff that in the 2006 contract the
+parties agreed that the Plaintiff was to bear all the expenses towards the discharge of
+his obligations under the contract, for which reason he was entitled to a conside ration
+of 80% of the net profit, the law demands that, this Court holds the Plaintiff to his
+agreement as expressed under the said contract. Contracts devoid of illegality are to
+be obeyed!
+[8]. My lords, the evidence shows that the Audit Service of Ghana did not help in
+resolving the dispute between the parties when in their audit report, tendered as
+exhibit E, the Audit Service concluded that the PVC Cards used in producing the
+Drivers Licence were value books whose payment ought to be made to the Plaintiff
+by the Defendant through the Controller and Accountant General. The Plaintiff has
+argued in their statement of case that the Audit report was accepted by all the parties.
+Nonetheless, the De fendant has maintained that, under the contract the Defendant
+was under no obligation to pay for any consumables. The following questions put to
+the Plaintiff’s witness and the answers given during cross examination throws more
+light on the issue:
+“Q. It is the case that before Exhibit “E”, the Audit Report was prepared, the
+Defendant raised objections to your demands for reimbursement of the cost of
+consumables, is that not so?
+A. It is so my lady . My lady, with your permission I would like to go back to
+the contract, Exhibit “C”. I would like to draw the court’s attention to clause
+7B, Schedule of Payments, and sub paragraph (i) of that clause. My lady, the
+
+pg. 53 FOTO – X v. DVLA - JUDGMENT Plaintiff’s demand for reimbursement of the cost of consumables was based on
+this very…”
+“Q. I am suggesting to you that it is not in the 2006 contract that the Plaintiff
+was to supply material for the production of licences and same was to be paid
+for by the Controller and Accountant General through the Defendant?
+A. Yes, my lady I agree with Counsel’s suggestion . In the 2006 contract, the
+Plaintiff was of the opinion that the net revenue was what was to be shared.
+So, before the revenue sharing, the Plaintiff was to be reimbursed from the
+gross revenue for the materials supplied. However, the Defendant
+commiss ioned the Audit Report that came with recommendation that
+payments for materials supplied should be made by the Controller and
+Accountant General through the Defendant. My lady, this was agreed to by
+the Defendant, and the Controller and Accountant General and the Public
+Procurement Authority. And further to these, at least two of such payments
+were made to the Plaintiff.”
+“Q. Does the 2006 contract have a provision for reimbursement for
+consumables? Yes or No.
+A. No, not specifically . The contract also stipulates on page 21 clause 7 (b)
+schedule of payment (i) Exhibit ‘C’ that “80% of the net revenue generated by
+DVLA in respect of processing of Driver’s License at all the Twenty -two (22)
+centres shall be paid to Foto X’s bankers”. My Lady, net revenue pre -supposes
+that all production expenses will be deducted from the gross revenue before
+the revenue share.”
+“Q. Please look at page 190 of the Defendant’s witness statement. That is a
+letter addressed to the Plaintiff from the Defendant objecting to the Request for
+Consumables and that is PVC cards and accessories. Is that so?
+A. Yes, my Lady, the letter is addressed to the Plaintiff but never received by
+the Plaintiff. So, this is the first time I am seeing this.”
+
+pg. 54 FOTO – X v. DVLA - JUDGMENT Q. I am suggesting to you that the Plaintiff was awarded the 2006 contract
+because in the financial proposal submitted by the Plaintiff, the Defendant
+was not to incur any cost in the production of the licences?
+A. My lady, this is correct. The Defendant has never been asked to bear any
+cost in the production of licences.”
+
+My lords, the answers given by the Plaintiff’s own witness go to show that the parties
+never agreed that the Defendant was to pay for any cost incurred by the Plaintiff in
+the performance of the Plaintiff’s obligations under the 2006 Contract. The finding by
+the Audit Service that the PVC Cards are value books and therefore the cost thereof
+ought to be borne by the Defendant through the Controller and Accountant General,
+is not borne out by the agreement and evidence adduced before the trial Court. The
+Cour t of Appeal was therefore right in rejecting the report of the Audit Service which
+classified the PVC Cards as value books.
+[9]. My lords, the phrase “ value books ” is defined by Regulations 209 of LI. 1802
+which was the law in force at the time the parties entered into the contract in dispute.
+“Definition of Value Books
+(1) The term “value book” applies to any official form, book, or any electronic
+device used in public financial business , the improper use of which might
+occasion loss of public or trust moneys or loss to members of the public.
+(2) Value Books include the following:
+(a) official receipt documents, whether in the form of books, tickets or disc;
+(b) cheque book;
+(c) local purchase order forms.
+(d) requisitions and bill books where these form part of a standardized system
+as approved in Departmental Accounting instructions.
+(e)travel warrants; and
+(f) any other form which the Controller and Accountant -General may declare
+to be a value book.” [emphasis provided]
+
+pg. 55 FOTO – X v. DVLA - JUDGMENT
+Regulation 210 of L.I. 1802 on Security Printing, provides:
+(1) Value books shall be printed under conditions of security that, in the
+opinion of the Controller and Accountant -General preclude the printing and
+supply of unregistered forms.
+(2) The Controller and Accountant -General shall periodically review and
+update the security features of value books that are susceptible to illegal
+duplication.
+(3) Value books and forms shall for the purpose of records and control be
+identified by pre -printed serial numbers.
+The L.I. further identifies the production of Value Books as the responsibility of the
+Controller and Accountant -General. Regulation 211 provides:
+Responsibility of the Controller and Accountant -General
+211. (1) The Controller and Accountant -General is responsible for approving
+the form and content of value books and ordering supplies of value books from
+the printers.
+(2) The Controller and Accountant -General shall issue a guide to Value Books
+for use by departments. The guide shall list and explain the use of current
+forms.
+(3) The Controller and Accountant -General shall in consultation with the head
+of a department establish stock levels of Value Books to be printed for the use
+of the department.
+Counsel therefore submitted on behalf of the Appellant that:
+“It is on this premise that the Plaintiff, in the execution of the contract, had to
+be reimbursed for any Value Book purchased for use in the discharge of its
+obligations under the contract, so long as it sought and was granted approval
+from the Controller and Accountant -General for its production or purchase. It
+does not matter that the contract did not expressly mention such
+reimbursement, as any contrary view would amount to contracting out of, and
+
+pg. 56 FOTO – X v. DVLA - JUDGMENT in violation of a legislation, which was in force at the time of the execution of
+the contract. It bears note that L.I. 1802 and its parent Act, the Financial
+Administration Act, 2003 (Act 654) were in effect at the time of the execution of
+the Agreement and, as a statutory provision, same was binding and parties
+were not at liberty to contract out of it”.
+[10]. My lords, I have read the definition of “value books” given under Regulation 209
+of LI.1802 and I am not convinced in the least that that definition covers the PVC Cards
+used by the Plaintiff in producing the Drivers Licence. This Court has held in ANTIE
+& ADJUWAH VS. OGBO [2005 -2006] SCGLR 494 @ 503 that “where words are
+defined in a statute, it is the definition which ought to be used and not definitions
+from other sources”. Further, in OKWAN AND OTHERS v. AMANKWA II [1991] 1
+GLR 123 @ 131, It was again pointed out that:
+“The general rule of interpretation is that where an enactment has clearly
+defined particular words in its interpretation section it is uncalled for and most
+unnecessary to look elsewhere for the meaning of those words”.
+My lords, the key and controlling phrase about the definition given to “value books”
+under regulation 209 is that whatever is described as “value books” must be
+something that is “ used in public financial business ”. That is the primary
+consideration to the definition of value books under the law. What is the primary use
+of a Drivers Licence? Can it be reasonably stated that the improper use of a Drivers
+Licence “might occasion loss of public or trust moneys or loss to members of the
+public”?
+My lords I hesitate not to say that the primary use of a Drivers Licence by Drivers is
+to show that they have the right under the law to drive vehicles on our roads. Drivers
+Licences are never used for “public financial business” much less for its improper
+usage to lead to loss of public or trust moneys or loss to the members of the public.
+[11]. I therefore agree with the judgment of the Court of Appeal that the PVC cards
+used in the production of Drivers Licence by the Plaintiff under the 2006 contract do
+not qualify as value books as defined under Regulation 109 of LI.1802.
+
+pg. 57 FOTO – X v. DVLA - JUDGMENT [12]. It is also my view that even if the PVC cards qualify to be described as value
+books, the Defendant has already paid for them by the payment of eighty percent
+(80%) of the net revenue under the contract to the Plaintiff and it will amount to unjust
+enrich ment for the Plaintiff to be paid again for the very service for which the 80% had
+been paid. I hold that the Defendant is under no legal obligation to pay to the Plaintiff
+any sums of money under the contract other than the eighty percent (80%) net profit
+payable to the Plaintiff. I will therefore dismiss ground one (1) of the
+Plaintiff/Appellant’s grounds of appeal and affirm the judgment of the Court of
+Appeal on this issue. My lords, save as stated in this opinion, I agree with the
+conclusion of my brot her Ackaah -Boafo JSC.
+
+(SGD.) S. K. A. ASIEDU
+(JUSTICE OF THE SUPREME COURT)
+
+(SGD.) A. LOVELACE -JOHNSON (MS.)
+(JUSTICE OF THE SUPREME COURT)
+
+COUNSEL
+KARDIRI SIBIRI EDMOND ESQ. FOR THE DEFENDA NT/APPELLANT/
+RESPONDENT WITH ABRAHAM OBENG SIKA ANTOBREH ESQ AND
+ALEXANDER ADJEI JNR. ESQ.
+
+pg. 58 FOTO – X v. DVLA - JUDGMENT KWAKU GYAU BAFFOUR ESQ. FOR THE PLAINTIFF/RESPONDENT/
+APPELLANT WITH DWELLYNE DUNCAN ESQ.

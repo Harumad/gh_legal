@@ -1,0 +1,14 @@
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.local
+.DS_Store
+Thumbs.db
+*.log
+!qa/run_log.txt
+frontend/dist/
+frontend/login.md
+.vscode/
+.idea/

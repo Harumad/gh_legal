@@ -1,0 +1,10 @@
+# Pre-commit safety net: block secrets before they are committed.
+# Install once per clone:
+#   pipx install pre-commit      (or: pip install pre-commit)
+#   pre-commit install
+# Update hook versions: pre-commit autoupdate
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.18.4
+    hooks:
+      - id: gitleaks

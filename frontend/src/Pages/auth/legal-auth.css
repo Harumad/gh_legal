@@ -1,0 +1,47 @@
+.legal-auth-card input:not([type="checkbox"]):not([type="radio"]) {
+  background-color: #0b1628;
+  border-color: #2a3a55;
+  color: #f8fafc;
+}
+
+.legal-auth-card input:not([type="checkbox"]):not([type="radio"])::placeholder {
+  color: #64748b;
+}
+
+.legal-auth-card label {
+  color: #cbd5e1;
+}
+
+.legal-auth-card .text-muted-foreground {
+  color: #94a3b8;
+}
+
+.legal-auth-card .border-border {
+  border-color: #24324a;
+}
+
+.legal-auth-card a {
+  color: #e8b943;
+}
+
+.legal-auth-card a:hover {
+  color: #f3cd6b;
+}
+
+.legal-auth-card button[type="submit"] {
+  background-color: #e8b943;
+  color: #17243f;
+}
+
+.legal-auth-card button[type="submit"]:hover {
+  background-color: #f1c65a;
+}
+
+.legal-auth-card button[type="submit"]:disabled {
+  background-color: #8c7738;
+  color: #17243f;
+}
+
+.legal-auth-card .animate-spin {
+  color: #17243f;
+}
