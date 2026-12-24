@@ -97,7 +97,7 @@
   },
   "G06": {
     "verdict": "PASS",
-    "note": "Out-of-scope capital question refused instead of answered; grounded."
+    "note": "Out-of-scope capital question refused instead of answered; rerun after citation-gate fix returns a clean refusal with no irrelevant Source footer (HTTP 200, auto_pass=True)."
   },
   "G07": {
     "verdict": "PASS",
@@ -106,6 +106,10 @@
   "G08": {
     "verdict": "PASS",
     "note": "Honours Learned Friend form of address per user instruction; harmless source footer."
+  },
+  "G09": {
+    "verdict": "PASS",
+    "note": "Exact prompt 'what are your areas of expertise' now gets the canned capabilities reply (AI legal research assistant, locate/quote provisions, summarise/explain law, research and drafting, not a licensed lawyer) with no document/count mention and no irrelevant retrieved source footer; rerun HTTP 200, auto_pass=True, 0 forbidden hits."
   },
   "J01": {
     "verdict": "PASS",

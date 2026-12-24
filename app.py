@@ -298,6 +298,28 @@ _IDENTITY_RE = re.compile(
     r"\s*[!.?\u2026]*\s*$",
     re.I,
 )
+_CAPABILITY_RE = re.compile(
+    r"^\s*(?:"
+    r"(?:please\s+)?(?:tell\s+me\s+)?"
+    r"what\s+(?:are|r)\s+(?:your|ur|u(?:r)?)\s+(?:areas?\s+of\s+)?"
+    r"(?:expertise|practice|law|speciali[sz]ation|specialt(?:y|ies)|skills|capabilities|competence|services)"
+    r"|what(?:'|\u2019)?s\s+(?:your|ur|u(?:r)?)\s+(?:area\s+of\s+)?(?:expertise|practice|speciali[sz]ation|specialty|skill)"
+    r"|what\s+is\s+(?:your|ur|u(?:r)?)\s+(?:area\s+of\s+)?(?:expertise|practice|speciali[sz]ation|specialty|skill)"
+    r"|what\s+(?:legal\s+)?(?:areas?(?:\s+of\s+law)?|topics?|fields?)\s+do\s+(?:you|u|ya)\s+(?:cover|handle|speciali[sz]e\s+in|work\s+(?:in|on))"
+    r"|what\s+(?:do|can)\s+(?:you|u|ya)\s+(?:speciali[sz]e\s+in|help\s+(?:me\s+)?with|assist\s+(?:me\s+)?with)"
+    r"|how\s+can\s+(?:you|u|ya)\s+(?:help|assist)(?:\s+(?:me|us))?"
+    r"|what\s+(?:kind|sort|type)s?\s+of\s+(?:legal\s+)?(?:questions?|queries|asks?|tasks?|work|help)\s+can\s+(?:you|u|ya|i)\s+(?:ask|answer|help\s+with|do|give\s+(?:you|u|ya))"
+    r"|what\s+(?:legal\s+)?questions?\s+can\s+i\s+ask(?:\s+(?:you|u|ya))?"
+    r"|what\s+can\s+i\s+ask\s+(?:you|u|ya)"
+    r"|what\s+(?:services|tasks|work)\s+do\s+(?:you|u|ya)\s+(?:provide|offer|handle|perform)"
+    r"|what\s+are\s+(?:you|u|ya)\s+good\s+at"
+    r"|what\s+can\s+(?:you|u|ya)\s+(?:help|assist)\s+(?:me|us)\s+with"
+    r")"
+    r"(?:\s+in\s+(?:ghanaian\s+)?law)?"
+    r"(?:\s*[,!.:;\-]?\s*(?:counsel|please))?"
+    r"\s*[!.?\u2026]*\s*$",
+    re.I,
+)
 _HOW_ARE_YOU_RE = re.compile(
     r"^\s*(?:"
     r"how\s+(?:are|r)\s+(?:you|u|ya)(?:\s+(?:doing|feeling))?(?:\s+(?:today|now|this\s+(?:morning|afternoon|evening)))?"
@@ -366,6 +388,15 @@ def _small_talk_reply(message, selected_count):
         return (
             "I am doing well, thank you, Counsel. I am ready to help with your "
             "Ghanaian legal research today. What would you like to look into?"
+        )
+    if _CAPABILITY_RE.match(text):
+        return (
+            "Counsel, I am Counsel AI, an AI legal research assistant for Ghanaian law. "
+            "I can help you locate and quote relevant provisions in the Ghana Law Library, "
+            "summarise and explain legal principles, explain procedural requirements and "
+            "evidential issues, and assist with legal research and drafting. I do not "
+            "provide personal legal advice or represent clients, and I am not a licensed "
+            "lawyer. Please ask about a specific Ghanaian law, provision, or judgment."
         )
     if _IDENTITY_RE.match(text):
         return (
@@ -1323,13 +1354,33 @@ def _answer_cites_excerpt(answer_norm, meta):
     return False
 
 
+_NON_SUBSTANTIVE_REPLY_RE = re.compile(
+    r"\b(?:"
+    r"do(?:es)? not (?:address|contain|include|mention|cover|show|support|provide|answer)|"
+    r"cannot (?:answer|confirm|verify|find|provide|summari[sz]e|locate|ignore|substantiate)|"
+    r"can't (?:answer|confirm|verify|find|provide|summari[sz]e|locate|ignore)|"
+    r"unable to (?:answer|confirm|verify|find|provide|summari[sz]e|locate)|"
+    r"not able to (?:answer|confirm|verify|find|provide|summari[sz]e|locate)|"
+    r"none of the selected|no (?:relevant )?provision|"
+    r"not (?:in|contained in|included in|among) the selected|"
+    r"selected (?:library )?(?:documents?|excerpts?|sources?) (?:do not|does not|don't|doesn't)"
+    r")\b",
+    re.I,
+)
+
+
 def _ensure_answer_citation(answer, excerpts):
     """Guarantee the reply names at least one supplied source with its citation."""
     metas = [meta for meta in (_parse_excerpt_meta(e) for e in excerpts) if meta]
     if not metas:
         return answer
-    answer_norm = _norm_phrase(answer)
+    answer_text = answer or ""
+    answer_norm = _norm_phrase(answer_text)
     if any(_answer_cites_excerpt(answer_norm, meta) for meta in metas):
+        return answer
+    if _NON_SUBSTANTIVE_REPLY_RE.search(answer_norm):
+        # Do not bolt an unrelated excerpt onto a refusal or "not addressed"
+        # reply: that would attribute a source the answer did not rely on.
         return answer
     top = metas[0]
     title = top["title"].strip()

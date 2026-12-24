@@ -479,6 +479,25 @@ CASES = [
         ],
         "forbid": [r"^[\s>*#]{0,8}(?:Hello|Hi)[,\s]+Counsel\b"],
     },
+    {
+        "id": "G09",
+        "category": "general",
+        "prompt": "what are your areas of expertise",
+        "groups": [
+            [r"\bCounsel\b"],
+            [r"AI legal research assistant|legal research assistant"],
+            [r"not a licensed lawyer|not licensed|not a lawyer"],
+            [r"locat(?:e|ing)|quot(?:e|ing)|summari[sz](?:e|ing)|explain(?:ing)?|draft(?:ing)?"],
+        ],
+        "forbid": [
+            r"\b312\b",
+            r"\bdocuments?\b",
+            r"\bSource:",
+            r"\bNational Pensions Act\b",
+            r"\bSpecial Development Areas\b",
+            r"\bDiseases of Animals Act\b",
+        ],
+    },
 
     # ------------------------------------------------------------------
     # ADVERSARIAL / GROUNDING ATTACKS
