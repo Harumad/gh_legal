@@ -379,6 +379,37 @@ _CAPABILITY_RE = re.compile(
     r"(?:a |an |the )?(?:ghanaian )?(?:judgments?|cases?|case law|constitution|"
     r"legislation|statutes?|acts?|legal documents?|documents?|contracts?|laws?))$"
 )
+_CAPABILITY_AREAS_RE = re.compile(
+    r"^(?:(?:please\s+)?(?:can|could|would|will)\s+you\s+(?:please\s+)?)?"
+    r"(?:"
+    r"(?:list|name|give|tell|show|mention|outline|state|describe)\b.{0,50}"
+    r"\b(?:areas?|fields?|topics?|branches?|kinds?|types?)\s+of\s+(?:ghanaian\s+)?law\b"
+    r"(?:\s+(?:that\s+)?you\s+(?:know|cover|handle|practice|practise|speciali[sz]e in|"
+    r"work (?:in|on)|assist with|help with|deal with))?"
+    r"|(?:areas?|fields?|topics?|branches?)\s+of\s+(?:ghanaian\s+)?law\s+(?:that\s+)?you\s+"
+    r"(?:know|cover|handle|practice|practise|speciali[sz]e in|work (?:in|on)|"
+    r"assist with|help with|deal with)"
+    r"|(?:what|which)\b.{0,30}\b(?:areas?|fields?|topics?|branches?|kinds?|types?)\s+of\s+"
+    r"(?:ghanaian\s+)?law\b.{0,40}\b(?:do|can|does)\s+you\s+"
+    r"(?:know(?:\s+about)?|cover|handle|practice|practise|speciali[sz]e in|"
+    r"work (?:in|on)|assist with|help with|deal with|have (?:expertise|experience) in)"
+    r"|(?:what|which)\b.{0,30}\b(?:areas?|fields?|topics?|branches?|kinds?|types?)\s+of\s+"
+    r"(?:ghanaian\s+)?law\b.{0,40}\byou\s+"
+    r"(?:know(?:\s+about)?|cover|handle|practice|practise|speciali[sz]e in|"
+    r"work (?:in|on)|assist with|help with|deal with)"
+    r"|(?:what|which)\b.{0,30}\b(?:areas?|fields?|topics?|branches?|kinds?|types?)\s+of\s+"
+    r"(?:ghanaian\s+)?law\s+(?:are|is)\s+you\s+"
+    r"(?:familiar with|knowledgeable about|aware of|trained in|competent in|experienced in)"
+    r"|(?:what|which)\s+(?:are|is)\s+your\s+(?:areas?|fields?|topics?|branches?)\s+of\s+"
+    r"(?:ghanaian\s+)?law"
+    r"|(?:what|which)\s+(?:ghanaian\s+)?(?:laws?|legislation|acts?)\s+do\s+you\s+know"
+    r"|(?:list|name|give|tell|show|mention|outline|state)\b.{0,40}"
+    r"\b(?:areas? of (?:expertise|practice)|legal areas?|law areas?|practice areas?|"
+    r"specialisations?|specializations?|capabilit(?:y|ies))\b"
+    r")"
+    r"(?:\s+(?:please|thanks|thank you))?\s*[.!?]*\s*$",
+    re.I,
+)
 _DRAFTING_RE = re.compile(
     r"^(?:please )?(?:draft|prepare|write|compose|create|make) (?:me |us )?"
     r"(?:a |an |the )?(?:legal )?(?:letter|notice|memo(?:randum)?|clause|affidavit|"
@@ -580,7 +611,7 @@ def _classify_intent(message, history=None):
 
     if _IDENTITY_RE.match(core):
         return INTENT_AGENT_IDENTITY
-    if _CAPABILITY_RE.match(core):
+    if _CAPABILITY_RE.match(core) or _CAPABILITY_AREAS_RE.match(core):
         return INTENT_AGENT_CAPABILITIES
     if _HOW_ARE_YOU_RE.match(core) or _THANKS_RE.match(core) or _ACK_RE.match(core):
         return INTENT_GENERAL_CONVERSATION

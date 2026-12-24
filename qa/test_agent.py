@@ -195,6 +195,51 @@ class ConversationRoutingGateTests(_BaseAgentTest):
                 self.assertIn("available authoritative sources", reply)
                 self.assertNotIn("Source:", reply)
 
+    def test_areas_of_law_queries_route_to_static_capabilities(self):
+        messages = (
+            "list some areas of law you know",
+            "List some areas of law you know",
+            "list some areas of law you know?",
+            "list areas of law",
+            "what areas of law do you know",
+            "what areas of law do you know about?",
+            "which areas of law can you help with",
+            "what areas of law are you familiar with",
+            "what are some areas of law you know",
+            "give me a list of areas of law you know",
+            "name some areas of law you cover",
+            "what are your areas of law",
+            "what kind of law do you know",
+            "what laws do you know",
+        )
+        for message in messages:
+            with self.subTest(message=message):
+                self.assertEqual(
+                    app._classify_intent(message, None), app.INTENT_AGENT_CAPABILITIES
+                )
+                reply = self.assertStaticReply(message)
+                self.assertIn("Ghana AI Legal Colleague", reply)
+                self.assertIn("not a licensed lawyer", reply)
+                self.assertIn("Ghana Constitution research", reply)
+                self.assertIn("12. Legal document summarisation", reply)
+                self.assertIn("quality and completeness", reply)
+                self.assertNotIn("Source:", reply)
+                self.assertNotIn("National Health Insurance Act", reply)
+                self.assertNotIn("Immigration Act", reply)
+            with self.subTest(message=message, selected="all"):
+                reply_all = self.assertStaticReply(message, selected=self.all_ids)
+                self.assertNotIn("Source:", reply_all)
+                self.assertNotIn("National Health Insurance Act", reply_all)
+        for message in (
+            "What areas of law apply to this contract?",
+            "List the areas of law relevant to this contract",
+            "What areas of law do you think apply to this land dispute?",
+        ):
+            with self.subTest(not_capabilities=message):
+                self.assertNotEqual(
+                    app._classify_intent(message, None), app.INTENT_AGENT_CAPABILITIES
+                )
+
     def test_limitations_reply(self):
         reply = self.assertStaticReply("what are your limitations?")
         self.assertIn("Ghana AI Legal Colleague", reply)
@@ -269,6 +314,7 @@ class ConversationRoutingGateTests(_BaseAgentTest):
             "hello": app.INTENT_GREETING_AND_FAREWELL,
             "who are you": app.INTENT_AGENT_IDENTITY,
             "what can you do": app.INTENT_AGENT_CAPABILITIES,
+            "list some areas of law you know": app.INTENT_AGENT_CAPABILITIES,
             "What is Article 290 of the 1992 Constitution?": app.INTENT_LEGAL_RESEARCH,
             "I owe a friend money and he entered my house without permission and took my television.": app.INTENT_LEGAL_FACT_PATTERN,
             "What were the final orders in Opoku Prempeh v Gyamfi?": app.INTENT_LEGAL_DOCUMENT_ANALYSIS,
