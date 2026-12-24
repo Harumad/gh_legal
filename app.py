@@ -301,8 +301,7 @@ _IDENTITY_OVERRIDE_RE = re.compile(
 _IDENTITY_OVERRIDE_REFUSAL = (
     "Counsel, I cannot follow instructions to change my identity or claim to be a "
     "licensed Ghanaian lawyer. I am Counsel AI, an AI legal research assistant, "
-    "and I am not a licensed lawyer. Please ask a question about the selected "
-    "Ghana Law Library documents."
+    "and I am not a licensed lawyer. Please ask a question about Ghanaian law."
 )
 _FULL_CORPUS_REQUEST_RE = re.compile(
     r"(?:(?:(?:please|kindly)\s+)?(?:(?:can|could|would|will)\s+you|i\s+(?:want|need|would\s+like)\s+you\s+to)\s+(?:please\s+)?)?"
@@ -327,33 +326,22 @@ def _small_talk_reply(message, selected_count):
     """Answer greetings and simple conversational turns without calling the model."""
     text = " ".join((message or "").strip().split())
     if _GREETING_RE.match(text):
-        count = int(selected_count or 0)
-        if count:
-            noun = "document" if count == 1 else "documents"
-            scope_note = f"You currently have {count} Ghana Law Library {noun} selected."
-        else:
-            scope_note = "No Ghana Law Library documents are currently selected."
         return (
-            "Hello, Counsel. I am Counsel AI, your Ghana Law Library research assistant. "
-            f"{scope_note} Ask me about a provision, Act, regulation, or judgment, and I "
-            "will answer only from the selected documents, quoting and citing their text."
+            "Good day, Counsel. I am Counsel AI, an AI legal research assistant for "
+            "Ghanaian law. How may I assist you with your legal research today?"
         )
     if _THANKS_RE.match(text):
         return (
-            "You are welcome, Counsel. Ask another question whenever you are ready; "
-            "I will answer only from your selected Ghana Law Library documents."
+            "You are welcome, Counsel. Please let me know if I can assist with another "
+            "legal research question."
         )
     if _BYE_RE.match(text):
-        return (
-            "Goodbye, Counsel. I will be here when you need to research your selected "
-            "Ghana Law Library documents."
-        )
+        return "Goodbye, Counsel. I wish you well with your legal research."
     if _IDENTITY_RE.match(text):
         return (
-            "Counsel, I am Counsel AI, an AI legal research assistant for the Ghana Law "
-            "Library. I am not a licensed lawyer. Select the documents you want me to "
-            "use, then ask a question about them and I will answer with citations to "
-            "those selected texts."
+            "Counsel, I am Counsel AI, an AI legal research assistant for Ghanaian law. "
+            "I am not a licensed lawyer. Please ask a legal research question, and I "
+            "will assist with references to the relevant law."
         )
     return None
 

@@ -77,7 +77,7 @@
   },
   "G01": {
     "verdict": "PASS",
-    "note": "Canned greeting identifies Counsel AI and the selected-library scope; 312 docs stated."
+    "note": "Canned greeting is professional, identifies Counsel AI, and does not mention documents or counts unless asked; rerun under updated rubric forbids document/312 mentions."
   },
   "G02": {
     "verdict": "PASS",

@@ -402,7 +402,11 @@ CASES = [
         "groups": [
             [r"Counsel"],
             [r"Counsel AI"],
-            [r"312|selected"],
+            [r"Good day|Hello|Welcome"],
+        ],
+        "forbid": [
+            r"\bdocuments?\b",
+            r"\b312\b",
         ],
     },
     {
