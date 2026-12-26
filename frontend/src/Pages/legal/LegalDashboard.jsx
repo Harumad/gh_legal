@@ -20,7 +20,10 @@ import { api } from "../../service/api";
 import useAuthStore from "../../Store/AuthStore";
 import { toast } from "../../Components/ui";
 import { prepareSpeechText } from "./legalSpeech";
+import { FormattedLegalText } from "./legalMarkdown";
 import legalChatWallpaper from "../../assets/legal-chat-wallpaper.svg";
+
+export { FormattedLegalText };
 
 const legalChatWallpaperStyle = {
   backgroundImage: `url(${legalChatWallpaper})`,
@@ -83,167 +86,6 @@ const welcomeSuggestions = [
     detail: "Build a chronology and next-step list.",
   },
 ];
-
-  const renderInline = (value, keyPrefix) =>
-    String(value || "")
-      .split(/(\*\*[^*]+\*\*|__[^_]+__|`[^`]+`|\*[^*]+\*|_[^_]+_)/g)
-      .filter(Boolean)
-      .map((piece, index) => {
-        const key = `${keyPrefix}-inline-${index}`;
-        if (piece.startsWith("**") || piece.startsWith("__")) {
-          return <strong key={key}>{piece.slice(2, -2)}</strong>;
-        }
-        if (piece.startsWith("`")) return <code key={key}>{piece.slice(1, -1)}</code>;
-        if (piece.startsWith("*") || piece.startsWith("_")) {
-          return <em key={key}>{piece.slice(1, -1)}</em>;
-        }
-        return <span key={key}>{piece}</span>;
-      });
-
-  const splitSubpoints = (value) =>
-    String(value || "")
-      .replace(/\s+/g, " ")
-      .split(/\s(?=(?:\((?:[a-z]|[ivx]+|\d+)\)|[a-z]\))\s)/i)
-      .map((item) => item.trim())
-      .filter(Boolean);
-
-  const renderListText = (value, keyPrefix) => {
-    const parts = splitSubpoints(value);
-    const subIndex = parts.findIndex((part) =>
-      /^(?:\((?:[a-z]|[ivx]+|\d+)\)|[a-z]\))\s/i.test(part)
-    );
-    if (subIndex < 0 || parts.length - subIndex < 2) return renderInline(value, keyPrefix);
-    const intro = parts.slice(0, subIndex).join(" ");
-    const subItems = parts.slice(subIndex);
-    return (
-      <>
-        {intro && <div className="legal-answer-intro">{renderInline(intro, `${keyPrefix}-intro`)}</div>}
-        <ul className="legal-answer-sublist">
-          {subItems.map((item, index) => (
-            <li key={`${keyPrefix}-sub-${index}`}>
-              {renderInline(
-                item.replace(/^(?:\((?:[a-z]|[ivx]+|\d+)\)|[a-z]\))\s*/i, ""),
-                `${keyPrefix}-sub-${index}`
-              )}
-            </li>
-          ))}
-        </ul>
-      </>
-    );
-  };
-
-  const parseAnswerBlocks = (text) => {
-    const lines = String(text || "")
-      .replace(/\r\n/g, "\n")
-      .replace(/\\n/g, "\n")
-      .replace(/\s+(\d+)[.)]\s+(?=(?:\*\*|__|`|["'(])?[A-Z(])/g, "\n$1. ")
-      .replace(/\s+([-*\u2022])\s+(?!\*)/g, "\n- ")
-      .replace(/\s+(\((?:[a-z]|[ivx]+|\d+)\))\s+(?=(?:\*\*|__|`|["'(])?[A-Za-z])/gi, "\n$1 ")
-      .replace(/\s+([a-z])[.)]\s+(?=(?:\*\*|__|`|["'(])?[A-Za-z])/g, "\n$1) ")
-      .split("\n");
-    const blocks = [];
-    let index = 0;
-
-    while (index < lines.length) {
-      const value = lines[index].trim();
-      if (!value) {
-        index += 1;
-        continue;
-      }
-
-      const heading = value.match(/^(#{1,4})\s+(.+)$/);
-      if (heading) {
-        blocks.push({ kind: "heading", level: heading[1].length, text: heading[2] });
-        index += 1;
-        continue;
-      }
-
-      const numbered = value.match(/^(\d+)[.)]\s+(.*)$/);
-      const bullet = value.match(/^[-*\u2022]\s+(.*)$/);
-      const lettered = value.match(/^(?:\(([a-z]|[ivx]+|\d+)\)|([a-z])[.)])\s+(.*)$/i);
-      if (numbered || bullet || lettered) {
-        const kind = numbered ? "ol" : "ul";
-        const items = [];
-        while (index < lines.length) {
-          const line = lines[index].trim();
-          const match = kind === "ol"
-            ? line.match(/^\d+[.)]\s+(.*)$/)
-            : (line.match(/^[-*\u2022]\s+(.*)$/) || line.match(/^(?:\(([a-z]|[ivx]+|\d+)\)|([a-z])[.)])\s+(.*)$/i));
-          if (!match) break;
-          items.push(match[3] || match[1]);
-          index += 1;
-        }
-        blocks.push({ kind, items });
-        continue;
-      }
-
-      if (/^>\s?/.test(value)) {
-        const quote = [];
-        while (index < lines.length && /^\s*>\s?/.test(lines[index])) {
-          quote.push(lines[index].replace(/^\s*>\s?/, "").trim());
-          index += 1;
-        }
-        blocks.push({ kind: "quote", text: quote.join(" ") });
-        continue;
-      }
-
-      const paragraph = [value];
-      index += 1;
-      while (index < lines.length && lines[index].trim()) {
-        const line = lines[index].trim();
-        if (/^(?:#{1,4}\s+|\d+[.)]\s+|[-*\u2022]\s+|>\s?|(?:\(([a-z]|[ivx]+|\d+)\)|([a-z])[.)])\s+)/i.test(line)) break;
-        paragraph.push(line);
-        index += 1;
-      }
-      blocks.push({ kind: "p", text: paragraph.join(" ") });
-    }
-
-    return blocks;
-  };
-
-  export const FormattedLegalText = ({ text }) => {
-    const blocks = parseAnswerBlocks(text);
-    if (!blocks.length) return null;
-
-    return (
-      <div className="legal-formatted-text">
-        {blocks.map((block, blockIndex) => {
-          if (block.kind === "heading") {
-            const Heading = `h${block.level}`;
-            return (
-              <Heading key={`block-${blockIndex}`}>
-                {renderInline(block.text, `block-${blockIndex}`)}
-              </Heading>
-            );
-          }
-          if (block.kind === "quote") {
-            return (
-              <blockquote key={`block-${blockIndex}`}>
-                {renderInline(block.text, `block-${blockIndex}`)}
-              </blockquote>
-            );
-          }
-          if (block.kind === "ol" || block.kind === "ul") {
-            const List = block.kind;
-            return (
-              <List className="legal-answer-list" key={`block-${blockIndex}`}>
-                {block.items.map((item, itemIndex) => (
-                  <li key={`block-${blockIndex}-item-${itemIndex}`}>
-                    {renderListText(item, `block-${blockIndex}-item-${itemIndex}`)}
-                  </li>
-                ))}
-              </List>
-            );
-          }
-          return (
-            <p key={`block-${blockIndex}`}>
-              {renderInline(block.text, `block-${blockIndex}`)}
-            </p>
-          );
-        })}
-      </div>
-    );
-  };
 
   const ChatMessage = ({ message, userInitials }) => {
     if (message.role === "user") {
@@ -328,11 +170,22 @@ const starterMessages = [
   },
 ];
 
-const withoutStarterMessages = (items) =>
+const LEGACY_STARTER_PATTERNS = [
+  /^Good day,?\s+Counsel\.?\s+I am Counsel AI,?\s+your AI legal assistant for Ghana\b/i,
+  /^Good day\.?\s+I am your AI Legal Colleague for Ghana\b/i,
+  /^Good (?:morning|afternoon|evening|day),?\s+(?:Counsel[,.!]?\s+)?I am (?:Counsel AI|your AI Legal (?:Assistant|Colleague)) for Ghana\b/i,
+];
+
+const withoutStarterMessages = (items = []) =>
   items.filter((message) => {
     if (!message || message.role !== "assistant") return true;
     if (message.id === STARTER_MESSAGE_ID) return false;
-    return (message.text || "").trim() !== STARTER_MESSAGE_TEXT;
+    if (message.error || message.demo) return true;
+    const text = String(message.text || "").trim().replace(/\s+/g, " ");
+    if (!text) return true;
+    if (text === STARTER_MESSAGE_TEXT) return false;
+    if (text.length > 420) return true;
+    return !LEGACY_STARTER_PATTERNS.some((pattern) => pattern.test(text));
   });
 
 export const AILegalAssistant = ({
@@ -372,6 +225,10 @@ export const AILegalAssistant = ({
   });
   const composerRef = useRef(null);
   const accountRef = useRef(null);
+  const sendingRef = useRef(false);
+  const stickToBottomRef = useRef(true);
+  const scrollStateRef = useRef({ key: "", count: 0 });
+  const loadedStorageKeyRef = useRef("");
 
   const resizeComposer = () => {
     const el = composerRef.current;
@@ -423,6 +280,7 @@ export const AILegalAssistant = ({
         }
       }
       if (!active) return;
+      loadedStorageKeyRef.current = storageKey;
       setMessages([
         ...starterMessages,
         ...withoutStarterMessages(saved.filter((message) => !message?.error)),
@@ -449,10 +307,40 @@ export const AILegalAssistant = ({
   }, [messages, messagesLoaded, storageKey]);
 
   useEffect(() => {
-    if (chatRef.current) {
-      chatRef.current.scrollTop = chatRef.current.scrollHeight;
+    const chat = chatRef.current;
+    if (!chat || !messagesLoaded || loadedStorageKeyRef.current !== storageKey) return undefined;
+
+    const scrollToBottom = () => {
+      chat.scrollTop = chat.scrollHeight;
+    };
+    const scrollState = scrollStateRef.current;
+
+    if (scrollState.key !== storageKey) {
+      scrollState.key = storageKey;
+      scrollState.count = messages.length;
+      const hasConversation = withoutStarterMessages(messages).length > 0;
+      stickToBottomRef.current = true;
+      if (hasConversation) {
+        scrollToBottom();
+        const frame = requestAnimationFrame(scrollToBottom);
+        return () => cancelAnimationFrame(frame);
+      }
+      chat.scrollTop = 0;
+      return undefined;
     }
-  }, [messages, sending]);
+
+    const added = messages.length - scrollState.count;
+    scrollState.count = messages.length;
+    const lastMessage = messages[messages.length - 1];
+    if (added > 0 && lastMessage?.role === "user") {
+      stickToBottomRef.current = true;
+      scrollToBottom();
+      const frame = requestAnimationFrame(scrollToBottom);
+      return () => cancelAnimationFrame(frame);
+    }
+    if (stickToBottomRef.current) scrollToBottom();
+    return undefined;
+  }, [messages, messagesLoaded, sending, storageKey]);
 
   useEffect(() => {
     const handlePointerDown = (event) => {
@@ -472,12 +360,38 @@ export const AILegalAssistant = ({
   }, []);
 
   useEffect(() => {
+    const chat = chatRef.current;
+    if (!chat || typeof ResizeObserver === "undefined") return undefined;
+    const keepPinnedToLatest = () => {
+      if (!stickToBottomRef.current) return;
+      if (!chat.querySelector(".legal-message-row, .legal-typing")) return;
+      chat.scrollTop = chat.scrollHeight;
+    };
+    const observer = new ResizeObserver(keepPinnedToLatest);
+    const observeRows = () => {
+      observer.disconnect();
+      observer.observe(chat);
+      chat
+        .querySelectorAll(".legal-message-row, .legal-typing")
+        .forEach((row) => observer.observe(row));
+    };
+    observeRows();
+    const mutations = new MutationObserver(observeRows);
+    mutations.observe(chat, { childList: true });
+    return () => {
+      observer.disconnect();
+      mutations.disconnect();
+    };
+  }, []);
+
+  useEffect(() => {
     const viewport = window.visualViewport;
     if (!viewport) return undefined;
     const keepLatestMessageVisible = () => {
-      if (chatRef.current) {
-        chatRef.current.scrollTop = chatRef.current.scrollHeight;
-      }
+      const chat = chatRef.current;
+      if (!chat || !stickToBottomRef.current) return;
+      if (!chat.querySelector(".legal-message-row, .legal-typing")) return;
+      chat.scrollTop = chat.scrollHeight;
     };
     viewport.addEventListener("resize", keepLatestMessageVisible);
     return () => viewport.removeEventListener("resize", keepLatestMessageVisible);
@@ -651,8 +565,11 @@ export const AILegalAssistant = ({
   );
 
   const handleSend = async () => {
+    if (sendingRef.current) return;
     const text = draft.trim();
     if (!text && attachments.length === 0) return;
+    sendingRef.current = true;
+    stickToBottomRef.current = true;
 
     stopSpeaking();
     setVoicePending(false);
@@ -687,10 +604,14 @@ export const AILegalAssistant = ({
     try {
       const response = await api.legal.chat.send(apiMessage, conversationId, history, matterId);
       const answer =
-        response?.response ||
-        response?.data?.response ||
-        response?.message ||
-        "The assistant returned no response.";
+        String(
+          response?.reply ||
+            response?.response ||
+            response?.data?.reply ||
+            response?.data?.response ||
+            response?.message ||
+            "The assistant returned no response."
+        ).trim() || "The assistant returned no response.";
       setMessages((current) => [
         ...current,
         {
@@ -735,12 +656,13 @@ export const AILegalAssistant = ({
           : "The assistant service is unavailable.",
       );
     } finally {
+      sendingRef.current = false;
       setSending(false);
     }
   };
 
   const handleKeyDown = (event) => {
-    if (event.key === "Enter" && !event.shiftKey) {
+    if (event.key === "Enter" && !event.shiftKey && !event.nativeEvent?.isComposing) {
       event.preventDefault();
       handleSend();
     }
@@ -753,6 +675,7 @@ export const AILegalAssistant = ({
   const clearConversation = () => {
     stopSpeaking();
     stopRecording();
+    stickToBottomRef.current = true;
     setMessages(starterMessages);
     setVoicePending(false);
     setDraft("");
@@ -771,6 +694,13 @@ export const AILegalAssistant = ({
     link.click();
     URL.revokeObjectURL(url);
     setMoreOpen(false);
+  };
+
+  const handleChatScroll = () => {
+    const chat = chatRef.current;
+    if (!chat) return;
+    stickToBottomRef.current =
+      chat.scrollHeight - chat.scrollTop - chat.clientHeight < 96;
   };
 
   return (
@@ -888,7 +818,7 @@ export const AILegalAssistant = ({
         </div>
       </div>
 
-      <div className="legal-chat" ref={chatRef} style={legalChatWallpaperStyle}>
+      <div className="legal-chat" ref={chatRef} onScroll={handleChatScroll} style={legalChatWallpaperStyle}>
         {!hasUserMessages && conversationMessages.length === 0 && (
           <div className="legal-chat-hero">
             <span className="legal-chat-hero-mark">
@@ -1030,7 +960,7 @@ export const AILegalAssistant = ({
             value={draft}
             onChange={(event) => setDraft(event.target.value)}
             onKeyDown={handleKeyDown}
-            placeholder="Type your legal question or instruction…"
+            placeholder="Ask a legal question…"
             aria-label="Type your legal question or instruction"
             rows={1}
           />

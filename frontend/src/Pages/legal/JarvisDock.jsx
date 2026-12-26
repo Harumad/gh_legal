@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { FormattedLegalText } from "./LegalDashboard";
+import { FormattedLegalText } from "./legalMarkdown";
 import { prepareSpeechText } from "./legalSpeech";
-import { useLocation, useNavigate } from "react-router-dom";
+import { useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import {
   ArrowRight,
   Loader2,
@@ -180,6 +180,8 @@ const JarvisMessage = ({ message, onRead }) => {
 const JarvisDock = () => {
   const navigate = useNavigate();
   const location = useLocation();
+  const [searchParams, setSearchParams] = useSearchParams();
+  const commandQuery = searchParams.get("command") || "";
   const user = useAuthStore((state) => state.user);
   const uid = user?.uid || "local";
   const matterId = new URLSearchParams(location.search).get("matterId") || "";
@@ -213,12 +215,33 @@ const JarvisDock = () => {
   const chunksRef = useRef([]);
   const streamRef = useRef(null);
   const discardRecordingRef = useRef(false);
+  const sendLockRef = useRef(false);
+  const stickToBottomRef = useRef(true);
+  const scrollStateRef = useRef({ key: "", count: 0 });
+  const openedBeforeRef = useRef(false);
 
   const isBusy = phase === "transcribing" || phase === "sending";
   const isRecording = phase === "recording";
   const lastAssistant = [...messages].reverse().find(
     (message) => message.role === "assistant" && !message.error
   );
+
+  const resizeComposer = useCallback(() => {
+    const el = inputRef.current;
+    if (!el) return;
+    el.style.height = "auto";
+    const max = 140;
+    const next = Math.min(el.scrollHeight, max);
+    el.style.height = `${next}px`;
+    el.style.overflowY = el.scrollHeight > max ? "auto" : "hidden";
+  }, []);
+
+  const handleChatScroll = useCallback(() => {
+    const chat = chatRef.current;
+    if (!chat) return;
+    stickToBottomRef.current =
+      chat.scrollHeight - chat.scrollTop - chat.clientHeight < 96;
+  }, []);
 
   useEffect(() => {
     let active = true;
@@ -339,18 +362,95 @@ const JarvisDock = () => {
   }, [open]);
 
   useEffect(() => {
-    if (chatRef.current) {
-      chatRef.current.scrollTop = chatRef.current.scrollHeight;
+    if (!commandQuery) return undefined;
+    const frame = requestAnimationFrame(() => {
+      setOpen(true);
+      setVoicePending(false);
+      setDraft(COMMAND_PROMPTS[commandQuery] || `${commandQuery} `);
+      const next = new URLSearchParams(searchParams);
+      next.delete("command");
+      setSearchParams(next, { replace: true });
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [commandQuery, searchParams, setSearchParams]);
+
+  useEffect(() => {
+    resizeComposer();
+  }, [draft, open, resizeComposer]);
+
+  useEffect(() => {
+    const chat = chatRef.current;
+    if (!open || !chat) {
+      if (!open) openedBeforeRef.current = false;
+      return undefined;
     }
-  }, [messages, phase]);
+
+    const scrollToBottom = () => {
+      chat.scrollTop = chat.scrollHeight;
+    };
+    const scrollState = scrollStateRef.current;
+    const openedFresh = !openedBeforeRef.current;
+    openedBeforeRef.current = true;
+
+    if (openedFresh || scrollState.key !== storageKey) {
+      scrollState.key = storageKey;
+      scrollState.count = messages.length;
+      stickToBottomRef.current = true;
+      if (messages.length > 0) {
+        scrollToBottom();
+        const frame = requestAnimationFrame(scrollToBottom);
+        return () => cancelAnimationFrame(frame);
+      }
+      chat.scrollTop = 0;
+      return undefined;
+    }
+
+    const added = messages.length - scrollState.count;
+    scrollState.count = messages.length;
+    const lastMessage = messages[messages.length - 1];
+    if (added > 0 && lastMessage?.role === "user") {
+      stickToBottomRef.current = true;
+      scrollToBottom();
+      const frame = requestAnimationFrame(scrollToBottom);
+      return () => cancelAnimationFrame(frame);
+    }
+    if (stickToBottomRef.current) scrollToBottom();
+    return undefined;
+  }, [messages, open, phase, storageKey]);
+
+  useEffect(() => {
+    const chat = chatRef.current;
+    if (!open || !chat || typeof ResizeObserver === "undefined") return undefined;
+    const keepPinnedToLatest = () => {
+      if (!stickToBottomRef.current) return;
+      if (!chat.querySelector(".legal-jarvis-message, .legal-jarvis-thinking")) return;
+      chat.scrollTop = chat.scrollHeight;
+    };
+    const observer = new ResizeObserver(keepPinnedToLatest);
+    const observeRows = () => {
+      observer.disconnect();
+      observer.observe(chat);
+      chat
+        .querySelectorAll(".legal-jarvis-message, .legal-jarvis-thinking")
+        .forEach((row) => observer.observe(row));
+    };
+    observeRows();
+    const mutations = new MutationObserver(observeRows);
+    mutations.observe(chat, { childList: true });
+    return () => {
+      observer.disconnect();
+      mutations.disconnect();
+    };
+  }, [open]);
 
   useEffect(() => {
     const viewport = window.visualViewport;
     if (!viewport) return undefined;
     const keepLatestMessageVisible = () => {
-      if (chatRef.current) {
-        chatRef.current.scrollTop = chatRef.current.scrollHeight;
-      }
+      const chat = chatRef.current;
+      if (!chat || !stickToBottomRef.current) return;
+      if (!chat.querySelector(".legal-jarvis-message, .legal-jarvis-thinking")) return;
+      chat.scrollTop = chat.scrollHeight;
     };
     viewport.addEventListener("resize", keepLatestMessageVisible);
     return () => viewport.removeEventListener("resize", keepLatestMessageVisible);
@@ -468,11 +568,14 @@ const JarvisDock = () => {
 
   const submitMessage = useCallback(
     async (text, fromVoice = false) => {
+      if (sendLockRef.current) return;
       const clean = text.trim();
       if (clean.length < 2) {
         toast.error("Enter at least two characters.");
         return;
       }
+      sendLockRef.current = true;
+      stickToBottomRef.current = true;
       stopSpeaking();
       const history = messages
         .filter((message) => !message.error)
@@ -495,7 +598,9 @@ const JarvisDock = () => {
         const response = await api.legal.chat.send(clean, activeConversationId, history, matterId);
         const answer =
           String(
-            response?.response ||
+            response?.reply ||
+              response?.response ||
+              response?.data?.reply ||
               response?.data?.response ||
               response?.message ||
               "The assistant returned no response."
@@ -540,6 +645,8 @@ const JarvisDock = () => {
             ? `Assistant service unavailable: ${error.message}`
             : "The assistant service is unavailable."
         );
+      } finally {
+        sendLockRef.current = false;
       }
     },
     [activeConversationId, matterId, messages, speakText, stopSpeaking]
@@ -566,6 +673,7 @@ const JarvisDock = () => {
 
       if (/^(clear|clear conversation|start over|reset)$/.test(lower)) {
         stopSpeaking();
+        stickToBottomRef.current = true;
         setMessages([]);
         setVoicePending(false);
         setDraft("");
@@ -597,9 +705,14 @@ const JarvisDock = () => {
       if (promptMatch) {
         const key = `/${promptMatch[1].toLowerCase().replace("analyze", "analyse")}`;
         const argument = promptMatch[2].trim();
-        const prompt = argument
-          ? `${COMMAND_PROMPTS[key]} ${argument}`
-          : COMMAND_PROMPTS[key];
+        const basePrompt = COMMAND_PROMPTS[key];
+        const baseArgument = basePrompt.slice(key.length).trim();
+        let prompt = basePrompt;
+        if (argument) {
+          prompt = argument.toLowerCase().startsWith(baseArgument.toLowerCase())
+            ? `${key} ${argument}`
+            : `${basePrompt} ${argument}`;
+        }
         void submitMessage(prompt, fromVoice);
         return true;
       }
@@ -624,7 +737,7 @@ const JarvisDock = () => {
 
   const submitDraft = useCallback(
     (fromVoice = voicePending) => {
-      if (isBusy) return;
+      if (isBusy || sendLockRef.current) return;
       const text = draft.trim();
       if (!text) return;
       if (text.length < 2) {
@@ -645,7 +758,7 @@ const JarvisDock = () => {
   };
 
   const handleComposerKeyDown = (event) => {
-    if (event.key === "Enter" && !event.shiftKey) {
+    if (event.key === "Enter" && !event.shiftKey && !event.nativeEvent?.isComposing) {
       event.preventDefault();
       submitDraft(voicePending);
     }
@@ -697,6 +810,7 @@ const JarvisDock = () => {
           <div
             className="legal-jarvis-messages"
             ref={chatRef}
+            onScroll={handleChatScroll}
             role="log"
             aria-live="polite"
             style={{
@@ -775,8 +889,8 @@ const JarvisDock = () => {
               value={draft}
               onChange={(event) => setDraft(event.target.value)}
               onKeyDown={handleComposerKeyDown}
-              placeholder="Ask Counsel AI or say “open cases”…"
-              rows={2}
+              placeholder="Ask a legal question…"
+              rows={1}
               aria-label="Ask Counsel AI"
             />
             <div className="legal-jarvis-composer-actions">

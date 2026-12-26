@@ -35,7 +35,7 @@ const LegalAssistantPage = () => (
         <div className="legal-module-kicker">AI workflow</div>
         <h1 className="legal-module-title">Counsel AI</h1>
         <p className="legal-module-description">
-          Use the persistent chat on the left for legal research, drafting and document review. Every answer is a starting point for lawyer verification.
+          Choose a workflow below to open Counsel AI with a prepared prompt. You can also reopen the assistant anytime from the bottom-right chat button or Alt+J. Every answer is a starting point for lawyer verification.
         </p>
       </div>
       <span className="legal-module-icon"><Sparkles size={22} /></span>

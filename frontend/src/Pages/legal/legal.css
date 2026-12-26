@@ -1353,6 +1353,7 @@
   flex: 1;
   flex-direction: column;
   gap: 18px;
+  overflow-x: hidden;
   overflow-y: auto;
   padding: 18px 16px;
   background: #f7faff;
@@ -1418,8 +1419,15 @@
 
 .legal-formatted-text {
   display: flex;
+  min-width: 0;
+  max-width: 100%;
   flex-direction: column;
   gap: 10px;
+  overflow-wrap: anywhere;
+}
+
+.legal-formatted-text > :first-child {
+  margin-top: 0;
 }
 
 .legal-formatted-text p {
@@ -1433,53 +1441,202 @@
 .legal-formatted-text h1,
 .legal-formatted-text h2,
 .legal-formatted-text h3,
-.legal-formatted-text h4 {
-  margin: 4px 0 0;
+.legal-formatted-text h4,
+.legal-formatted-text h5,
+.legal-formatted-text h6 {
+  margin: 10px 0 0;
   color: var(--legal-heading);
-  font-size: 1em;
   font-weight: 700;
-  line-height: 1.4;
+  letter-spacing: -0.012em;
+  line-height: 1.35;
+}
+
+.legal-formatted-text h1 {
+  font-size: 1.32em;
+}
+
+.legal-formatted-text h2 {
+  font-size: 1.2em;
+}
+
+.legal-formatted-text h3 {
+  font-size: 1.1em;
+}
+
+.legal-formatted-text h4 {
+  font-size: 1.02em;
+}
+
+.legal-formatted-text h5,
+.legal-formatted-text h6 {
+  font-size: 0.96em;
+}
+
+.legal-formatted-text a.legal-md-link {
+  color: #1d5da8;
+  font-weight: 550;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.legal-formatted-text a.legal-md-link:hover {
+  color: #16467d;
+}
+
+.legal-formatted-text ul,
+.legal-formatted-text ol.legal-answer-list {
+  margin: 0;
+  padding-left: 0;
+  list-style: none;
 }
 
 .legal-answer-list {
-  margin: 0;
-  padding-left: 1.25rem;
   display: flex;
+  min-width: 0;
   flex-direction: column;
   gap: 8px;
 }
 
-.legal-answer-list li {
-  padding-left: 2px;
+.legal-answer-item {
+  min-width: 0;
+  padding-left: 0;
 }
 
-.legal-answer-sublist {
-  margin: 8px 0 0;
-  padding-left: 1rem;
+.legal-answer-item-row {
   display: flex;
-  flex-direction: column;
-  gap: 6px;
-  list-style: disc;
+  min-width: 0;
+  align-items: flex-start;
+  gap: 8px;
 }
 
-.legal-answer-intro {
-  margin-bottom: 2px;
+.legal-list-marker {
+  flex: 0 0 auto;
+  min-width: 1.45em;
+  color: var(--legal-heading);
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.legal-answer-item-body {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.legal-answer-item > .legal-answer-list {
+  margin-top: 7px;
+  padding-left: 1.35rem;
+  gap: 6px;
 }
 
 .legal-formatted-text blockquote {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 8px;
   margin: 0;
-  padding: 7px 10px;
+  padding: 10px 14px;
   border-left: 3px solid var(--legal-navy);
+  border-radius: 0 8px 8px 0;
   background: #f5f8fc;
   color: var(--legal-subheading);
 }
 
+.legal-formatted-text blockquote > :first-child {
+  margin-top: 0;
+}
+
 .legal-formatted-text code {
-  border-radius: 3px;
-  background: #f0f3f7;
-  padding: 1px 4px;
-  font-family: Consolas, monospace;
-  font-size: 0.94em;
+  border: 1px solid #e1e6ed;
+  border-radius: 4px;
+  background: #f3f5f8;
+  padding: 1px 5px;
+  font-family: Consolas, "SFMono-Regular", Menlo, monospace;
+  font-size: 0.9em;
+  overflow-wrap: anywhere;
+}
+
+.legal-formatted-text .legal-code-block {
+  max-width: 100%;
+  margin: 0;
+  overflow-x: auto;
+  border: 1px solid #e1e6ed;
+  border-radius: 9px;
+  background: #f6f8fa;
+  padding: 11px 12px;
+  color: #1f2937;
+  font-family: Consolas, "SFMono-Regular", Menlo, monospace;
+  font-size: 0.88em;
+  line-height: 1.55;
+  -webkit-overflow-scrolling: touch;
+}
+
+.legal-formatted-text .legal-code-block code {
+  display: block;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  font-size: inherit;
+  overflow-wrap: normal;
+  white-space: pre;
+}
+
+.legal-table-wrap {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  border: 1px solid #dde4ec;
+  border-radius: 10px;
+  background: #fff;
+  -webkit-overflow-scrolling: touch;
+}
+
+.legal-table-wrap:focus-visible {
+  outline: 2px solid rgba(40, 118, 210, 0.45);
+  outline-offset: 2px;
+}
+
+.legal-table {
+  width: 100%;
+  min-width: 360px;
+  border-collapse: collapse;
+  font-size: 0.9em;
+  line-height: 1.5;
+}
+
+.legal-table th,
+.legal-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #e8edf3;
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.legal-table th {
+  background: #f5f7fa;
+  color: var(--legal-heading);
+  font-size: 0.86em;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.legal-table tbody tr:nth-child(even) {
+  background: #fbfcfe;
+}
+
+.legal-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.legal-formatted-text hr {
+  width: 100%;
+  margin: 2px 0;
+  border: 0;
+  border-top: 1px solid rgba(23, 36, 63, 0.12);
 }
 
 .legal-message-row.user .legal-bubble {
@@ -4192,6 +4349,7 @@
   flex: 1;
   flex-direction: column;
   gap: 11px;
+  overflow-x: hidden;
   overflow-y: auto;
   background-image: url("../../assets/legal-chat-wallpaper.svg") !important;
   background-repeat: repeat !important;
@@ -4296,8 +4454,15 @@
   color: var(--legal-blue);
 }
 
+.legal-jarvis-message.assistant .legal-jarvis-bubble {
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: calc(100% - 32px);
+}
+
 .legal-jarvis-bubble {
   max-width: 100%;
+  min-width: 0;
   border: 1px solid #e3eaf3;
   border-radius: 4px 13px 13px 13px;
   background: #fff;
@@ -4314,8 +4479,17 @@
 }
 
 .legal-jarvis-bubble .legal-answer-list {
-  padding-left: 1.1rem;
+  padding-left: 0;
   gap: 6px;
+}
+
+.legal-jarvis-bubble .legal-answer-item > .legal-answer-list {
+  padding-left: 1.15rem;
+  gap: 5px;
+}
+
+.legal-jarvis-bubble .legal-list-marker {
+  min-width: 1.35em;
 }
 
 .legal-jarvis-message.user .legal-jarvis-bubble {
@@ -4419,9 +4593,10 @@
 
 .legal-jarvis-composer textarea {
   width: 100%;
-  max-height: 112px;
+  max-height: 140px;
   min-height: 44px;
   resize: none;
+  overflow-y: hidden;
   border: 1px solid var(--legal-border);
   border-radius: 9px;
   background: #fbfcfe;
@@ -4557,6 +4732,10 @@
     max-height: calc(100vh - 92px);
     max-height: calc(100dvh - 92px);
     border-radius: 14px;
+  }
+
+  .legal-jarvis-messages {
+    min-height: 150px;
   }
 
   .legal-jarvis-launcher span {

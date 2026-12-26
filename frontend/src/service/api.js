@@ -547,6 +547,7 @@ export const api = {
       // Local Flask agent: keep the repo's call signature, but send the
       // conversation to this project's own /api/chat endpoint.
       send: async (message, conversationId, conversationHistory = [], matterId = '') => {
+        void matterId;
         const history = (Array.isArray(conversationHistory) ? conversationHistory : [])
           .map((item) => {
             const roleSource = item?.role || item?.sender;
@@ -560,7 +561,7 @@ export const api = {
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ message, history }),
         });
-        let data = {};
+        let data;
         try {
           data = await response.json();
         } catch {
